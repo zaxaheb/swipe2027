@@ -218,7 +218,7 @@ details[open] summary span{display:none}
 .swiper{display:flex;align-items:flex-start;gap:12px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(-1*var(--pad));padding:0 var(--pad);scroll-padding:0 var(--pad);transition:height .2s}
 .swiper::-webkit-scrollbar{display:none}
 .swiper.drag{user-select:none}
-.panel{flex:0 0 100%;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
+.panel{flex:0 0 100%;min-width:0;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
 .panel .body{padding:14px 14px 16px}
 .panel h3{font-size:16px;margin:0 0 10px}
 .dots{display:flex;justify-content:center;gap:5px;margin-top:10px}
@@ -898,6 +898,110 @@ body.db-typing .nav,body.db-typing .bubble{display:none!important}
 .dbpref{display:flex;gap:10px;align-items:center;font-size:14.5px;padding:7px 0}
 .dbpref input{width:18px;height:18px;accent-color:var(--accent)}
 
+/* ---------- Notes des lecteurs (variante A : notes dans la marge) ---------- */
+:root{--n-src:#2f5fc4;--n-src-bg:#eaf0fd;--n-ana:#5b2fd1;--n-ana-bg:var(--accent-soft);--n-av:#57525f;--n-av-bg:#f0eeea;--n-q:#93600a;--n-q-bg:#fdf0d5}
+/* repère sous un point annoté : les types en un coup d'œil */
+.nmk{display:flex;flex-wrap:wrap;align-items:center;gap:3px 10px;width:fit-content;max-width:100%;margin:7px 0 3px;padding:4px 10px 4px 9px;border:1px solid var(--line);border-radius:14px;background:#faf9f7;font:600 12.5px/1.35 var(--sans);color:var(--ink2);text-align:left;letter-spacing:0}
+.nmk span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.nmk i,.nxd{display:inline-block;width:7px;height:7px;border-radius:50%;flex:none;background:var(--muted)}
+.t-source>i,.nxd.t-source{background:var(--n-src)}.t-analyse>i,.nxd.t-analyse{background:var(--n-ana)}.t-avis>i,.nxd.t-avis{background:#a19ba8}.t-question>i,.nxd.t-question{background:#d99a1e}
+.nmk .t-pend{color:#3a6fd8}.nmk .t-pend i{background:none;border:1.5px solid #3a6fd8;width:8px;height:8px}
+.nmk:not(.add)::after{content:"›";font-size:15px;line-height:1;color:var(--muted);margin-left:-4px}
+.nmk:active{background:var(--soft)}
+/* point sans note : un petit + discret en fin de texte */
+.nmk.add{display:inline-grid;place-items:center;width:19px;height:19px;padding:0;margin:0 0 0 5px;vertical-align:1px;border:1px solid #dcd8d1;background:none;color:#a29c93;font:500 14px/1 var(--sans)}
+.panel .q .nmk{margin-bottom:0}
+/* bandeau d'entrée, entre le résumé et « Pour aller plus loin » */
+.nstrip{display:flex;align-items:center;gap:12px;width:100%;margin:18px 0 -6px;padding:11px 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);text-align:left}
+.nstrip .ic{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)}
+.nstrip .tx{flex:1;min-width:0}
+.nstrip .hd{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.nstrip b{font-size:15px;line-height:1.3}
+.nstrip small{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:12.5px;line-height:1.4;color:var(--muted);margin-top:3px}
+.nstrip small span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.nstrip .go{flex:none;font-size:13.5px;font-weight:600;color:var(--accent)}
+/* étiquette de type */
+.nxl{display:inline-flex;align-items:center;font:700 10.5px/1 var(--sans);letter-spacing:.05em;text-transform:uppercase;padding:4px 7px;border-radius:6px;white-space:nowrap}
+.nxl.t-source{color:var(--n-src);background:var(--n-src-bg)}.nxl.t-analyse{color:var(--n-ana);background:var(--n-ana-bg)}.nxl.t-avis{color:var(--n-av);background:var(--n-av-bg)}.nxl.t-question{color:var(--n-q);background:var(--n-q-bg)}
+.nxl.t-avis.pour{color:var(--pro);background:var(--pro-soft)}.nxl.t-avis.contre{color:var(--con);background:var(--con-soft)}
+/* la feuille d'un point */
+.nxs-h{font:700 11.5px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.nxq{margin:8px 0 6px;padding:1px 0 1px 12px;border-left:3px solid var(--accent);font:500 16.5px/1.42 var(--serif);color:var(--ink);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.nxq.sm{font-size:15px;-webkit-line-clamp:2;margin-bottom:14px}
+.nxn{padding:14px 0 12px;border-top:1px solid var(--line)}
+.nxq+.nxn,.nxav-n+.nxn{border-top:0}
+.nxn-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.nxn-h .who{font-size:12.5px;color:var(--muted)}
+.nxn-h .st{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:#3a6fd8}
+.nxn-h .st i{width:8px;height:8px;border-radius:50%;border:1.5px solid #3a6fd8}
+.nxn.pend{background:#f5f8ff;border:1px solid #dfe8fb;border-radius:12px;padding:12px 13px;margin:4px 0 12px}
+.nxn.pend .hint{font-size:12.5px}
+.nxok{background:var(--pro-soft);color:#17643d;border-radius:12px;padding:10px 12px;font-size:14px;font-weight:600;margin:0 0 14px}
+.nxn p{margin:7px 0 9px;font-size:15px;line-height:1.5;color:var(--ink)}
+.nxn.nx-av p{font:400 16.5px/1.45 var(--serif)}
+.nxn.nx-av{border-left:3px solid #e0dcd5;padding-left:12px;border-top:0;margin-top:10px;padding-top:2px;padding-bottom:2px}
+.nxn.nx-pour{border-left-color:#9fd1b4}.nxn.nx-contre{border-left-color:#e4a79e}
+.nxn .clamp{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.nxsrc{display:grid;grid-template-columns:auto 1fr;column-gap:8px;padding:8px 11px;margin:0 0 10px;border:1px solid var(--line);border-radius:10px;font-size:13px;line-height:1.35;color:var(--ink);background:#fff}
+.nxsrc>span{color:var(--n-src);font-weight:700;grid-row:span 2}
+.nxsrc b{font-weight:600;min-width:0}
+.nxsrc small{grid-column:2;color:var(--muted);font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nxr{margin:0 0 9px 2px;padding:2px 0 2px 12px;border-left:2px solid var(--line);font-size:14px;line-height:1.45;color:var(--ink2)}
+.nxr .who{font-size:12px;color:var(--muted);margin-bottom:1px}.nxr .who b{color:var(--ink)}
+.nxn-a{display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--muted)}
+.nxut{border:1px solid var(--line);border-radius:999px;padding:4px 11px;font:600 12.5px var(--sans);color:var(--ink2);background:#fff}
+.nxut b{font-weight:700;margin-left:2px}
+.nxut.on{color:var(--accent);border-color:#d9ccff;background:var(--accent-soft)}
+.nxfl{font:600 12.5px var(--sans);color:var(--muted)}
+.nxav{display:flex;align-items:center;gap:7px;margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:14px}
+.nxav b{margin-right:auto}
+.nxav span{font:700 11.5px/1 var(--sans);padding:4px 8px;border-radius:99px}
+.nxav .pour{color:var(--pro);background:var(--pro-soft)}.nxav .contre{color:var(--con);background:var(--con-soft)}
+.nxav-n{margin:4px 0 0}
+.nxempty{font-size:14.5px;color:var(--muted);margin:14px 0 4px;line-height:1.5}
+.nxfoot{position:sticky;bottom:calc(-16px - env(safe-area-inset-bottom));margin:14px calc(-1*var(--pad)) calc(-16px - env(safe-area-inset-bottom));padding:12px var(--pad) calc(14px + env(safe-area-inset-bottom));background:linear-gradient(rgba(255,255,255,.85),#fff 30%);border-top:1px solid var(--line)}
+.nxfoot .btn{width:100%}
+.nxfoot .hint{text-align:center;margin-top:8px}
+.nxs .btn.dark,#nx-go{background:#111;border-color:#111;color:#fff}
+/* écrire une note */
+.nxback{font:600 13.5px var(--sans);color:var(--accent);margin:0 0 10px}
+.nxw h3{font-size:19px!important;font-family:var(--serif);margin:0 0 4px}
+.nxlab{font:700 11.5px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:16px 0 8px}
+.nxtypes .opt{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:11px 11px 10px}
+.nxtypes .opt small{margin:0;line-height:1.35}
+.nxtypes .opt.on{border-color:var(--ink);background:#faf9f7;box-shadow:inset 0 0 0 1px var(--ink)}
+.nxside{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.nxside button{height:42px;border:1px solid var(--line);border-radius:10px;font-weight:600;font-size:14px;background:#fff}
+.nxside .pour.on{background:var(--pro-soft);border-color:var(--pro);color:var(--pro)}
+.nxside .contre.on{background:var(--con-soft);border-color:var(--con);color:var(--con)}
+.nxw textarea{margin-top:14px;font-size:15.5px;line-height:1.5;min-height:118px}
+.nxw textarea:focus,.nxw input:focus{outline:none;border-color:var(--ink)}
+.nxw .hint a,.nxfoot .hint a,.nview .hint a{color:var(--accent);font-weight:600}
+/* volet « Notes des lecteurs » : tout, par point */
+.nv-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin:0 0 10px}
+.nv-f{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -14px 4px;padding:0 14px 4px}
+.nv-f::-webkit-scrollbar{display:none}
+.nv-f .chip{font-size:13px;padding:6px 11px}
+.nv-f .chip.on .nxd{box-shadow:0 0 0 1.5px #fff}
+.nv-g{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.nv-gh{display:block;width:100%;text-align:left;margin-bottom:2px}
+.nv-gh span{display:block;font:700 11.5px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.nv-gh q{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:5px;padding-left:10px;border-left:2px solid var(--accent);font:500 15px/1.4 var(--serif);color:var(--ink);quotes:none}
+.nv-g .nxn{padding:11px 0 4px}
+.nv-g .nxn:first-of-type{border-top:0}
+.nv-g .nxn.nx-av{padding:2px 0 2px 12px}
+.nxn.cp p{font-size:14.5px;margin:6px 0 7px}
+.nxn.cp.nx-av p{font-size:15.5px}
+.nxn.cp .clamp{-webkit-line-clamp:3}
+.nxn.cp .nxut{padding:3px 9px;font-size:12px}
+.nxh{font-weight:600;color:var(--n-src);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.nv-av,.nv-more{display:flex;align-items:center;gap:6px;width:100%;text-align:left;margin-top:10px;font-size:13.5px}
+.nv-av{padding:9px 12px;border-radius:12px;background:#faf9f7;border:1px solid var(--line)}
+.nv-av b{font-size:13.5px;margin-right:4px}
+.nv-av .go{margin-left:auto;font-weight:600;color:var(--accent)}
+.nv-more{font-weight:600;color:var(--accent);margin-top:8px}
+.nv-add{width:100%;margin-top:16px;font-size:14.5px}
+
 </style>
 </head>
 <body>
@@ -1543,7 +1647,7 @@ function propCard(m,o={}){
       <h2 class="q${m.t.length>170?" l":""}">${esc(mk(m.t))}</h2>
       ${o.sous&&m.sous.length?`<ul>${m.sous.slice(0,4).map(s=>`<li>${esc(s)}</li>`).join("")}${m.sous.length>4?`<li>et ${m.sous.length-4} autres points</li>`:""}</ul>`:""}</div>
     ${f&&f.resume?`<p class="sw-res">${esc(mk(f.resume))}</p>`:`<p class="hint">Pas encore de fiche détaillée pour cette mesure.</p>`}
-    ${o.closed?"":`${P3.length?diveHTML(P3):""}
+    ${o.closed?"":`${hidden?"":nxStrip(m)}${P3.length?diveHTML(P3):""}
     <div class="askm"><a class="in" href="#/chat?m=${id}">💬 Une question sur cette proposition ?</a>
       <div class="hs">${ASKM.map(q=>`<a class="chip" href="#/chat?m=${id}&q=${encodeURIComponent(q)}">${esc(q)}</a>`).join("")}</div></div>`}`;
 }
@@ -1565,9 +1669,10 @@ function vSwipe(){
 }
 function swipePanels(m,f,hidden){
   if(!f) return hidden?[]:[dbPanelSpec(m)]; const lg=f.logique?(typeof f.logique==="string"?{texte:f.logique}:f.logique):null, crit=f.critiques||[], mk=h=>hidden?maskHtml(h,m.P):h, P=[];
-  if((f.concret||[]).length) P.push({k:"concret",label:"Concrètement",html:mk(`<ul>${f.concret.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`)});
-  if(lg) P.push({k:"pour",label:"Pourquoi",html:mk(`<p>${esc(lg.texte)}</p>`)});
-  if(crit.length) P.push({k:"contre",label:"Critiques",cnt:crit.length,html:mk(crit.slice(0,5).map(x=>`<div class="q c"><div class="h">${esc(x.camp||x.qui||"")}</div><div class="x">${esc(firstSentence(x.texte))}</div></div>`).join(""))});
+  const nm=k=>hidden?"":nxMark(m.id,k);   // notes des lecteurs accrochées à chaque point (pas en mode « noms masqués »)
+  if((f.concret||[]).length) P.push({k:"concret",label:"Concrètement",html:mk(`<ul>${f.concret.map((x,i)=>`<li>${esc(x)}${nm("c"+i)}</li>`).join("")}</ul>`)});
+  if(lg) P.push({k:"pour",label:"Pourquoi",html:mk(`<p>${esc(lg.texte)}${nm("pq")}</p>`)});
+  if(crit.length) P.push({k:"contre",label:"Critiques",cnt:crit.length,html:mk(crit.slice(0,5).map((x,i)=>`<div class="q c"><div class="h">${esc(x.camp||x.qui||"")}</div><div class="x">${esc(firstSentence(x.texte))}${nm("k"+i)}</div></div>`).join(""))});
   if(!hidden) P.push(dbPanelSpec(m));
   return P;
 }
@@ -1763,17 +1868,36 @@ function candHero(P){
    Côté lecteur, on parle seulement de relecture et de règles. La note de qualité calculée avant publication reste interne : elle sert au tri dans la file de modération (admin).
    Vraie version : tables Supabase + /api/participer + file de modération dans admin.html (voir PARTICIPATIF.md). */
 const DB_SEUIL=60;
+/* Variante A (notes dans la marge) : chaque message a un type (source · analyse · avis · question), un point d'accroche dans la carte
+   (anchor : "c0".. = ligne de « Concrètement », "pq" = « Pourquoi », "k0".. = critique, "" = la mesure en général) et, pour un avis, un camp (side : pour / contre). */
 const DB_COM={
  "augmenter-les-salaires-1":[
-  {id:"c1",u:"thomas_eco",v:42,ago:"il y a 3 h",t:"Le point clé, c'est l'effet sur les petites entreprises. Le programme prévoit une caisse de péréquation financée par les grands groupes pour aider les TPE-PME à absorber la hausse : sans ce mécanisme, la mesure ne se lit pas de la même façon. Il manque encore un chiffrage public de cette caisse.",src:["Programme LFI : salaires"],rep:[
-    {id:"c11",u:"camille_r",v:17,ago:"il y a 2 h",t:"Pour compléter : l'indexation sur l'inflation existe déjà pour le Smic, la nouveauté est de l'étendre à tous les salaires. C'est cette extension qui fait le plus débat chez les économistes."},
+  {id:"n1",type:"source",anchor:"c0",u:"camille_r",v:24,ago:"il y a 2 h",t:"Le montant de 1 501,90 € net vient du décret de revalorisation publié au Journal officiel. Pour mesurer l'écart avec 1 700 €, c'est cette base qu'il faut prendre, pas celle du début d'année.",src:["Légifrance · décret de revalorisation du Smic"],url:"https://www.legifrance.gouv.fr/"},
+  {id:"n2",type:"question",anchor:"c0",u:"lea_m",v:6,ago:"il y a 40 min",t:"Ces montants valent pour un temps plein à 35 h ? À temps partiel, la hausse serait proportionnelle aux heures ?",rep:[
+    {id:"n2r",u:"thomas_eco",v:3,ago:"il y a 25 min",t:"Oui : c'est le Smic mensuel pour 151,67 heures. À temps partiel, la hausse suit le nombre d'heures."}]},
+  {id:"n3",type:"analyse",anchor:"c1",u:"paul_d",v:31,ago:"il y a 6 h",t:"En France, le Smic se situe déjà autour de 60 % du salaire médian, l'un des niveaux les plus élevés de l'OCDE. Une hausse de 13 à 15 % le rapprocherait encore du médian : c'est ce ratio que les économistes regardent d'abord pour juger du risque sur l'emploi.",src:["OCDE · salaires minimums relatifs"],url:"https://www.oecd.org/"},
+  {id:"n4",type:"source",anchor:"c1",u:"nadia_k",v:18,ago:"il y a 5 h",t:"Pour l'employeur, +200 € net représentent davantage en coût total, même si les allègements de cotisations au niveau du Smic en amortissent une partie. Le simulateur de l'Urssaf permet de faire le calcul.",src:["Urssaf · simulateur de coût d'embauche"],url:"https://mon-entreprise.urssaf.fr/"},
+  {id:"n5",type:"avis",side:"pour",anchor:"c1",u:"julien_t",v:9,ago:"il y a 3 h",t:"Au Smic, 200 € par mois, c'est la différence entre finir le mois à découvert ou pas. Le débat sur l'emploi est légitime, mais il fait souvent oublier ce que la mesure change pour ceux qui la toucheraient."},
+  {id:"n6",type:"avis",side:"contre",anchor:"c1",u:"helene_p",v:8,ago:"il y a 4 h",t:"Je dirige une boulangerie de six salariés. +15 % d'un coup, sans calendrier, je ne vois pas comment l'absorber sans monter les prix ou réduire les heures. Une hausse étalée sur plusieurs années me paraîtrait plus tenable."},
+  {id:"n7",type:"analyse",anchor:"c2",u:"oscar_l",v:12,ago:"hier",t:"Le coût pour l'État dépend surtout des allègements de cotisations, calculés en fonction du Smic. Si le Smic monte, leur montant change aussi : la facture publique varie beaucoup selon qu'on les ajuste ou non. C'est une des raisons pour lesquelles un chiffrage à part est délicat."},
+  {id:"n8",type:"question",anchor:"c2",u:"sam_rx",v:4,ago:"il y a 1 h",t:"Les 81,7 Md€ de dépenses nouvelles comprennent-ils la hausse des salaires des fonctionnaires liée à l'indexation sur l'inflation ?"},
+  {id:"c1",type:"source",anchor:"c3",u:"thomas_eco",v:42,ago:"il y a 3 h",t:"Le point clé, c'est l'effet sur les petites entreprises. Le programme prévoit une caisse de péréquation financée par les grands groupes pour aider les TPE-PME à absorber la hausse : sans ce mécanisme, la mesure ne se lit pas de la même façon. Il manque encore un chiffrage public de cette caisse.",src:["Programme LFI · Un nouveau pacte productif pour les petites entreprises"],url:"https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/un-nouveau-pacte-productif-pour-les-petites-entreprises/",rep:[
     {id:"c12",u:"jb_lyon",v:5,ago:"il y a 1 h",t:"D'accord sur la caisse, mais l'effet dépend du secteur : l'hôtellerie-restauration et le commerce ont beaucoup de salariés au Smic. Une analyse par branche serait utile.",src:["Dares : salariés au Smic par secteur"]}]},
-  {id:"c2",u:"nadia_k",v:23,ago:"il y a 5 h",t:"Comparaison utile avec l'Allemagne : le salaire minimum y est fixé par une commission où siègent syndicats et patronat. Ce choix de méthode change beaucoup la façon dont une hausse est acceptée par les entreprises.",rep:[]},
-  {id:"c3",u:"paul_d",v:-2,ago:"il y a 6 h",t:"Les études sur les hausses rapides du salaire minimum ne concluent pas toutes pareil sur l'emploi : ça dépend du niveau de départ par rapport au salaire médian. Il faudrait regarder où se situerait la France après la hausse.",src:["OCDE : salaires minimums"],rep:[]}],
+  {id:"n10",type:"analyse",anchor:"pq",u:"nadia_k",v:15,ago:"hier",t:"La relance par le salaire minimum a un précédent proche : l'Espagne l'a relevé de 22 % en 2019. Les évaluations publiées ensuite ne concluent pas pareil sur l'emploi : la Banque d'Espagne a trouvé un effet négatif pour certains publics, d'autres travaux un effet faible. De quoi mesurer l'incertitude.",src:["Banco de España · évaluation de la hausse du salaire minimum"],url:"https://www.bde.es/"},
+  {id:"n11",type:"avis",side:"contre",anchor:"pq",u:"marc_v",v:6,ago:"il y a 7 h",t:"Je ne suis pas convaincu par l'effet de relance : une partie de ce qui sera dépensé en plus partira en produits importés. J'ai peur que l'effet sur l'activité soit plus faible qu'annoncé."},
+  {id:"n12",type:"avis",side:"pour",anchor:"pq",u:"ines_b",v:7,ago:"il y a 2 h",t:"L'argument des cotisations me convainc : on parle beaucoup de ce que la mesure coûte, rarement de ce qu'elle rapporte à la Sécurité sociale et aux retraites."},
+  {id:"n13",type:"source",anchor:"k0",u:"camille_r",v:22,ago:"il y a 8 h",t:"Le « Vrai ou faux » de franceinfo explique d'où vient le chiffre de 230 000 emplois et le compare à des estimations plus basses. La note du ministère n'étant pas publique, ses hypothèses ne peuvent pas être vérifiées.",src:["franceinfo · Vrai ou faux sur les 230 000 emplois"],url:"https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-une-hausse-du-smic-a-1-700-euros-entrainerait-elle-la-destruction-de-230-000-emplois-comme-l-affirme-le-gouvernement_8274335.html"},
+  {id:"n14",type:"question",anchor:"k0",u:"lea_m",v:9,ago:"il y a 3 h",t:"230 000 emplois sur combien d'années ? Et s'agit-il d'emplois supprimés, ou d'emplois qui ne seraient pas créés ?"},
+  {id:"n15",type:"avis",side:"pour",anchor:"k0",u:"rayan_s",v:5,ago:"il y a 1 h",t:"Un chiffre dont la méthode n'est pas publiée ne devrait pas autant peser dans le débat. Tant que la note n'est pas rendue publique, je le prends avec prudence."},
+  {id:"n16",type:"avis",side:"contre",anchor:"k0",u:"vincent_g",v:4,ago:"il y a 50 min",t:"Même si le chiffre exact se discute, plusieurs économistes vont dans le même sens. Le risque pour l'emploi peu qualifié me paraît trop sérieux pour une hausse aussi brutale."},
+  {id:"n17",type:"analyse",anchor:"k4",u:"oscar_l",v:10,ago:"hier",t:"L'écart entre 22 € nets et 55 € de coût vient des cotisations et de la baisse des allègements quand le salaire s'éloigne du Smic. À +200 €, le rapport ne serait pas forcément le même : tout dépend de la façon dont ces allègements seraient revus."},
+  {id:"c2",type:"analyse",anchor:"",u:"nadia_k",v:23,ago:"il y a 5 h",t:"Comparaison utile avec l'Allemagne : le salaire minimum y est fixé par une commission où siègent syndicats et patronat. Ce choix de méthode change beaucoup la façon dont une hausse est acceptée par les entreprises.",rep:[]},
+  {id:"c11",type:"analyse",anchor:"",u:"camille_r",v:17,ago:"il y a 2 h",t:"L'indexation sur l'inflation existe déjà pour le Smic : la nouveauté est de l'étendre à tous les salaires. C'est cette extension qui fait le plus débat chez les économistes."}],
  "rn-3-1":[
-  {id:"c4",u:"marc_v",v:12,ago:"hier",t:"Les peines planchers ont déjà existé en France. Avant d'en débattre, il faudrait regarder les évaluations publiées sur leur application et leur effet sur la récidive : c'est la meilleure base pour comparer avec la proposition.",rep:[]}],
+  {id:"c4",type:"analyse",anchor:"c0",u:"marc_v",v:12,ago:"hier",t:"Les peines planchers ont déjà existé en France. Avant d'en débattre, il faudrait regarder les évaluations publiées sur leur application et leur effet sur la récidive : c'est la meilleure base pour comparer avec la proposition.",rep:[]},
+  {id:"n30",type:"source",anchor:"c1",u:"jb_lyon",v:7,ago:"il y a 2 j",t:"Pour aller plus loin sur ces chiffres d'application, le service statistique du ministère de la Justice publie ses études dans la collection Infostat Justice.",src:["Ministère de la Justice · Infostat Justice"],url:"https://www.justice.gouv.fr/"}],
  "garantir-une-retraite-digne-1":[
-  {id:"c5",u:"sofia_b",v:19,ago:"il y a 4 h",t:"Pour comparer les candidats, il faut regarder deux paramètres à la fois : l'âge légal et la durée de cotisation. Revenir à 60 ans avec 40 annuités ne touche pas les mêmes personnes qu'un simple retour à 62 ans.",src:["Conseil d'orientation des retraites : rapport annuel"],rep:[]}]
+  {id:"c5",type:"analyse",anchor:"c1",u:"sofia_b",v:19,ago:"il y a 4 h",t:"Pour comparer les candidats, il faut regarder deux paramètres à la fois : l'âge légal et la durée de cotisation. Revenir à 60 ans avec 40 annuités ne touche pas les mêmes personnes qu'un simple retour à 62 ans.",src:["Conseil d'orientation des retraites : rapport annuel"],url:"https://www.cor-retraites.fr/",rep:[]}]
 };
 const DB_AGO={"augmenter-les-salaires-1":"il y a 1 h","rn-3-1":"hier","garantir-une-retraite-digne-1":"il y a 4 h"};
 const DB_TH=[
@@ -1797,7 +1921,7 @@ const DBDEMO=`<span class="dbdemo">Démo</span>`;
 function dbCom(c,cible,lvl){
   const my=dbVotes()[c.id]||0;
   return `<div class="dbc" id="dbc-${c.id}"><div class="dbv"><button data-dbv="${c.id}" data-d="1" class="${my>0?"on":""}" aria-label="Utile">▲</button><b>${dbV(c)}</b><button data-dbv="${c.id}" data-d="-1" class="dn${my<0?" on":""}" aria-label="Pas utile">▼</button></div>
-    <div class="dbb"><div class="dbh"><b>@${esc(c.u)}</b><span>${esc(c.ago)}</span></div><p>${esc(c.t)}</p>
+    <div class="dbb"><div class="dbh">${c.type&&NX_T[c.type]?nxLab(c):""}<b>@${esc(c.u)}</b><span>${esc(c.ago)}</span></div><p>${esc(c.t)}</p>
     ${(c.src||[]).length?`<div class="dbs">${c.src.map(s=>`<span>↗ ${esc(s)}</span>`).join("")}</div>`:""}
     <div class="dba">${lvl?"":`<button data-dbreply="${c.id}" data-cible="${esc(cible)}">Répondre</button>`}<button data-dbflag>Signaler</button></div>
     <div class="dbrbox" id="dbr-${c.id}"></div></div></div>
@@ -1830,9 +1954,10 @@ function dbPanel(mid){
     ${th.length?`<div class="dbrel"><b>Discussions liées</b>${th.map(t=>`<a href="#/forum/${t.id}">${esc(t.t)}</a>`).join("")}</div>`:""}
     <a class="src" href="#/forum/nouveau?m=${encodeURIComponent(mid)}">+ Ouvrir une discussion plus large</a></div>`;
 }
-const dbPanelSpec=m=>({k:"forum",label:"Forum",cnt:dbAll(m.id),html:dbPanel(m.id)});
-/* le volet s'adapte à son contenu (réponse ouverte, message envoyé…) sans qu'on change d'onglet */
-function dbFit(){ document.querySelectorAll('.panel[data-k="forum"]').forEach(p=>{ if(p._ro) return; p._ro=new ResizeObserver(()=>{ const sw=p.parentElement, ps=[...sw.children], st=ps.length>1?ps[1].offsetLeft-ps[0].offsetLeft:1;
+// Variante A : le 4e volet devient la vue d'ensemble des notes des lecteurs (clé "forum" gardée : liens « ?forum » du forum).
+const dbPanelSpec=m=>({k:"forum",label:"Notes des lecteurs",cnt:nxNotes(m.id).length,html:nxPanel(m.id)});
+/* le volet s'adapte à son contenu (réponse ouverte, message envoyé, repère mis à jour…) sans qu'on change d'onglet */
+function dbFit(){ document.querySelectorAll('.swiper>.panel').forEach(p=>{ if(p._ro) return; p._ro=new ResizeObserver(()=>{ const sw=p.parentElement, ps=[...sw.children], st=ps.length>1?ps[1].offsetLeft-ps[0].offsetLeft:1;
   if(Math.round(sw.scrollLeft/st)===ps.indexOf(p)) sw.style.height=p.offsetHeight+"px"; }); p._ro.observe(p); }); }
 new MutationObserver(()=>dbFit()).observe(document.documentElement,{childList:true,subtree:true});
 function dbOpenForumTab(){ const dv=document.querySelector(".dive"); if(!dv) return; const tabs=[...dv.querySelectorAll(".tabs .chip")], i=[...dv.querySelectorAll(".swiper .panel")].findIndex(p=>p.dataset.k==="forum");
@@ -1912,24 +2037,24 @@ function vForumNouveau(qs){
   };
 }
 const dbNorm=s=>String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
-function dbSubmit(tx,src,msgEl,done){
+function dbSubmit(tx,src,msgEl,done,back){
   if(!USER&&!LS.get("debat:essai")){
     msgEl.innerHTML=`<div class="dbwarn"><b>Il faut un compte pour publier.</b> Un pseudo suffit, sans e-mail. <div class="dbgo" style="margin-top:8px"><a class="btn dark" href="#/profil">Me connecter</a><button class="btn" data-dbtry>Continuer (démo)</button></div></div>`; return; }
   if(tx.trim().length<3){ msgEl.innerHTML=`<div class="dbwarn">Ton message est vide.</div>`; return; }
   msgEl.innerHTML="";
   // Téléphone : on ferme d'abord le clavier, puis on ouvre les règles une fois l'écran stabilisé.
   const ae=document.activeElement; if(ae&&ae.blur) ae.blur(); document.body.classList.remove("db-typing");
-  setTimeout(()=>dbRulesThen(done), ae&&/TEXTAREA|INPUT/.test(ae.tagName)?280:0);
+  setTimeout(()=>dbRulesThen(done,back), ae&&/TEXTAREA|INPUT/.test(ae.tagName)?280:0);
 }
-function dbRulesThen(done){
+function dbRulesThen(done,back){
   // Au moment de publier : les règles, puis le message part en relecture. (Le contrôle de qualité se fait côté modération, jamais devant le lecteur.)
   dbSheet(`<h3>Avant de publier</h3><ol class="dbrules">${DB_REGLES.map(([a,b])=>`<li><b>${a}</b> ${b}</li>`).join("")}</ol>
     <p>Ton message sera visible par tous après relecture par l'équipe de modération.</p>
     <div class="actions" style="display:grid;gap:8px"><button class="btn dark" id="db-pub">Je respecte les règles, publier</button><button class="btn" id="db-back">Modifier mon message</button></div>`);
-  $("#db-back").onclick=()=>closeSheet();
+  $("#db-back").onclick=()=>back?back():closeSheet();   // back : rouvrir le brouillon (notes des lecteurs)
   $("#db-pub").onclick=()=>{ closeSheet(); track("forum:envoi"); done(); };
 }
-const DB_REGLES=[["On analyse, on ne milite pas.","Pas de « votez X » : explique ce que change une mesure, pour qui, et pourquoi."],["On donne ses sources quand on peut.","Un lien aide les autres à vérifier un fait ou un chiffre."],["On respecte les gens.","On critique des idées, jamais des personnes, ni les candidats, ni les autres membres."],["On reste sur le sujet.","Celui de la mesure ou de la discussion."],["Pas de données personnelles.","Ni les tiennes, ni celles des autres."]];
+const DB_REGLES=[["On explique, on ne milite pas.","Un avis est bienvenu s'il dit pourquoi, et il sera affiché comme un avis. Pas de « votez X » : parle de ce que change la mesure, pour qui, et pourquoi."],["On donne ses sources quand on peut.","Un lien aide les autres à vérifier un fait ou un chiffre."],["On respecte les gens.","On critique des idées, jamais des personnes, ni les candidats, ni les autres membres."],["On reste sur le sujet.","Celui de la mesure ou de la discussion."],["Pas de données personnelles.","Ni les tiennes, ni celles des autres."]];
 function dbSheet(h){ $("#sheet").innerHTML=`<div class="grab"></div>`+h; $("#sheet").classList.add("on"); $("#sheet-bg").classList.add("on"); }
 const dbRefresh=el=>{ const pn=el&&el.closest&&el.closest(".dbpanel"); if(pn){ pn.outerHTML=dbPanel(pn.dataset.mid); return; } const y=scrollY; route(); scrollTo(0,y); };
 document.addEventListener("click",e=>{
@@ -1987,8 +2112,8 @@ function dbSync(){
 function dbBadge(){ const n=dbUnread();
   document.querySelectorAll('.nav a[data-n="profil"]').forEach(a=>{ let b=a.querySelector(".dbbadge"); if(!n){ if(b) b.remove(); return; } if(!b){ b=document.createElement("span"); b.className="dbbadge"; a.appendChild(b); } b.textContent=n>9?"9+":n; });
   const fr=$("#v1"); try{ const d=fr&&fr.contentDocument, x=d&&d.getElementById("dbp-n"); if(x) x.textContent=n?plural(n,"nouvelle notification","nouvelles notifications"):"Aucune nouvelle notification"; }catch(e){} }
-setInterval(()=>{ if(dbSync()&&/^#\/(forum|m\/)/.test(location.hash)&&!document.activeElement.closest?.(".dbbox,.dbnew")) dbRefreshSoft(); },3000);
-function dbRefreshSoft(){ const pn=document.querySelector(".dbpanel"); if(pn){ pn.outerHTML=dbPanel(pn.dataset.mid); return; } if(/^#\/forum/.test(location.hash)){ const y=scrollY; route(); scrollTo(0,y); } }
+setInterval(()=>{ if(dbSync()&&/^#\/(forum|m\/|swipe)/.test(location.hash)&&!document.activeElement.closest?.(".dbbox,.dbnew,.nxw")) dbRefreshSoft(); },3000);
+function dbRefreshSoft(){ if(document.querySelector(".nview,.nmk")) return nxRefresh(); const pn=document.querySelector(".dbpanel"); if(pn){ pn.outerHTML=dbPanel(pn.dataset.mid); return; } if(/^#\/forum/.test(location.hash)){ const y=scrollY; route(); scrollTo(0,y); } }
 const dbActLink=()=>{ const n=dbUnread(); return `<a class="dbact" href="#/forum/activite">🔔 Mon activité${n?` <span class="dbbadge in">${n}</span>`:""}</a>`; };
 function vForumActivite(){
   backTop("Mon activité"); dbSync();
@@ -2019,6 +2144,164 @@ document.addEventListener("click",e=>{
 },true);
 document.addEventListener("change",e=>{ const k=e.target.dataset&&e.target.dataset.dbpref; if(!k) return; const P=LS.get("debat:prefs")||{rep:1,suivi:1,pub:1,push:0}; P[k]=e.target.checked?1:0; LS.set("debat:prefs",P); });
 addEventListener("load",()=>setTimeout(dbSync,500));
+
+/* ---------- Notes des lecteurs : variante A, « notes dans la marge » (démo) ----------
+   Les contributions s'accrochent à un point précis de la carte (une ligne de « Concrètement », le « Pourquoi », une critique).
+   - Dans la lecture : sous chaque point annoté, un repère qui dit ce qu'il y a (« 2 sources · 1 avis ») ; ailleurs, un petit + discret.
+   - En touchant le repère : une feuille sur ce point. On garde sa place dans la carte, le point est rappelé en haut.
+     Sources, analyses et questions d'abord ; les avis ensuite, à part, avec leur camp, en alternance pour / contre (jamais triés par nombre).
+   - Le 4e volet (« Notes des lecteurs ») montre tout, rangé par point, avec des filtres par type.
+   - Écrire : type, (camp pour un avis), texte, lien ; puis les règles et la relecture de Zak (dbSubmit). Le contenu de la carte ne change jamais. */
+const NX_T={
+  source:{l:"Source",one:"source",pl:"sources",s:"Un lien qui confirme, nuance ou corrige ce point",ph:"Que dit ta source sur ce point ? Résume-la en une ou deux phrases."},
+  analyse:{l:"Analyse",one:"analyse",pl:"analyses",s:"Un éclairage argumenté, sans prendre parti",ph:"Qu'est-ce qui aide à comprendre ce point ? Un contexte, un chiffre, une comparaison…"},
+  avis:{l:"Avis",one:"avis",pl:"avis",s:"Ton point de vue, pour ou contre la mesure",ph:"Ce que tu en penses, et pourquoi. Ce sera affiché comme un avis."},
+  question:{l:"Question",one:"question",pl:"questions",s:"Ce qui n'est pas clair, ou ce qui manque",ph:"Qu'est-ce qui te manque pour comprendre ce point ?"}};
+const NX_ORD=["source","analyse","avis","question"];
+const NX_ICO=`<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H9l-5 4z"/><path d="M8 8.5h8M8 12h5"/></svg>`;
+const nxN=(t,n)=>n+" "+(n>1?NX_T[t].pl:NX_T[t].one);
+const nxCnt=L=>NX_ORD.map(t=>[t,L.filter(c=>c.type===t).length]).filter(x=>x[1]);
+const nxLab=c=>`<span class="nxl t-${c.type}${c.type==="avis"&&c.side?" "+c.side:""}">${NX_T[c.type].l}${c.type==="avis"&&c.side?" · "+c.side:""}</span>`;
+/* les points d'accroche d'une carte, dans l'ordre de lecture */
+function nxAnchors(m){
+  const f=ficheOf(m.id), A=[];
+  if(f){ const lg=f.logique?(typeof f.logique==="string"?{texte:f.logique}:f.logique):null;
+    (f.concret||[]).forEach((x,i)=>A.push({k:"c"+i,tab:"Concrètement",txt:x}));
+    if(lg) A.push({k:"pq",tab:"Pourquoi "+C[m.P].cand+" le propose",txt:lg.texte});
+    (f.critiques||[]).slice(0,5).forEach((x,i)=>A.push({k:"k"+i,tab:"Critique · "+(x.camp||x.qui||""),txt:firstSentence(x.texte)})); }
+  A.push({k:"",tab:"La mesure en général",txt:m.t});
+  return A;
+}
+const nxAnchor=(m,k)=>nxAnchors(m).find(a=>a.k===k)||nxAnchors(m).pop();
+/* notes publiées (démo + les miennes une fois relues) et notes en attente */
+const nxMine=mid=>dbMine().filter(x=>x.cible===mid&&!x.parent&&x.type);
+function nxNotes(mid){
+  const mine=nxMine(mid).filter(dbIsPub).map(x=>({id:x.id,u:x.u,v:0,ago:dbAgo(x.ts),t:x.texte,type:x.type,anchor:x.anchor||"",side:x.side,url:x.url,mine:1}));
+  return [...mine,...(DB_COM[mid]||[]).map(c=>({...c,type:c.type||"analyse",anchor:c.anchor||""}))];
+}
+const nxPending=(mid,k)=>nxMine(mid).filter(x=>!dbIsPub(x)&&(k==null||(x.anchor||"")===k));
+/* ordre : sources, analyses, questions (les plus utiles d'abord) ; puis les avis, en alternance pour / contre.
+   Le camp qui ouvre dépend du point (pas du nombre de votes), pour qu'aucun camp ne soit toujours en tête. */
+function nxSort(L,k){
+  const by=t=>L.filter(c=>c.type===t).sort((a,b)=>dbV(b)-dbV(a)), av=by("avis");
+  const pro=av.filter(c=>c.side==="pour"), con=av.filter(c=>c.side!=="pour"), alt=[];
+  const [a,b]=[...String(k)].reduce((n,ch)=>n+ch.charCodeAt(0),0)%2?[con,pro]:[pro,con];
+  for(let i=0;i<Math.max(a.length,b.length);i++){ if(a[i]) alt.push(a[i]); if(b[i]) alt.push(b[i]); }
+  return {info:[...by("source"),...by("analyse"),...by("question")],avis:alt,pro:pro.length,con:con.length};
+}
+/* le repère dans la lecture */
+function nxMark(mid,k){
+  const L=nxNotes(mid).filter(c=>c.anchor===k), pend=nxPending(mid,k).length, d=`data-nx="${esc(mid)}|${k}"`;
+  if(!L.length&&!pend) return `<button class="nmk add" ${d} aria-label="Ajouter une source, une analyse, un avis ou une question sur ce point">+</button>`;
+  return `<button class="nmk" ${d} aria-label="Voir les notes des lecteurs sur ce point">${nxCnt(L).map(([t,n])=>`<span class="t-${t}"><i></i>${nxN(t,n)}</span>`).join("")}${pend?`<span class="t-pend"><i></i>${L.length?"":"ta note "}en relecture</span>`:""}</button>`;
+}
+/* le bandeau d'entrée, au-dessus de « Pour aller plus loin » */
+function nxStrip(m){
+  const L=nxNotes(m.id), n=L.length;
+  return `<button class="nstrip" data-nxall="${esc(m.id)}"><span class="ic">${NX_ICO}</span><span class="tx"><span class="hd"><b>${n?plural(n,"note de lecteur","notes de lecteurs"):"Notes des lecteurs"}</b><span class="go">${n?"Tout voir ›":"Ajouter ›"}</span></span>
+    <small>${n?nxCnt(L).map(([t,c])=>`<span class="t-${t}"><i class="nxd t-${t}"></i>${nxN(t,c)}</span>`).join(""):"Pas encore de note. Une source, une analyse, un avis ? Touche + à côté d'un point."}</small></span></button>`;
+}
+/* une note */
+function nxNote(c,compact){
+  const on=(dbVotes()[c.id]||0)>0, lab=(c.src||[])[0]||(c.url?host(c.url):"");
+  const src=!lab?"":c.url?`<a class="nxsrc" href="${esc(c.url)}" target="_blank" rel="noopener"><span>↗</span><b>${esc(lab)}</b><small>${esc(host(c.url))}</small></a>`:`<div class="nxsrc"><span>↗</span><b>${esc(lab)}</b></div>`;
+  const ut=`<button class="nxut${on?" on":""}" data-nxv="${c.id}" aria-pressed="${on}">▲ Utile <b>${dbV(c)}</b></button>`;
+  return `<div class="nxn${c.type==="avis"?" nx-av nx-"+(c.side==="pour"?"pour":"contre"):""}${compact?" cp":""}">
+    <div class="nxn-h">${nxLab(c)}<span class="who">@${esc(c.u)}${c.mine&&c.u!=="toi"?" (toi)":""} · ${esc(c.ago)}</span></div>
+    ${compact?`<p class="clamp">${esc(c.t)}</p><div class="nxn-a">${ut}${lab?(c.url?`<a class="nxh" href="${esc(c.url)}" target="_blank" rel="noopener">↗ ${esc(host(c.url))}</a>`:`<span class="nxh">↗ ${esc(lab)}</span>`):""}${(c.rep||[]).length?`<span>${plural(c.rep.length,"réponse","réponses")}</span>`:""}</div></div>`
+    :`<p>${esc(c.t)}</p>${src}${(c.rep||[]).map(r=>`<div class="nxr"><div class="who"><b>@${esc(r.u)}</b> · ${esc(r.ago)}</div>${esc(r.t)}</div>`).join("")}
+    <div class="nxn-a">${ut}<span style="flex:1"></span><button class="nxfl" data-dbflag>Signaler</button></div></div>`}`;
+}
+const nxPend=x=>`<div class="nxn pend"><div class="nxn-h">${nxLab(x)}<span class="st"><i></i>En attente de relecture</span></div><p>${esc(x.texte)}</p>${x.url?`<div class="nxsrc"><span>↗</span><b>${esc(host(x.url))}</b></div>`:""}
+  <p class="hint" style="margin:0">Toi seul la vois pour l'instant. Elle sera publiée ici après relecture par l'équipe de modération.</p></div>`;
+/* la feuille d'un point */
+let NXO=null, NXJUST=false;   // NXJUST : on vient d'envoyer une note (message de confirmation)
+function nxOpen(mid,k,top){
+  const m=MID[mid]; if(!m) return; NXO={mid,k};
+  const A=nxAnchor(m,k), L=nxNotes(mid).filter(c=>c.anchor===k), S=nxSort(L,k), pend=nxPending(mid,k), y=$("#sheet").scrollTop;
+  dbSheet(`<div class="nxs" data-mid="${esc(mid)}" data-k="${k}">
+    ${NXJUST?`<div class="nxok">✓ Merci ! Ta note part en relecture. Tu seras prévenu quand elle sera publiée.</div>`:""}
+    <div class="nxs-h">${esc(A.tab)}</div><blockquote class="nxq">${esc(A.txt)}</blockquote>
+    ${pend.map(nxPend).join("")}${S.info.map(c=>nxNote(c)).join("")}
+    ${S.avis.length?`<div class="nxav"><b>Avis de lecteurs</b>${S.pro?`<span class="pour">${S.pro} pour</span>`:""}${S.con?`<span class="contre">${S.con} contre</span>`:""}</div><p class="hint nxav-n">Des points de vue personnels, affichés en alternance pour et contre.</p>${S.avis.map(c=>nxNote(c)).join("")}`:""}
+    ${L.length||pend.length?"":`<p class="nxempty">Personne n'a encore rien ajouté sur ce point. Une source, une analyse, une question ou un avis ?</p>`}
+    <div class="nxfoot"><button class="btn dark" data-nxw="${esc(mid)}|${k}">+ Ajouter une note sur ce point</button>
+      <p class="hint">Chaque note est relue par l'équipe de modération avant d'être publiée · <a href="#" data-dbrules>Règles</a></p></div></div>`);
+  $("#sheet").scrollTop=top?0:y; NXJUST=false;
+}
+/* écrire une note : le brouillon reste si on change de type ou si on revient des règles */
+let NXW=null;
+const nxKeep=()=>{ if(!NXW) return; const t=$("#nx-t"), u=$("#nx-u"); if(t) NXW.t=t.value; if(u) NXW.u=u.value; };
+function nxWrite(mid,k){
+  if(!NXW||NXW.mid!==mid||NXW.k!==k) NXW={mid,k,type:"",side:"",t:"",u:""};
+  const A=nxAnchor(MID[mid],k), T=NXW.type;
+  dbSheet(`<div class="nxs nxw"><button class="nxback" data-nx="${esc(mid)}|${k}">‹ Les notes sur ce point</button>
+    <h3>Ajouter une note</h3><blockquote class="nxq sm">${esc(A.txt)}</blockquote>
+    <div class="nxlab">Qu'est-ce que tu apportes ?</div>
+    <div class="opts nxtypes">${NX_ORD.map(t=>`<button class="opt${T===t?" on":""}" data-nxt="${t}"><span class="nxl t-${t}">${NX_T[t].l}</span><small>${NX_T[t].s}</small></button>`).join("")}</div>
+    ${T==="avis"?`<div class="nxlab">Tu es plutôt…</div><div class="nxside">${["pour","contre"].map(s=>`<button class="${s}${NXW.side===s?" on":""}" data-nxside="${s}">${s==="pour"?"Pour":"Contre"} la mesure</button>`).join("")}</div>`:""}
+    ${T?`<textarea id="nx-t" rows="5" placeholder="${esc(NX_T[T].ph)}">${esc(NXW.t)}</textarea>
+      <input id="nx-u" type="url" placeholder="${T==="source"?"Lien vers ta source":"Lien vers une source (facultatif)"}" value="${esc(NXW.u)}">
+      ${T==="avis"?`<p class="hint">Ton avis sera présenté comme un avis, avec ton camp, à côté de ceux de l'autre camp.</p>`:""}
+      <div class="dbmsg" id="nx-m"></div>
+      <button class="btn dark" id="nx-go" style="width:100%;margin-top:14px">Envoyer en relecture</button>
+      <p class="hint" style="text-align:center">Relue par l'équipe de modération avant publication · <a href="#" data-dbrules>Règles</a> ${DBDEMO}</p>`
+    :`<p class="hint">Le type s'affiche sur ta note : les autres lecteurs savent tout de suite s'ils lisent une source, une analyse, un avis ou une question.</p>`}</div>`);
+}
+function nxSend(){
+  nxKeep(); const W=NXW, msg=$("#nx-m");
+  if(W.type==="avis"&&!W.side){ msg.innerHTML=`<div class="dbwarn">Dis si tu es plutôt pour ou contre la mesure : c'est affiché avec ton avis.</div>`; return; }
+  if(W.type==="source"&&!/^https?:\/\/\S+\.\S+/.test(W.u.trim())){ msg.innerHTML=`<div class="dbwarn">Ajoute le lien vers ta source (il commence par https://).</div>`; return; }
+  dbSubmit(W.t,W.u,msg,()=>{
+    const L=dbMine(); L.unshift({id:"m"+Date.now(),ts:Date.now(),cible:W.mid,anchor:W.k,type:W.type,side:W.type==="avis"?W.side:"",texte:W.t.trim(),url:W.u.trim(),u:USER?pseudoOf(USER):"toi"});
+    LS.set("debat:mine",L.slice(0,30)); dbFollow(W.mid,true); NXW=null; nxRefresh(); NXJUST=true; nxOpen(W.mid,W.k,true);
+  },()=>nxWrite(W.mid,W.k));
+}
+/* le 4e volet : toutes les notes de la carte, rangées par point, filtrables par type */
+let NXF="";
+function nxPanel(mid){
+  const m=MID[mid], L=nxNotes(mid), pend=nxPending(mid), F=L.filter(c=>!NXF||c.type===NXF), th=DB_TH.filter(t=>t.m.includes(mid));
+  const G=nxAnchors(m).map(a=>({a,L:F.filter(c=>c.anchor===a.k)})).filter(g=>g.L.length);
+  return `<div class="nview" data-mid="${esc(mid)}">
+    <div class="nv-top"><p class="hint" style="margin:0">${L.length?"Ajoutées par des lecteurs sur les points de la carte, relues par l'équipe de modération.":"Pas encore de note sur cette carte. Touche + à côté d'un point pour en ajouter une."} <a href="#" data-dbrules>Règles</a> ${DBDEMO}</p>${dbFollowBtn(mid)}</div>
+    ${L.length>2?`<div class="nv-f">${[["","Tout",L.length],...nxCnt(L).map(([t,n])=>[t,NX_T[t].pl[0].toUpperCase()+NX_T[t].pl.slice(1),n])].map(([t,l,n])=>`<button class="chip${NXF===t?" on":""}" data-nxf="${t}">${t?`<i class="nxd t-${t}"></i>`:""}${l} <small>${n}</small></button>`).join("")}</div>`:""}
+    ${pend.length?`<div class="nv-g"><div class="nv-gh"><span>Tes notes</span></div>${pend.map(nxPend).join("")}</div>`:""}
+    ${G.map(({a,L})=>{ const S=nxSort(L,a.k), d=`data-nx="${esc(mid)}|${a.k}"`;
+      // « Tout » : au plus 2 notes factuelles par point, et les avis résumés (jamais un seul camp affiché). Avec un filtre : toutes les notes de ce type.
+      const shown=NXF?[...S.info,...S.avis]:S.info.slice(0,2), more=L.length-shown.length-(NXF?0:S.avis.length);
+      return `<div class="nv-g"><button class="nv-gh" ${d}><span>${esc(a.tab)}</span><q>${esc(a.txt)}</q></button>${shown.map(c=>nxNote(c,true)).join("")}
+        ${!NXF&&S.avis.length?`<button class="nv-av" ${d}><b>Avis</b>${S.pro?`<span class="nxl t-avis pour">${S.pro} pour</span>`:""}${S.con?`<span class="nxl t-avis contre">${S.con} contre</span>`:""}<span class="go">Lire ›</span></button>`:""}
+        ${more>0?`<button class="nv-more" ${d}>${plural(more,"autre note","autres notes")} sur ce point ›</button>`:""}</div>`; }).join("")}
+    <button class="btn nv-add" data-nxw="${esc(mid)}|">+ Une note sur la mesure en général</button>
+    ${th.length?`<div class="dbrel"><b>Discussions liées</b>${th.map(t=>`<a href="#/forum/${t.id}">${esc(t.t)}</a>`).join("")}</div>`:""}
+    <a class="src" href="#/forum/nouveau?m=${encodeURIComponent(mid)}">+ Ouvrir une discussion plus large</a></div>`;
+}
+/* tout remettre à jour sur place (vote, note envoyée puis publiée) sans perdre l'onglet ni la position */
+function nxRefresh(){
+  document.querySelectorAll(".nmk").forEach(b=>{ const [mid,k]=b.dataset.nx.split("|"), h=nxMark(mid,k); if(b.outerHTML!==h) b.outerHTML=h; });
+  document.querySelectorAll(".nview").forEach(v=>v.outerHTML=nxPanel(v.dataset.mid));
+  document.querySelectorAll(".nstrip").forEach(s=>{ const mid=s.dataset.nxall; s.outerHTML=nxStrip(MID[mid]);
+    const tab=[...document.querySelectorAll(".dive .tabs .chip")].find(b=>/^Notes des lecteurs/.test(b.textContent)); if(tab){ const n=nxNotes(mid).length; tab.innerHTML=`Notes des lecteurs${n?` <small>${n}</small>`:""}`; } });
+  if(NXO&&$("#sheet").classList.contains("on")&&$("#sheet .nxs:not(.nxw)")) nxOpen(NXO.mid,NXO.k);
+}
+document.addEventListener("click",e=>{
+  const v=e.target.closest("[data-nxv]");
+  if(v){ e.preventDefault(); const V=dbVotes(), id=v.dataset.nxv; V[id]=V[id]===1?0:1; LS.set("debat:votes",V); return nxRefresh(); }
+  const o=e.target.closest("[data-nx]");
+  if(o){ e.preventDefault(); nxKeep(); const [mid,k]=o.dataset.nx.split("|"); track("notes:ouvrir"); return nxOpen(mid,k,true); }
+  const w=e.target.closest("[data-nxw]");
+  if(w){ e.preventDefault(); const [mid,k]=w.dataset.nxw.split("|"); track("notes:ecrire"); return nxWrite(mid,k); }
+  const t=e.target.closest("[data-nxt]"); if(t){ e.preventDefault(); nxKeep(); NXW.type=t.dataset.nxt; return nxWrite(NXW.mid,NXW.k); }
+  const s=e.target.closest("[data-nxside]"); if(s){ e.preventDefault(); nxKeep(); NXW.side=s.dataset.nxside; return nxWrite(NXW.mid,NXW.k); }
+  const f=e.target.closest("[data-nxf]"); if(f){ e.preventDefault(); NXF=f.dataset.nxf; return nxRefresh(); }
+  if(e.target.closest("#nx-go")){ e.preventDefault(); return nxSend(); }
+  const a=e.target.closest("[data-nxall]");
+  if(a){ e.preventDefault(); const dv=a.nextElementSibling; if(!dv||!dv.classList.contains("dive")) return;
+    const i=[...dv.querySelectorAll(".swiper .panel")].findIndex(p=>p.dataset.k==="forum"); if(i<0) return;
+    dv.querySelectorAll(".tabs .chip")[i].click(); const box=a.closest(".st-card,.sw-scroll");
+    if(box&&box.scrollHeight>box.clientHeight) box.scrollTo({top:dv.offsetTop-8,behavior:"smooth"}); else scrollTo({top:dv.getBoundingClientRect().top+scrollY-60,behavior:"smooth"}); }
+});
+document.addEventListener("pointerdown",e=>{ if(e.target.closest("#nx-go")) e.preventDefault(); });
 
 function route(){
   const h=location.hash.replace(/^#/,"")||"/";
