@@ -898,28 +898,49 @@ body.db-typing .nav,body.db-typing .bubble{display:none!important}
 .dbpref{display:flex;gap:10px;align-items:center;font-size:14.5px;padding:7px 0}
 .dbpref input{width:18px;height:18px;accent-color:var(--accent)}
 
-/* ---------- Notes des lecteurs (variante A : notes dans la marge) ---------- */
-:root{--n-src:#2f5fc4;--n-src-bg:#eaf0fd;--n-ana:#5b2fd1;--n-ana-bg:var(--accent-soft);--n-av:#57525f;--n-av-bg:#f0eeea;--n-q:#93600a;--n-q-bg:#fdf0d5}
+/* ---------- Notes de lecteurs ----------
+   Règle visuelle (reprise de la variante C) : ce qu'écrivent les lecteurs est sur fond beige (--rd), la fiche reste sur fond blanc. */
+:root{--rd:#f6f3ee;--rd-line:#e6e0d6;--n-src:#2f5fc4;--n-src-bg:#eaf0fd;--n-ana:#5b2fd1;--n-ana-bg:var(--accent-soft);--n-av:#57525f;--n-av-bg:#f0eeea;--n-q:#93600a;--n-q-bg:#fdf0d5}
+/* chaque point de la carte se touche pour ouvrir ses notes */
+.nxpt{cursor:pointer;border-radius:8px;transition:background .15s}
+.nxpt:active{background:#faf8f4}
+.panel .nxpt>p{margin:0}
 /* repère sous un point annoté : les types en un coup d'œil */
-.nmk{display:flex;flex-wrap:wrap;align-items:center;gap:3px 10px;width:fit-content;max-width:100%;margin:7px 0 3px;padding:4px 10px 4px 9px;border:1px solid var(--line);border-radius:14px;background:#faf9f7;font:600 12.5px/1.35 var(--sans);color:var(--ink2);text-align:left;letter-spacing:0}
-.nmk span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.nmk{display:flex;flex-wrap:wrap;align-items:center;gap:3px 10px;width:fit-content;max-width:100%;margin:6px 0 2px;padding:3px 10px 3px 9px;border:1px solid var(--rd-line);border-radius:14px;background:var(--rd);font:600 12.5px/1.35 var(--sans);color:var(--ink2);text-align:left;letter-spacing:0}
+.nmk span,.nxex-f span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
 .nmk i,.nxd{display:inline-block;width:7px;height:7px;border-radius:50%;flex:none;background:var(--muted)}
 .t-source>i,.nxd.t-source{background:var(--n-src)}.t-analyse>i,.nxd.t-analyse{background:var(--n-ana)}.t-avis>i,.nxd.t-avis{background:#a19ba8}.t-question>i,.nxd.t-question{background:#d99a1e}
-.nmk .t-pend{color:#3a6fd8}.nmk .t-pend i{background:none;border:1.5px solid #3a6fd8;width:8px;height:8px}
-.nmk:not(.add)::after{content:"›";font-size:15px;line-height:1;color:var(--muted);margin-left:-4px}
-.nmk:active{background:var(--soft)}
-/* point sans note : un petit + discret en fin de texte */
-.nmk.add{display:inline-grid;place-items:center;width:19px;height:19px;padding:0;margin:0 0 0 5px;vertical-align:1px;border:1px solid #dcd8d1;background:none;color:#a29c93;font:500 14px/1 var(--sans)}
+.t-pend{color:#3a6fd8}.t-pend i{background:none!important;border:1.5px solid #3a6fd8;width:8px!important;height:8px!important}
+.nmk::after{content:"›";font-size:15px;line-height:1;color:var(--muted);margin-left:-4px}
+.nmk:active,.nxex:active{filter:brightness(.97)}
 .panel .q .nmk{margin-bottom:0}
-/* bandeau d'entrée, entre le résumé et « Pour aller plus loin » */
-.nstrip{display:flex;align-items:center;gap:12px;width:100%;margin:18px 0 -6px;padding:11px 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);text-align:left}
-.nstrip .ic{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)}
+/* l'extrait : la note la plus utile du volet, lisible sans toucher */
+.nxex{display:block;width:100%;text-align:left;margin:8px 0 2px;padding:9px 12px 10px;border:1px solid var(--rd-line);border-radius:12px;background:var(--rd);color:var(--ink)}
+.nxex-h{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.nxex-h .who{font-size:12px;color:var(--muted)}
+.nxex-x{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin-top:6px;font-size:14px;line-height:1.45;color:var(--ink2)}
+.nxex-f{display:flex;flex-wrap:wrap;gap:2px 10px;margin-top:6px;font:600 12.5px/1.3 var(--sans);color:var(--accent)}
+.nxex-f>span:first-child::after{content:" ›"}
+.panel .q .nxex{margin-bottom:0}
+/* l'invitation en fin de volet */
+.nxask{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:16px 0 0;padding:11px 12px 11px 14px;border:1.5px dashed #d3cbbd;border-radius:12px;background:transparent}
+.nxask>span:first-child{flex:1;min-width:0}
+.nxask b{display:block;font-size:14px;line-height:1.3;color:var(--ink)}
+.nxask small{display:block;font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.35}
+.nxask .go{flex:none;font:600 13px var(--sans);color:#fff;background:#111;border-radius:99px;padding:7px 13px}
+/* bandeau sous le résumé : les lecteurs, d'un coup d'œil */
+.nstrip{display:flex;align-items:center;gap:11px;width:100%;margin:18px 0 -6px;padding:10px 12px 10px 14px;border:1px solid var(--rd-line);border-radius:var(--r);background:var(--rd);text-align:left}
+.nstrip:active{filter:brightness(.98)}
+.nx-ini{display:flex;flex:none}
+.nx-ini i{width:28px;height:28px;border-radius:50%;border:2px solid var(--rd);margin-left:-9px;display:grid;place-items:center;font:700 11.5px var(--sans);color:#fff;font-style:normal}
+.nx-ini i:first-child{margin-left:0}
+.nx-ini i.ic{background:#fff;color:var(--muted);border-color:var(--rd-line)}
 .nstrip .tx{flex:1;min-width:0}
-.nstrip .hd{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
-.nstrip b{font-size:15px;line-height:1.3}
-.nstrip small{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:12.5px;line-height:1.4;color:var(--muted);margin-top:3px}
-.nstrip small span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
-.nstrip .go{flex:none;font-size:13.5px;font-weight:600;color:var(--accent)}
+.nstrip b{display:block;font-size:14.5px;line-height:1.3}
+.nstrip small{display:block;font-size:12.5px;line-height:1.4;color:var(--muted);margin-top:1px}
+.nstrip small span{white-space:nowrap}
+.nstrip .go{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#fff;border:1px solid var(--rd-line);color:var(--ink2)}
+.nstrip .go svg{width:16px;height:16px}
 /* étiquette de type */
 .nxl{display:inline-flex;align-items:center;font:700 10.5px/1 var(--sans);letter-spacing:.05em;text-transform:uppercase;padding:4px 7px;border-radius:6px;white-space:nowrap}
 .nxl.t-source{color:var(--n-src);background:var(--n-src-bg)}.nxl.t-analyse{color:var(--n-ana);background:var(--n-ana-bg)}.nxl.t-avis{color:var(--n-av);background:var(--n-av-bg)}.nxl.t-question{color:var(--n-q);background:var(--n-q-bg)}
@@ -932,7 +953,7 @@ body.db-typing .nav,body.db-typing .bubble{display:none!important}
 .nxq+.nxn,.nxav-n+.nxn{border-top:0}
 .nxn-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .nxn-h .who{font-size:12.5px;color:var(--muted)}
-.nxn-h .st{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:#3a6fd8}
+.nxn-h .st,.nxr .st{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:#3a6fd8}
 .nxn-h .st i{width:8px;height:8px;border-radius:50%;border:1.5px solid #3a6fd8}
 .nxn.pend{background:#f5f8ff;border:1px solid #dfe8fb;border-radius:12px;padding:12px 13px;margin:4px 0 12px}
 .nxn.pend .hint{font-size:12.5px}
@@ -946,27 +967,38 @@ body.db-typing .nav,body.db-typing .bubble{display:none!important}
 .nxsrc>span{color:var(--n-src);font-weight:700;grid-row:span 2}
 .nxsrc b{font-weight:600;min-width:0}
 .nxsrc small{grid-column:2;color:var(--muted);font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.nxr{margin:0 0 9px 2px;padding:2px 0 2px 12px;border-left:2px solid var(--line);font-size:14px;line-height:1.45;color:var(--ink2)}
+.nxr{margin:0 0 9px 2px;padding:2px 0 2px 12px;border-left:2px solid var(--rd-line);font-size:14px;line-height:1.45;color:var(--ink2)}
 .nxr .who{font-size:12px;color:var(--muted);margin-bottom:1px}.nxr .who b{color:var(--ink)}
+.nxr.pend{border-left-color:#b9c8ec}
 .nxn-a{display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--muted)}
 .nxut{border:1px solid var(--line);border-radius:999px;padding:4px 11px;font:600 12.5px var(--sans);color:var(--ink2);background:#fff}
 .nxut b{font-weight:700;margin-left:2px}
 .nxut.on{color:var(--accent);border-color:#d9ccff;background:var(--accent-soft)}
+.nxrb{font:600 12.5px var(--sans);color:var(--accent)}
 .nxfl{font:600 12.5px var(--sans);color:var(--muted)}
+.nxbox{background:var(--rd);border:1px solid var(--rd-line);border-radius:12px;padding:10px 12px;margin-top:10px}
+.nxbox .dbbox textarea{margin-top:0;background:#fff;font-size:15px}
+.nxbox .dbbox input{width:100%;border:1px solid var(--line);border-radius:12px;padding:9px 12px;font:14px var(--sans);margin-top:8px;background:#fff}
+.nxbox .dbgo{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}
+.nxbox .dbgo .hint{flex:1 0 100%;font-size:12.5px}
+.nxbox .dbgo .btn{height:38px;padding:0 16px;font-size:14px}
+.nxbox .dbgo .btn.dark{background:#111;border-color:#111;color:#fff}
 .nxav{display:flex;align-items:center;gap:7px;margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:14px}
 .nxav b{margin-right:auto}
 .nxav span{font:700 11.5px/1 var(--sans);padding:4px 8px;border-radius:99px}
 .nxav .pour{color:var(--pro);background:var(--pro-soft)}.nxav .contre{color:var(--con);background:var(--con-soft)}
 .nxav-n{margin:4px 0 0}
 .nxempty{font-size:14.5px;color:var(--muted);margin:14px 0 4px;line-height:1.5}
-.nxfoot{position:sticky;bottom:calc(-16px - env(safe-area-inset-bottom));margin:14px calc(-1*var(--pad)) calc(-16px - env(safe-area-inset-bottom));padding:12px var(--pad) calc(14px + env(safe-area-inset-bottom));background:linear-gradient(rgba(255,255,255,.85),#fff 30%);border-top:1px solid var(--line)}
+.nxfoot{position:sticky;bottom:calc(-16px - env(safe-area-inset-bottom));margin:14px calc(-1*var(--pad)) calc(-16px - env(safe-area-inset-bottom));padding:12px var(--pad) calc(14px + env(safe-area-inset-bottom));background:linear-gradient(rgba(255,255,255,.85),#fff 30%);border-top:1px solid var(--line);z-index:2}
 .nxfoot .btn{width:100%}
 .nxfoot .hint{text-align:center;margin-top:8px}
 .nxs .btn.dark,#nx-go{background:#111;border-color:#111;color:#fff}
+.nxback{font:600 13.5px var(--sans);color:var(--accent);margin:0 0 10px;display:block}
+.nxarg-t{font:600 21px/1.25 var(--serif)!important;margin:10px 0 6px!important}
 /* écrire une note */
-.nxback{font:600 13.5px var(--sans);color:var(--accent);margin:0 0 10px}
 .nxw h3{font-size:19px!important;font-family:var(--serif);margin:0 0 4px}
 .nxlab{font:700 11.5px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:16px 0 8px}
+.nxsel{width:100%;font:15px/1.3 var(--sans);padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
 .nxtypes .opt{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:11px 11px 10px}
 .nxtypes .opt small{margin:0;line-height:1.35}
 .nxtypes .opt.on{border-color:var(--ink);background:#faf9f7;box-shadow:inset 0 0 0 1px var(--ink)}
@@ -975,12 +1007,26 @@ body.db-typing .nav,body.db-typing .bubble{display:none!important}
 .nxside .pour.on{background:var(--pro-soft);border-color:var(--pro);color:var(--pro)}
 .nxside .contre.on{background:var(--con-soft);border-color:var(--con);color:var(--con)}
 .nxw textarea{margin-top:14px;font-size:15.5px;line-height:1.5;min-height:118px}
-.nxw textarea:focus,.nxw input:focus{outline:none;border-color:var(--ink)}
-.nxw .hint a,.nxfoot .hint a,.nview .hint a{color:var(--accent);font-weight:600}
-/* volet « Notes des lecteurs » : tout, par point */
-.nv-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin:0 0 10px}
-.nv-f{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -14px 4px;padding:0 14px 4px}
-.nv-f::-webkit-scrollbar{display:none}
+.nxw textarea:focus,.nxw input:focus,.nxsel:focus,.nxbox textarea:focus{outline:none;border-color:var(--ink)}
+.nxs .hint a{color:var(--accent);font-weight:600}
+/* vue d'ensemble : feuille pleine hauteur */
+#sheet:has(.nxall){height:92vh}
+.nxall-h{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.nxall-h h3{font:600 22px/1.2 var(--serif)!important;margin:0!important}
+.nxall-p{font-size:13.5px!important;line-height:1.45;margin:6px 0 14px!important}
+.nxall-p a{color:var(--accent);font-weight:600}
+.nxdig{background:var(--rd);border:1px solid var(--rd-line);border-radius:14px;padding:12px 10px 10px;margin:0 0 14px}
+.nxdig-h{font:700 11.5px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 2px 9px}
+.nxdig-g{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:stretch}
+.nxdig-c{background:#fff;border-radius:11px;padding:9px 10px 4px;border-top:3px solid}
+.nxdig-c.pour{border-top-color:var(--pro)}.nxdig-c.contre{border-top-color:var(--con)}
+.nxdig-s{font:700 11.5px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.nxdig-c.pour .nxdig-s{color:var(--pro)}.nxdig-c.contre .nxdig-s{color:var(--con)}
+.nxdig-a{display:block;width:100%;text-align:left;padding:7px 0 8px;border-top:1px solid var(--line)}
+.nxdig-s+.nxdig-a{border-top:0}
+.nxdig-a>span{display:block;font:500 14.5px/1.3 var(--serif);color:var(--ink)}
+.nxdig-a small{display:block;font-size:12px;color:var(--muted);margin-top:3px}
+.nv-f{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 4px}
 .nv-f .chip{font-size:13px;padding:6px 11px}
 .nv-f .chip.on .nxd{box-shadow:0 0 0 1.5px #fff}
 .nv-g{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
@@ -996,11 +1042,14 @@ body.db-typing .nav,body.db-typing .bubble{display:none!important}
 .nxn.cp .nxut{padding:3px 9px;font-size:12px}
 .nxh{font-weight:600;color:var(--n-src);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 .nv-av,.nv-more{display:flex;align-items:center;gap:6px;width:100%;text-align:left;margin-top:10px;font-size:13.5px}
-.nv-av{padding:9px 12px;border-radius:12px;background:#faf9f7;border:1px solid var(--line)}
+.nv-av{padding:9px 12px;border-radius:12px;background:var(--rd);border:1px solid var(--rd-line)}
 .nv-av b{font-size:13.5px;margin-right:4px}
 .nv-av .go{margin-left:auto;font-weight:600;color:var(--accent)}
 .nv-more{font-weight:600;color:var(--accent);margin-top:8px}
-.nv-add{width:100%;margin-top:16px;font-size:14.5px}
+/* la bulle du chat : jamais sur une feuille de notes, ni sur un extrait, une invitation ou un repère */
+.bubble{transition:opacity .15s,transform .15s}
+.bubble.nxoff{opacity:0;transform:scale(.85);pointer-events:none}
+body:has(#sheet.on) .bubble{display:none!important}
 
 </style>
 </head>
@@ -1668,12 +1717,11 @@ function vSwipe(){
   track("swipe:debut"); document.body.classList.add("sw-on"); renderSwipe(0);
 }
 function swipePanels(m,f,hidden){
-  if(!f) return hidden?[]:[dbPanelSpec(m)]; const lg=f.logique?(typeof f.logique==="string"?{texte:f.logique}:f.logique):null, crit=f.critiques||[], mk=h=>hidden?maskHtml(h,m.P):h, P=[];
-  const nm=k=>hidden?"":nxMark(m.id,k);   // notes des lecteurs accrochées à chaque point (pas en mode « noms masqués »)
-  if((f.concret||[]).length) P.push({k:"concret",label:"Concrètement",html:mk(`<ul>${f.concret.map((x,i)=>`<li>${esc(x)}${nm("c"+i)}</li>`).join("")}</ul>`)});
-  if(lg) P.push({k:"pour",label:"Pourquoi",html:mk(`<p>${esc(lg.texte)}${nm("pq")}</p>`)});
-  if(crit.length) P.push({k:"contre",label:"Critiques",cnt:crit.length,html:mk(crit.slice(0,5).map((x,i)=>`<div class="q c"><div class="h">${esc(x.camp||x.qui||"")}</div><div class="x">${esc(firstSentence(x.texte))}${nm("k"+i)}</div></div>`).join(""))});
-  if(!hidden) P.push(dbPanelSpec(m));
+  if(!f) return []; const lg=f.logique?(typeof f.logique==="string"?{texte:f.logique}:f.logique):null, crit=f.critiques||[], mk=h=>hidden?maskHtml(h,m.P):h, P=[];
+  // Hors mode « noms masqués », chaque volet porte les notes des lecteurs (nxTab) ; sinon, le texte seul.
+  if((f.concret||[]).length) P.push({k:"concret",label:"Concrètement",html:hidden?mk(`<ul>${f.concret.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`):nxTab(m,"concret")});
+  if(lg) P.push({k:"pour",label:"Pourquoi",html:hidden?mk(`<p>${esc(lg.texte)}</p>`):nxTab(m,"pour")});
+  if(crit.length) P.push({k:"contre",label:"Critiques",cnt:crit.length,html:hidden?mk(crit.slice(0,5).map(x=>`<div class="q c"><div class="h">${esc(x.camp||x.qui||"")}</div><div class="x">${esc(firstSentence(x.texte))}</div></div>`).join("")):nxTab(m,"contre")});
   return P;
 }
 function toast(t){ const d=document.createElement("div"); d.className="flash"; d.style.cssText="background:var(--dark);color:#fff;font-size:15px;top:22%;animation-duration:2.2s"; d.textContent=t; document.body.appendChild(d); setTimeout(()=>d.remove(),2300); }
@@ -1892,12 +1940,27 @@ const DB_COM={
   {id:"n16",type:"avis",side:"contre",anchor:"k0",u:"vincent_g",v:4,ago:"il y a 50 min",t:"Même si le chiffre exact se discute, plusieurs économistes vont dans le même sens. Le risque pour l'emploi peu qualifié me paraît trop sérieux pour une hausse aussi brutale."},
   {id:"n17",type:"analyse",anchor:"k4",u:"oscar_l",v:10,ago:"hier",t:"L'écart entre 22 € nets et 55 € de coût vient des cotisations et de la baisse des allègements quand le salaire s'éloigne du Smic. À +200 €, le rapport ne serait pas forcément le même : tout dépend de la façon dont ces allègements seraient revus."},
   {id:"c2",type:"analyse",anchor:"",u:"nadia_k",v:23,ago:"il y a 5 h",t:"Comparaison utile avec l'Allemagne : le salaire minimum y est fixé par une commission où siègent syndicats et patronat. Ce choix de méthode change beaucoup la façon dont une hausse est acceptée par les entreprises.",rep:[]},
-  {id:"c11",type:"analyse",anchor:"",u:"camille_r",v:17,ago:"il y a 2 h",t:"L'indexation sur l'inflation existe déjà pour le Smic : la nouveauté est de l'étendre à tous les salaires. C'est cette extension qui fait le plus débat chez les économistes."}],
+  {id:"c11",type:"analyse",anchor:"",u:"camille_r",v:17,ago:"il y a 2 h",t:"L'indexation sur l'inflation existe déjà pour le Smic : la nouveauté est de l'étendre à tous les salaires. C'est cette extension qui fait le plus débat chez les économistes."},
+  {id:"n20",type:"avis",side:"pour",anchor:"",u:"karim_d",v:6,ago:"il y a 9 h",t:"Depuis des années, les salaires du bas de l'échelle suivent à peine les prix. Une hausse franche me semble plus juste que des petits coups de pouce qui ne rattrapent jamais l'inflation."},
+  {id:"n21",type:"avis",side:"contre",anchor:"",u:"claire_m",v:5,ago:"il y a 6 h",t:"Je travaille dans une agence d'intérim : à chaque hausse du Smic, les entreprises clientes réduisent d'abord les missions courtes. Je crains que ce soient les moins qualifiés qui paient la note."},
+  {id:"n23",type:"avis",side:"contre",anchor:"",u:"thierry_b",v:4,ago:"hier",t:"Avec un carnet de commandes déjà fragile, mon entreprise de nettoyage ne pourra pas répercuter 15 % de hausse sur ses clients du jour au lendemain."},
+  {id:"n24",type:"avis",side:"pour",anchor:"",u:"marie_t",v:3,ago:"il y a 3 h",t:"Plus de salaire, c'est plus de cotisations : je trouve que cet effet sur les comptes de la Sécurité sociale est trop peu discuté."}],
  "rn-3-1":[
   {id:"c4",type:"analyse",anchor:"c0",u:"marc_v",v:12,ago:"hier",t:"Les peines planchers ont déjà existé en France. Avant d'en débattre, il faudrait regarder les évaluations publiées sur leur application et leur effet sur la récidive : c'est la meilleure base pour comparer avec la proposition.",rep:[]},
   {id:"n30",type:"source",anchor:"c1",u:"jb_lyon",v:7,ago:"il y a 2 j",t:"Pour aller plus loin sur ces chiffres d'application, le service statistique du ministère de la Justice publie ses études dans la collection Infostat Justice.",src:["Ministère de la Justice · Infostat Justice"],url:"https://www.justice.gouv.fr/"}],
  "garantir-une-retraite-digne-1":[
   {id:"c5",type:"analyse",anchor:"c1",u:"sofia_b",v:19,ago:"il y a 4 h",t:"Pour comparer les candidats, il faut regarder deux paramètres à la fois : l'âge légal et la durée de cotisation. Revenir à 60 ans avec 40 annuités ne touche pas les mêmes personnes qu'un simple retour à 62 ans.",src:["Conseil d'orientation des retraites : rapport annuel"],url:"https://www.cor-retraites.fr/",rep:[]}]
+};
+/* « Les arguments les plus repris » (repris de la variante B) : synthèse des avis, écrite à la main pour la démo.
+   Dans le vrai produit, l'équipe de modération la tient à jour à partir des avis publiés. ids = les avis qui portent l'argument. */
+const DB_DIG={
+ "augmenter-les-salaires-1":{
+  pour:[{t:"Rattraper le pouvoir d'achat perdu face aux prix",ids:["n5","n20"]},
+        {t:"Plus de cotisations pour la Sécurité sociale et les retraites",ids:["n12","n24"]},
+        {t:"Un chiffre de 230 000 emplois dont la méthode n'est pas publique",ids:["n15"]}],
+  contre:[{t:"Un coût difficile à absorber pour les petites entreprises",ids:["n6","n23"]},
+          {t:"Un risque pour l'emploi des moins qualifiés",ids:["n16","n21"]},
+          {t:"Un effet de relance réduit par les importations",ids:["n11"]}]}
 };
 const DB_AGO={"augmenter-les-salaires-1":"il y a 1 h","rn-3-1":"hier","garantir-une-retraite-digne-1":"il y a 4 h"};
 const DB_TH=[
@@ -1954,14 +2017,12 @@ function dbPanel(mid){
     ${th.length?`<div class="dbrel"><b>Discussions liées</b>${th.map(t=>`<a href="#/forum/${t.id}">${esc(t.t)}</a>`).join("")}</div>`:""}
     <a class="src" href="#/forum/nouveau?m=${encodeURIComponent(mid)}">+ Ouvrir une discussion plus large</a></div>`;
 }
-// Variante A : le 4e volet devient la vue d'ensemble des notes des lecteurs (clé "forum" gardée : liens « ?forum » du forum).
-const dbPanelSpec=m=>({k:"forum",label:"Notes des lecteurs",cnt:nxNotes(m.id).length,html:nxPanel(m.id)});
 /* le volet s'adapte à son contenu (réponse ouverte, message envoyé, repère mis à jour…) sans qu'on change d'onglet */
 function dbFit(){ document.querySelectorAll('.swiper>.panel').forEach(p=>{ if(p._ro) return; p._ro=new ResizeObserver(()=>{ const sw=p.parentElement, ps=[...sw.children], st=ps.length>1?ps[1].offsetLeft-ps[0].offsetLeft:1;
   if(Math.round(sw.scrollLeft/st)===ps.indexOf(p)) sw.style.height=p.offsetHeight+"px"; }); p._ro.observe(p); }); }
 new MutationObserver(()=>dbFit()).observe(document.documentElement,{childList:true,subtree:true});
-function dbOpenForumTab(){ const dv=document.querySelector(".dive"); if(!dv) return; const tabs=[...dv.querySelectorAll(".tabs .chip")], i=[...dv.querySelectorAll(".swiper .panel")].findIndex(p=>p.dataset.k==="forum");
-  if(i<0) return; tabs[i].click(); setTimeout(()=>scrollTo({top:dv.getBoundingClientRect().top+scrollY-64,behavior:"smooth"}),80); }
+// « ?forum » (liens du forum, notifications) : ouvre la vue d'ensemble des notes de lecteurs de la carte.
+function dbOpenForumTab(){ const h=location.hash.match(/^#\/m\/([^?]+)/); if(h&&MID[decodeURIComponent(h[1])]) nxAll(decodeURIComponent(h[1])); }
 /* Le forum mélange deux choses : les discussions créées par les lecteurs, et les cartes de mesures où l'on discute. */
 function dbItems(f){
   f=f||{};
@@ -2056,7 +2117,8 @@ function dbRulesThen(done,back){
 }
 const DB_REGLES=[["On explique, on ne milite pas.","Un avis est bienvenu s'il dit pourquoi, et il sera affiché comme un avis. Pas de « votez X » : parle de ce que change la mesure, pour qui, et pourquoi."],["On donne ses sources quand on peut.","Un lien aide les autres à vérifier un fait ou un chiffre."],["On respecte les gens.","On critique des idées, jamais des personnes, ni les candidats, ni les autres membres."],["On reste sur le sujet.","Celui de la mesure ou de la discussion."],["Pas de données personnelles.","Ni les tiennes, ni celles des autres."]];
 function dbSheet(h){ $("#sheet").innerHTML=`<div class="grab"></div>`+h; $("#sheet").classList.add("on"); $("#sheet-bg").classList.add("on"); }
-const dbRefresh=el=>{ const pn=el&&el.closest&&el.closest(".dbpanel"); if(pn){ pn.outerHTML=dbPanel(pn.dataset.mid); return; } const y=scrollY; route(); scrollTo(0,y); };
+const dbRefresh=el=>{ if(el&&el.closest&&el.closest(".nxs")){ NXREP=null; return nxRefresh(true); }   // réponse envoyée depuis une feuille de notes : on la rouvre
+  const pn=el&&el.closest&&el.closest(".dbpanel"); if(pn){ pn.outerHTML=dbPanel(pn.dataset.mid); return; } const y=scrollY; route(); scrollTo(0,y); };
 document.addEventListener("click",e=>{
   const v=e.target.closest("[data-dbv]");
   if(v){ e.preventDefault(); if(!USER&&!LS.get("debat:essai")){ LS.set("debat:essai",1); }   // démo : on laisse voter
@@ -2113,7 +2175,7 @@ function dbBadge(){ const n=dbUnread();
   document.querySelectorAll('.nav a[data-n="profil"]').forEach(a=>{ let b=a.querySelector(".dbbadge"); if(!n){ if(b) b.remove(); return; } if(!b){ b=document.createElement("span"); b.className="dbbadge"; a.appendChild(b); } b.textContent=n>9?"9+":n; });
   const fr=$("#v1"); try{ const d=fr&&fr.contentDocument, x=d&&d.getElementById("dbp-n"); if(x) x.textContent=n?plural(n,"nouvelle notification","nouvelles notifications"):"Aucune nouvelle notification"; }catch(e){} }
 setInterval(()=>{ if(dbSync()&&/^#\/(forum|m\/|swipe)/.test(location.hash)&&!document.activeElement.closest?.(".dbbox,.dbnew,.nxw")) dbRefreshSoft(); },3000);
-function dbRefreshSoft(){ if(document.querySelector(".nview,.nmk")) return nxRefresh(); const pn=document.querySelector(".dbpanel"); if(pn){ pn.outerHTML=dbPanel(pn.dataset.mid); return; } if(/^#\/forum/.test(location.hash)){ const y=scrollY; route(); scrollTo(0,y); } }
+function dbRefreshSoft(){ if(document.querySelector(".nxtab,.nstrip")) return nxRefresh(); const pn=document.querySelector(".dbpanel"); if(pn){ pn.outerHTML=dbPanel(pn.dataset.mid); return; } if(/^#\/forum/.test(location.hash)){ const y=scrollY; route(); scrollTo(0,y); } }
 const dbActLink=()=>{ const n=dbUnread(); return `<a class="dbact" href="#/forum/activite">🔔 Mon activité${n?` <span class="dbbadge in">${n}</span>`:""}</a>`; };
 function vForumActivite(){
   backTop("Mon activité"); dbSync();
@@ -2145,31 +2207,38 @@ document.addEventListener("click",e=>{
 document.addEventListener("change",e=>{ const k=e.target.dataset&&e.target.dataset.dbpref; if(!k) return; const P=LS.get("debat:prefs")||{rep:1,suivi:1,pub:1,push:0}; P[k]=e.target.checked?1:0; LS.set("debat:prefs",P); });
 addEventListener("load",()=>setTimeout(dbSync,500));
 
-/* ---------- Notes des lecteurs : variante A, « notes dans la marge » (démo) ----------
-   Les contributions s'accrochent à un point précis de la carte (une ligne de « Concrètement », le « Pourquoi », une critique).
-   - Dans la lecture : sous chaque point annoté, un repère qui dit ce qu'il y a (« 2 sources · 1 avis ») ; ailleurs, un petit + discret.
-   - En touchant le repère : une feuille sur ce point. On garde sa place dans la carte, le point est rappelé en haut.
-     Sources, analyses et questions d'abord ; les avis ensuite, à part, avec leur camp, en alternance pour / contre (jamais triés par nombre).
-   - Le 4e volet (« Notes des lecteurs ») montre tout, rangé par point, avec des filtres par type.
-   - Écrire : type, (camp pour un avis), texte, lien ; puis les règles et la relecture de Zak (dbSubmit). Le contenu de la carte ne change jamais. */
+/* ---------- Notes de lecteurs (démo) ----------
+   Les contributions des lecteurs s'accrochent à un point précis de la carte (une ligne de « Concrètement », le « Pourquoi », une critique).
+   Règle visuelle : ce qu'écrivent les lecteurs est sur fond beige, la fiche reste sur fond blanc. Le contenu de la carte ne change jamais.
+   - Dans la lecture : chaque point se touche pour ouvrir ses notes. Sous un point annoté, un repère qui dit ce qu'il y a (« 2 sources · 1 avis ») ;
+     dans chaque volet, la note la plus utile (jamais un avis : une opinion seule casserait l'équilibre) est montrée en extrait. En fin de volet, une invitation.
+   - La feuille d'un point : le point rappelé en haut ; sources, analyses et questions (on peut répondre à une question) ; puis les avis, à part,
+     avec leur camp, en alternance pour / contre (jamais triés par nombre).
+   - Le bandeau sous le résumé ouvre la vue d'ensemble : les arguments les plus repris (pour / contre), puis toutes les notes par point, filtrables.
+   - Écrire : type, camp pour un avis, texte, lien ; puis les règles et la relecture du forum (dbSubmit). */
 const NX_T={
-  source:{l:"Source",one:"source",pl:"sources",s:"Un lien qui confirme, nuance ou corrige ce point",ph:"Que dit ta source sur ce point ? Résume-la en une ou deux phrases."},
+  source:{l:"Source",one:"source",pl:"sources",s:"Un lien qui confirme, nuance ou corrige",ph:"Que dit ta source sur ce point ? Résume-la en une ou deux phrases."},
   analyse:{l:"Analyse",one:"analyse",pl:"analyses",s:"Un éclairage argumenté, sans prendre parti",ph:"Qu'est-ce qui aide à comprendre ce point ? Un contexte, un chiffre, une comparaison…"},
   avis:{l:"Avis",one:"avis",pl:"avis",s:"Ton point de vue, pour ou contre la mesure",ph:"Ce que tu en penses, et pourquoi. Ce sera affiché comme un avis."},
   question:{l:"Question",one:"question",pl:"questions",s:"Ce qui n'est pas clair, ou ce qui manque",ph:"Qu'est-ce qui te manque pour comprendre ce point ?"}};
 const NX_ORD=["source","analyse","avis","question"];
-const NX_ICO=`<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H9l-5 4z"/><path d="M8 8.5h8M8 12h5"/></svg>`;
+// l'invitation en fin de volet, avec le type déjà choisi
+const NX_ASK={concret:{b:"Une source ou une précision à ajouter ?",s:"Un chiffre officiel, un texte, un article qui éclaire ce que change la mesure.",type:"source"},
+  pour:{b:"Un argument en faveur qui manque ?",s:"Ce qui plaide pour la mesure et que la fiche ne dit pas.",type:"avis",side:"pour"},
+  contre:{b:"Une objection que personne n'a faite ?",s:"Ce qui plaide contre la mesure et que la fiche ne dit pas.",type:"avis",side:"contre"}};
+const NX_ICO=`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c1.9.7 3.1 2.4 3.5 5.2"/></svg>`;
 const nxN=(t,n)=>n+" "+(n>1?NX_T[t].pl:NX_T[t].one);
 const nxCnt=L=>NX_ORD.map(t=>[t,L.filter(c=>c.type===t).length]).filter(x=>x[1]);
 const nxLab=c=>`<span class="nxl t-${c.type}${c.type==="avis"&&c.side?" "+c.side:""}">${NX_T[c.type].l}${c.type==="avis"&&c.side?" · "+c.side:""}</span>`;
-/* les points d'accroche d'une carte, dans l'ordre de lecture */
+const nxCol=u=>["#8a7f72","#6f86a8","#9a7aa8","#6f9a86","#a8876f","#7f8fa0"][[...String(u)].reduce((n,ch)=>n+ch.charCodeAt(0),0)%6];
+/* les points d'accroche d'une carte, dans l'ordre de lecture (t = volet) */
 function nxAnchors(m){
   const f=ficheOf(m.id), A=[];
   if(f){ const lg=f.logique?(typeof f.logique==="string"?{texte:f.logique}:f.logique):null;
-    (f.concret||[]).forEach((x,i)=>A.push({k:"c"+i,tab:"Concrètement",txt:x}));
-    if(lg) A.push({k:"pq",tab:"Pourquoi "+C[m.P].cand+" le propose",txt:lg.texte});
-    (f.critiques||[]).slice(0,5).forEach((x,i)=>A.push({k:"k"+i,tab:"Critique · "+(x.camp||x.qui||""),txt:firstSentence(x.texte)})); }
-  A.push({k:"",tab:"La mesure en général",txt:m.t});
+    (f.concret||[]).forEach((x,i)=>A.push({k:"c"+i,t:"concret",tab:"Concrètement",txt:x}));
+    if(lg) A.push({k:"pq",t:"pour",tab:"Pourquoi "+C[m.P].cand+" le propose",txt:lg.texte});
+    (f.critiques||[]).slice(0,5).forEach((x,i)=>A.push({k:"k"+i,t:"contre",tab:"Critique · "+(x.camp||x.qui||""),camp:x.camp||x.qui||"",txt:firstSentence(x.texte)})); }
+  A.push({k:"",t:"",tab:"La mesure en général",txt:m.t});
   return A;
 }
 const nxAnchor=(m,k)=>nxAnchors(m).find(a=>a.k===k)||nxAnchors(m).pop();
@@ -2189,54 +2258,112 @@ function nxSort(L,k){
   for(let i=0;i<Math.max(a.length,b.length);i++){ if(a[i]) alt.push(a[i]); if(b[i]) alt.push(b[i]); }
   return {info:[...by("source"),...by("analyse"),...by("question")],avis:alt,pro:pro.length,con:con.length};
 }
-/* le repère dans la lecture */
-function nxMark(mid,k){
+/* dans un volet, la note montrée en extrait : la plus utile, jamais un avis */
+function nxBest(mid,keys){ return nxNotes(mid).filter(c=>c.type!=="avis"&&keys.includes(c.anchor)).sort((a,b)=>dbV(b)-dbV(a))[0]||null; }
+/* le repère sous un point : rien s'il n'y a rien ; l'extrait si c'est le point de la note la plus utile du volet ; sinon les types en un coup d'œil */
+function nxMark(mid,k,best){
   const L=nxNotes(mid).filter(c=>c.anchor===k), pend=nxPending(mid,k).length, d=`data-nx="${esc(mid)}|${k}"`;
-  if(!L.length&&!pend) return `<button class="nmk add" ${d} aria-label="Ajouter une source, une analyse, un avis ou une question sur ce point">+</button>`;
-  return `<button class="nmk" ${d} aria-label="Voir les notes des lecteurs sur ce point">${nxCnt(L).map(([t,n])=>`<span class="t-${t}"><i></i>${nxN(t,n)}</span>`).join("")}${pend?`<span class="t-pend"><i></i>${L.length?"":"ta note "}en relecture</span>`:""}</button>`;
+  const pendH=pend?`<span class="t-pend"><i></i>${L.length?"":"ta note "}en relecture</span>`:"";
+  if(best&&best.anchor===k){ const rest=nxCnt(L.filter(c=>c.id!==best.id));
+    return `<button class="nxex" ${d}><span class="nxex-h">${nxLab(best)}<span class="who">@${esc(best.u)} · ▲ ${dbV(best)}</span></span>
+      <span class="nxex-x">${esc(best.t)}</span>${rest.length||pend?`<span class="nxex-f">${rest.length?`<span>Aussi ${rest.map(([t,n])=>nxN(t,n)).join(" · ")}</span>`:""}${pendH}</span>`:""}</button>`; }
+  if(!L.length&&!pend) return "";
+  return `<button class="nmk" ${d} aria-label="Voir les notes de lecteurs sur ce point">${nxCnt(L).map(([t,n])=>`<span class="t-${t}"><i></i>${nxN(t,n)}</span>`).join("")}${pendH}</button>`;
 }
-/* le bandeau d'entrée, au-dessus de « Pour aller plus loin » */
+/* un volet de la carte avec ses notes : chaque point se touche, un extrait au plus, l'invitation à la fin */
+function nxTab(m,tab){
+  const f=ficheOf(m.id), mid=m.id, A=nxAnchors(m).filter(a=>a.t===tab), best=nxBest(mid,A.map(a=>a.k)), Q=NX_ASK[tab], d=a=>`data-nx="${esc(mid)}|${a.k}"`;
+  const body=tab==="concret"?`<ul>${A.map(a=>`<li class="nxpt" ${d(a)}>${esc(a.txt)}${nxMark(mid,a.k,best)}</li>`).join("")}</ul>`
+    :tab==="pour"?A.map(a=>`<div class="nxpt" ${d(a)}><p>${esc(a.txt)}</p>${nxMark(mid,a.k,best)}</div>`).join("")
+    :A.map(a=>`<div class="q c nxpt" ${d(a)}><div class="h">${esc(a.camp)}</div><div class="x">${esc(a.txt)}</div>${nxMark(mid,a.k,best)}</div>`).join("");
+  return `<div class="nxtab" data-mid="${esc(mid)}" data-tab="${tab}">${body}
+    <button class="nxask" data-nxask="${esc(mid)}|${tab}"><span><b>${Q.b}</b><small>${Q.s}</small></span><span class="go">Écrire</span></button></div>`;
+}
+/* le bandeau sous le résumé : qui a contribué, quoi, et l'accès à la vue d'ensemble */
 function nxStrip(m){
-  const L=nxNotes(m.id), n=L.length;
-  return `<button class="nstrip" data-nxall="${esc(m.id)}"><span class="ic">${NX_ICO}</span><span class="tx"><span class="hd"><b>${n?plural(n,"note de lecteur","notes de lecteurs"):"Notes des lecteurs"}</b><span class="go">${n?"Tout voir ›":"Ajouter ›"}</span></span>
-    <small>${n?nxCnt(L).map(([t,c])=>`<span class="t-${t}"><i class="nxd t-${t}"></i>${nxN(t,c)}</span>`).join(""):"Pas encore de note. Une source, une analyse, un avis ? Touche + à côté d'un point."}</small></span></button>`;
+  const L=nxNotes(m.id), n=L.length, us=[...new Set(L.map(c=>c.u))].slice(0,3);
+  return `<button class="nstrip${n?"":" zero"}" data-nxall="${esc(m.id)}"><span class="nx-ini">${n?us.map(u=>`<i style="background:${nxCol(u)}">${esc(u[0].toUpperCase())}</i>`).join(""):`<i class="ic">${NX_ICO}</i>`}</span>
+    <span class="tx"><b>${n?plural(n,"note de lecteur","notes de lecteurs"):"Notes de lecteurs"}</b><small>${n?nxCnt(L).map(([t,c])=>`<span>${nxN(t,c)}</span>`).join(" · "):"Pas encore de note. Touche un point de la carte pour en ajouter une."}</small></span>
+    <span class="go" aria-hidden="true">${ICO.chev}</span></button>`;
 }
 /* une note */
+let NXREP=null;   // question à laquelle on est en train de répondre
 function nxNote(c,compact){
   const on=(dbVotes()[c.id]||0)>0, lab=(c.src||[])[0]||(c.url?host(c.url):"");
   const src=!lab?"":c.url?`<a class="nxsrc" href="${esc(c.url)}" target="_blank" rel="noopener"><span>↗</span><b>${esc(lab)}</b><small>${esc(host(c.url))}</small></a>`:`<div class="nxsrc"><span>↗</span><b>${esc(lab)}</b></div>`;
   const ut=`<button class="nxut${on?" on":""}" data-nxv="${c.id}" aria-pressed="${on}">▲ Utile <b>${dbV(c)}</b></button>`;
-  return `<div class="nxn${c.type==="avis"?" nx-av nx-"+(c.side==="pour"?"pour":"contre"):""}${compact?" cp":""}">
-    <div class="nxn-h">${nxLab(c)}<span class="who">@${esc(c.u)}${c.mine&&c.u!=="toi"?" (toi)":""} · ${esc(c.ago)}</span></div>
-    ${compact?`<p class="clamp">${esc(c.t)}</p><div class="nxn-a">${ut}${lab?(c.url?`<a class="nxh" href="${esc(c.url)}" target="_blank" rel="noopener">↗ ${esc(host(c.url))}</a>`:`<span class="nxh">↗ ${esc(lab)}</span>`):""}${(c.rep||[]).length?`<span>${plural(c.rep.length,"réponse","réponses")}</span>`:""}</div></div>`
-    :`<p>${esc(c.t)}</p>${src}${(c.rep||[]).map(r=>`<div class="nxr"><div class="who"><b>@${esc(r.u)}</b> · ${esc(r.ago)}</div>${esc(r.t)}</div>`).join("")}
-    <div class="nxn-a">${ut}<span style="flex:1"></span><button class="nxfl" data-dbflag>Signaler</button></div></div>`}`;
+  const myR=dbMine().filter(x=>x.parent===c.id), R=[...(c.rep||[]),...myR.filter(dbIsPub).map(x=>({u:x.u,ago:dbAgo(x.ts),t:x.texte}))], pR=myR.filter(x=>!dbIsPub(x));
+  const who=`<span class="who">@${esc(c.u)}${c.mine&&c.u!=="toi"?" (toi)":""} · ${esc(c.ago)}</span>`;
+  if(compact) return `<div class="nxn cp${c.type==="avis"?" nx-av nx-"+(c.side==="pour"?"pour":"contre"):""}"><div class="nxn-h">${nxLab(c)}${who}</div><p class="clamp">${esc(c.t)}</p>
+    <div class="nxn-a">${ut}${lab?(c.url?`<a class="nxh" href="${esc(c.url)}" target="_blank" rel="noopener">↗ ${esc(host(c.url))}</a>`:`<span class="nxh">↗ ${esc(lab)}</span>`):""}${R.length?`<span>${plural(R.length,"réponse","réponses")}</span>`:""}</div></div>`;
+  return `<div class="nxn${c.type==="avis"?" nx-av nx-"+(c.side==="pour"?"pour":"contre"):""}"><div class="nxn-h">${nxLab(c)}${who}</div><p>${esc(c.t)}</p>${src}
+    ${R.map(r=>`<div class="nxr"><div class="who"><b>@${esc(r.u)}</b> · ${esc(r.ago)}</div>${esc(r.t)}</div>`).join("")}
+    ${pR.map(x=>`<div class="nxr pend"><div class="who"><b>@${esc(x.u)}</b> · <span class="st">En attente de relecture</span></div>${esc(x.texte)}</div>`).join("")}
+    <div class="nxn-a">${ut}${c.type==="question"&&!c.mine?`<button class="nxrb" data-nxrep="${c.id}">${R.length?"Répondre aussi":"Répondre"}</button>`:""}<span style="flex:1"></span><button class="nxfl" data-dbflag>Signaler</button></div>
+    ${NXREP===c.id?`<div class="nxbox dbrbox">${dbBox(NXO.mid,c.id,"Ta réponse, avec une source si tu peux…",true)}</div>`:""}</div>`;
 }
 const nxPend=x=>`<div class="nxn pend"><div class="nxn-h">${nxLab(x)}<span class="st"><i></i>En attente de relecture</span></div><p>${esc(x.texte)}</p>${x.url?`<div class="nxsrc"><span>↗</span><b>${esc(host(x.url))}</b></div>`:""}
   <p class="hint" style="margin:0">Toi seul la vois pour l'instant. Elle sera publiée ici après relecture par l'équipe de modération.</p></div>`;
+const nxRules=`<a href="#" data-dbrules>Règles</a>`;
 /* la feuille d'un point */
-let NXO=null, NXJUST=false;   // NXJUST : on vient d'envoyer une note (message de confirmation)
-function nxOpen(mid,k,top){
-  const m=MID[mid]; if(!m) return; NXO={mid,k};
+let NXO=null, NXJUST=false;   // NXO : feuille ouverte {mid,k} ou {mid,all} ; NXJUST : on vient d'envoyer une note
+function nxOpen(mid,k,top,from){
+  const m=MID[mid]; if(!m) return; if(from!=null) NXO={mid,k,from}; else NXO={mid,k,from:NXO&&NXO.mid===mid?NXO.from:""};
   const A=nxAnchor(m,k), L=nxNotes(mid).filter(c=>c.anchor===k), S=nxSort(L,k), pend=nxPending(mid,k), y=$("#sheet").scrollTop;
   dbSheet(`<div class="nxs" data-mid="${esc(mid)}" data-k="${k}">
+    ${NXO.from==="all"?`<button class="nxback" data-nxall="${esc(mid)}">‹ Toutes les notes</button>`:""}
     ${NXJUST?`<div class="nxok">✓ Merci ! Ta note part en relecture. Tu seras prévenu quand elle sera publiée.</div>`:""}
     <div class="nxs-h">${esc(A.tab)}</div><blockquote class="nxq">${esc(A.txt)}</blockquote>
     ${pend.map(nxPend).join("")}${S.info.map(c=>nxNote(c)).join("")}
     ${S.avis.length?`<div class="nxav"><b>Avis de lecteurs</b>${S.pro?`<span class="pour">${S.pro} pour</span>`:""}${S.con?`<span class="contre">${S.con} contre</span>`:""}</div><p class="hint nxav-n">Des points de vue personnels, affichés en alternance pour et contre.</p>${S.avis.map(c=>nxNote(c)).join("")}`:""}
     ${L.length||pend.length?"":`<p class="nxempty">Personne n'a encore rien ajouté sur ce point. Une source, une analyse, une question ou un avis ?</p>`}
     <div class="nxfoot"><button class="btn dark" data-nxw="${esc(mid)}|${k}">+ Ajouter une note sur ce point</button>
-      <p class="hint">Chaque note est relue par l'équipe de modération avant d'être publiée · <a href="#" data-dbrules>Règles</a></p></div></div>`);
+      <p class="hint">Chaque note est relue par l'équipe de modération avant d'être publiée · ${nxRules}</p></div></div>`);
   $("#sheet").scrollTop=top?0:y; NXJUST=false;
+  if(NXREP){ const t=$("#sheet .nxbox textarea"); if(t){ t.closest(".nxbox").scrollIntoView({block:"center"}); t.focus(); } }
 }
-/* écrire une note : le brouillon reste si on change de type ou si on revient des règles */
+/* la vue d'ensemble (feuille pleine hauteur) : les arguments les plus repris, puis toutes les notes rangées par point */
+let NXF="";
+function nxAll(mid,keep){
+  const m=MID[mid]; if(!m) return; NXO={mid,all:true}; NXREP=null;
+  const L=nxNotes(mid), pend=nxPending(mid), F=L.filter(c=>!NXF||c.type===NXF), th=DB_TH.filter(t=>t.m.includes(mid)), D=DB_DIG[mid], y=$("#sheet").scrollTop;
+  const G=nxAnchors(m).map(a=>({a,L:F.filter(c=>c.anchor===a.k)})).filter(g=>g.L.length);
+  const col=s=>`<div class="nxdig-c ${s}"><div class="nxdig-s">${s==="pour"?"Pour":"Contre"}</div>${D[s].map((a,i)=>`<button class="nxdig-a" data-nxarg="${esc(mid)}|${s}|${i}"><span>${esc(a.t)}</span><small>${plural(a.ids.length,"lecteur","lecteurs")} ›</small></button>`).join("")}</div>`;
+  dbSheet(`<div class="nxs nxall" data-mid="${esc(mid)}">
+    <div class="nxall-h"><h3>Notes de lecteurs</h3>${dbFollowBtn(mid)}</div>
+    <p class="nxall-p">${L.length?`${plural(L.length,"note","notes")} de lecteurs, accrochées aux points de la carte et relues par l'équipe de modération. Elles complètent la fiche, elles ne la modifient pas.`:"Personne n'a encore rien ajouté sur cette carte. Touche un point de la carte, ou ajoute une note sur la mesure en général."} ${nxRules} ${DBDEMO}</p>
+    ${D?`<div class="nxdig"><div class="nxdig-h">Les arguments les plus repris</div><div class="nxdig-g">${col("pour")}${col("contre")}</div></div>`:""}
+    ${L.length>2?`<div class="nv-f">${[["","Tout",L.length],...nxCnt(L).map(([t,n])=>[t,NX_T[t].pl[0].toUpperCase()+NX_T[t].pl.slice(1),n])].map(([t,l,n])=>`<button class="chip${NXF===t?" on":""}" data-nxf="${t}">${t?`<i class="nxd t-${t}"></i>`:""}${l} <small>${n}</small></button>`).join("")}</div>`:""}
+    ${pend.length?`<div class="nv-g"><div class="nv-gh"><span>Tes notes</span></div>${pend.map(nxPend).join("")}</div>`:""}
+    ${G.map(({a,L})=>{ const S=nxSort(L,a.k), d=`data-nx="${esc(mid)}|${a.k}" data-from="all"`;
+      // « Tout » : au plus 2 notes factuelles par point, et les avis résumés (jamais un seul camp affiché). Avec un filtre : toutes les notes de ce type.
+      const shown=NXF?[...S.info,...S.avis]:S.info.slice(0,2), more=L.length-shown.length-(NXF?0:S.avis.length);
+      return `<div class="nv-g"><button class="nv-gh" ${d}><span>${esc(a.tab)}</span><q>${esc(a.txt)}</q></button>${shown.map(c=>nxNote(c,true)).join("")}
+        ${!NXF&&S.avis.length?`<button class="nv-av" ${d}><b>Avis</b>${S.pro?`<span class="nxl t-avis pour">${S.pro} pour</span>`:""}${S.con?`<span class="nxl t-avis contre">${S.con} contre</span>`:""}<span class="go">Lire ›</span></button>`:""}
+        ${more>0?`<button class="nv-more" ${d}>${plural(more,"autre note","autres notes")} sur ce point ›</button>`:""}</div>`; }).join("")}
+    ${th.length?`<div class="dbrel"><b>Discussions liées</b>${th.map(t=>`<a href="#/forum/${t.id}">${esc(t.t)}</a>`).join("")}</div>`:""}
+    <a class="src" style="margin-top:12px" href="#/forum/nouveau?m=${encodeURIComponent(mid)}">+ Ouvrir une discussion plus large</a>
+    <div class="nxfoot"><button class="btn dark" data-nxask="${esc(mid)}|all">+ Ajouter une note</button></div></div>`);
+  $("#sheet").scrollTop=keep?y:0;
+}
+/* un argument du résumé : les avis qui le portent */
+function nxArg(mid,side,i){
+  const a=DB_DIG[mid][side][+i], L=nxNotes(mid).filter(c=>a.ids.includes(c.id)); NXO={mid,arg:[side,i]};
+  dbSheet(`<div class="nxs"><button class="nxback" data-nxall="${esc(mid)}">‹ Toutes les notes</button>
+    <span class="nxl t-avis ${side}">Argument ${side}</span><h3 class="nxarg-t">${esc(a.t)}</h3>
+    <p class="hint" style="margin:0 0 4px">Repris par ${plural(a.ids.length,"lecteur","lecteurs")}. Leurs avis :</p>${L.map(c=>nxNote(c)).join("")}</div>`);
+  $("#sheet").scrollTop=0;
+}
+/* écrire une note : le brouillon reste si on change de type ou si on revient des règles.
+   Depuis un point, le point est fixé ; depuis une invitation ou la vue d'ensemble, on choisit le point (par défaut : la mesure en général). */
 let NXW=null;
-const nxKeep=()=>{ if(!NXW) return; const t=$("#nx-t"), u=$("#nx-u"); if(t) NXW.t=t.value; if(u) NXW.u=u.value; };
-function nxWrite(mid,k){
-  if(!NXW||NXW.mid!==mid||NXW.k!==k) NXW={mid,k,type:"",side:"",t:"",u:""};
-  const A=nxAnchor(MID[mid],k), T=NXW.type;
-  dbSheet(`<div class="nxs nxw"><button class="nxback" data-nx="${esc(mid)}|${k}">‹ Les notes sur ce point</button>
-    <h3>Ajouter une note</h3><blockquote class="nxq sm">${esc(A.txt)}</blockquote>
+const nxKeep=()=>{ if(!NXW) return; const t=$("#nx-t"), u=$("#nx-u"), s=$("#nx-k"); if(t) NXW.t=t.value; if(u) NXW.u=u.value; if(s) NXW.k=s.value; };
+function nxWrite(mid,k,o){
+  if(o||!NXW||NXW.mid!==mid||NXW.k!==k) NXW={mid,k,type:"",side:"",t:"",u:"",pick:null,...(o||{})};
+  const m=MID[mid], A=nxAnchor(m,NXW.k), T=NXW.type, P=NXW.pick?nxAnchors(m).filter(a=>NXW.pick==="all"||a.t===NXW.pick||a.k===""):null;
+  dbSheet(`<div class="nxs nxw">${P?(NXW.pick==="all"?`<button class="nxback" data-nxall="${esc(mid)}">‹ Toutes les notes</button>`:""):`<button class="nxback" data-nx="${esc(mid)}|${NXW.k}">‹ Les notes sur ce point</button>`}
+    <h3>Ajouter une note</h3>
+    ${P?`<div class="nxlab">Sur quel point ?</div><select id="nx-k" class="nxsel">${P.map(a=>`<option value="${a.k}"${a.k===NXW.k?" selected":""}>${esc(a.k?(a.t==="contre"?a.camp+" : ":"")+(a.txt.length>70?a.txt.slice(0,68)+"…":a.txt):"La mesure en général")}</option>`).join("")}</select>`:`<blockquote class="nxq sm">${esc(A.txt)}</blockquote>`}
     <div class="nxlab">Qu'est-ce que tu apportes ?</div>
     <div class="opts nxtypes">${NX_ORD.map(t=>`<button class="opt${T===t?" on":""}" data-nxt="${t}"><span class="nxl t-${t}">${NX_T[t].l}</span><small>${NX_T[t].s}</small></button>`).join("")}</div>
     ${T==="avis"?`<div class="nxlab">Tu es plutôt…</div><div class="nxside">${["pour","contre"].map(s=>`<button class="${s}${NXW.side===s?" on":""}" data-nxside="${s}">${s==="pour"?"Pour":"Contre"} la mesure</button>`).join("")}</div>`:""}
@@ -2245,7 +2372,7 @@ function nxWrite(mid,k){
       ${T==="avis"?`<p class="hint">Ton avis sera présenté comme un avis, avec ton camp, à côté de ceux de l'autre camp.</p>`:""}
       <div class="dbmsg" id="nx-m"></div>
       <button class="btn dark" id="nx-go" style="width:100%;margin-top:14px">Envoyer en relecture</button>
-      <p class="hint" style="text-align:center">Relue par l'équipe de modération avant publication · <a href="#" data-dbrules>Règles</a> ${DBDEMO}</p>`
+      <p class="hint" style="text-align:center">Relue par l'équipe de modération avant publication · ${nxRules} ${DBDEMO}</p>`
     :`<p class="hint">Le type s'affiche sur ta note : les autres lecteurs savent tout de suite s'ils lisent une source, une analyse, un avis ou une question.</p>`}</div>`);
 }
 function nxSend(){
@@ -2254,54 +2381,47 @@ function nxSend(){
   if(W.type==="source"&&!/^https?:\/\/\S+\.\S+/.test(W.u.trim())){ msg.innerHTML=`<div class="dbwarn">Ajoute le lien vers ta source (il commence par https://).</div>`; return; }
   dbSubmit(W.t,W.u,msg,()=>{
     const L=dbMine(); L.unshift({id:"m"+Date.now(),ts:Date.now(),cible:W.mid,anchor:W.k,type:W.type,side:W.type==="avis"?W.side:"",texte:W.t.trim(),url:W.u.trim(),u:USER?pseudoOf(USER):"toi"});
-    LS.set("debat:mine",L.slice(0,30)); dbFollow(W.mid,true); NXW=null; nxRefresh(); NXJUST=true; nxOpen(W.mid,W.k,true);
+    LS.set("debat:mine",L.slice(0,30)); dbFollow(W.mid,true); NXW=null; nxRefresh(); NXJUST=true; nxOpen(W.mid,W.k,true,"");
   },()=>nxWrite(W.mid,W.k));
 }
-/* le 4e volet : toutes les notes de la carte, rangées par point, filtrables par type */
-let NXF="";
-function nxPanel(mid){
-  const m=MID[mid], L=nxNotes(mid), pend=nxPending(mid), F=L.filter(c=>!NXF||c.type===NXF), th=DB_TH.filter(t=>t.m.includes(mid));
-  const G=nxAnchors(m).map(a=>({a,L:F.filter(c=>c.anchor===a.k)})).filter(g=>g.L.length);
-  return `<div class="nview" data-mid="${esc(mid)}">
-    <div class="nv-top"><p class="hint" style="margin:0">${L.length?"Ajoutées par des lecteurs sur les points de la carte, relues par l'équipe de modération.":"Pas encore de note sur cette carte. Touche + à côté d'un point pour en ajouter une."} <a href="#" data-dbrules>Règles</a> ${DBDEMO}</p>${dbFollowBtn(mid)}</div>
-    ${L.length>2?`<div class="nv-f">${[["","Tout",L.length],...nxCnt(L).map(([t,n])=>[t,NX_T[t].pl[0].toUpperCase()+NX_T[t].pl.slice(1),n])].map(([t,l,n])=>`<button class="chip${NXF===t?" on":""}" data-nxf="${t}">${t?`<i class="nxd t-${t}"></i>`:""}${l} <small>${n}</small></button>`).join("")}</div>`:""}
-    ${pend.length?`<div class="nv-g"><div class="nv-gh"><span>Tes notes</span></div>${pend.map(nxPend).join("")}</div>`:""}
-    ${G.map(({a,L})=>{ const S=nxSort(L,a.k), d=`data-nx="${esc(mid)}|${a.k}"`;
-      // « Tout » : au plus 2 notes factuelles par point, et les avis résumés (jamais un seul camp affiché). Avec un filtre : toutes les notes de ce type.
-      const shown=NXF?[...S.info,...S.avis]:S.info.slice(0,2), more=L.length-shown.length-(NXF?0:S.avis.length);
-      return `<div class="nv-g"><button class="nv-gh" ${d}><span>${esc(a.tab)}</span><q>${esc(a.txt)}</q></button>${shown.map(c=>nxNote(c,true)).join("")}
-        ${!NXF&&S.avis.length?`<button class="nv-av" ${d}><b>Avis</b>${S.pro?`<span class="nxl t-avis pour">${S.pro} pour</span>`:""}${S.con?`<span class="nxl t-avis contre">${S.con} contre</span>`:""}<span class="go">Lire ›</span></button>`:""}
-        ${more>0?`<button class="nv-more" ${d}>${plural(more,"autre note","autres notes")} sur ce point ›</button>`:""}</div>`; }).join("")}
-    <button class="btn nv-add" data-nxw="${esc(mid)}|">+ Une note sur la mesure en général</button>
-    ${th.length?`<div class="dbrel"><b>Discussions liées</b>${th.map(t=>`<a href="#/forum/${t.id}">${esc(t.t)}</a>`).join("")}</div>`:""}
-    <a class="src" href="#/forum/nouveau?m=${encodeURIComponent(mid)}">+ Ouvrir une discussion plus large</a></div>`;
-}
-/* tout remettre à jour sur place (vote, note envoyée puis publiée) sans perdre l'onglet ni la position */
-function nxRefresh(){
-  document.querySelectorAll(".nmk").forEach(b=>{ const [mid,k]=b.dataset.nx.split("|"), h=nxMark(mid,k); if(b.outerHTML!==h) b.outerHTML=h; });
-  document.querySelectorAll(".nview").forEach(v=>v.outerHTML=nxPanel(v.dataset.mid));
-  document.querySelectorAll(".nstrip").forEach(s=>{ const mid=s.dataset.nxall; s.outerHTML=nxStrip(MID[mid]);
-    const tab=[...document.querySelectorAll(".dive .tabs .chip")].find(b=>/^Notes des lecteurs/.test(b.textContent)); if(tab){ const n=nxNotes(mid).length; tab.innerHTML=`Notes des lecteurs${n?` <small>${n}</small>`:""}`; } });
-  if(NXO&&$("#sheet").classList.contains("on")&&$("#sheet .nxs:not(.nxw)")) nxOpen(NXO.mid,NXO.k);
+/* tout remettre à jour sur place (vote, note envoyée puis publiée, réponse) sans perdre l'onglet ni la position */
+function nxRefresh(reopen){
+  document.querySelectorAll(".nxtab").forEach(t=>{ const h=nxTab(MID[t.dataset.mid],t.dataset.tab); if(t.outerHTML!==h) t.outerHTML=h; });
+  document.querySelectorAll(".nstrip").forEach(s=>s.outerHTML=nxStrip(MID[s.dataset.nxall]));
+  const sh=$("#sheet"), open=sh.classList.contains("on")&&$("#sheet .nxs:not(.nxw)");
+  if(NXO&&(open||reopen)){ if(NXO.all) nxAll(NXO.mid,true); else if(NXO.arg) nxArg(NXO.mid,...NXO.arg); else nxOpen(NXO.mid,NXO.k); }
 }
 document.addEventListener("click",e=>{
+  if(e.target.closest(".nxs [data-dbcancel]")){ NXREP=null; return; }   // le forum a déjà vidé la zone de réponse
   const v=e.target.closest("[data-nxv]");
   if(v){ e.preventDefault(); const V=dbVotes(), id=v.dataset.nxv; V[id]=V[id]===1?0:1; LS.set("debat:votes",V); return nxRefresh(); }
+  const r=e.target.closest("[data-nxrep]");
+  if(r){ e.preventDefault(); NXREP=NXREP===r.dataset.nxrep?null:r.dataset.nxrep; return nxOpen(NXO.mid,NXO.k); }
   const o=e.target.closest("[data-nx]");
-  if(o){ e.preventDefault(); nxKeep(); const [mid,k]=o.dataset.nx.split("|"); track("notes:ouvrir"); return nxOpen(mid,k,true); }
+  if(o){ e.preventDefault(); nxKeep(); NXREP=null; const [mid,k]=o.dataset.nx.split("|"); track("notes:ouvrir"); return nxOpen(mid,k,true,o.dataset.from||""); }
+  const al=e.target.closest("[data-nxall]");
+  if(al){ e.preventDefault(); track("notes:tout"); return nxAll(al.dataset.nxall); }
+  const ag=e.target.closest("[data-nxarg]");
+  if(ag){ e.preventDefault(); return nxArg(...ag.dataset.nxarg.split("|")); }
+  const q=e.target.closest("[data-nxask]");
+  if(q){ e.preventDefault(); const [mid,tab]=q.dataset.nxask.split("|"), Q=NX_ASK[tab]||{}; track("notes:ecrire"); return nxWrite(mid,"",{pick:tab,type:Q.type||"",side:Q.side||""}); }
   const w=e.target.closest("[data-nxw]");
   if(w){ e.preventDefault(); const [mid,k]=w.dataset.nxw.split("|"); track("notes:ecrire"); return nxWrite(mid,k); }
   const t=e.target.closest("[data-nxt]"); if(t){ e.preventDefault(); nxKeep(); NXW.type=t.dataset.nxt; return nxWrite(NXW.mid,NXW.k); }
   const s=e.target.closest("[data-nxside]"); if(s){ e.preventDefault(); nxKeep(); NXW.side=s.dataset.nxside; return nxWrite(NXW.mid,NXW.k); }
-  const f=e.target.closest("[data-nxf]"); if(f){ e.preventDefault(); NXF=f.dataset.nxf; return nxRefresh(); }
+  const f=e.target.closest("[data-nxf]"); if(f){ e.preventDefault(); NXF=f.dataset.nxf; return nxAll(NXO.mid,true); }
   if(e.target.closest("#nx-go")){ e.preventDefault(); return nxSend(); }
-  const a=e.target.closest("[data-nxall]");
-  if(a){ e.preventDefault(); const dv=a.nextElementSibling; if(!dv||!dv.classList.contains("dive")) return;
-    const i=[...dv.querySelectorAll(".swiper .panel")].findIndex(p=>p.dataset.k==="forum"); if(i<0) return;
-    dv.querySelectorAll(".tabs .chip")[i].click(); const box=a.closest(".st-card,.sw-scroll");
-    if(box&&box.scrollHeight>box.clientHeight) box.scrollTo({top:dv.offsetTop-8,behavior:"smooth"}); else scrollTo({top:dv.getBoundingClientRect().top+scrollY-60,behavior:"smooth"}); }
 });
+document.addEventListener("change",e=>{ if(e.target.id==="nx-k"&&NXW) NXW.k=e.target.value; });
 document.addEventListener("pointerdown",e=>{ if(e.target.closest("#nx-go")) e.preventDefault(); });
+/* la bulle du chat ne doit jamais couvrir ce qu'écrivent les lecteurs (extrait, invitation, repère) : elle s'efface quand elle passe dessus */
+let NXBT=0;
+function nxBubble(){ NXBT=0; const b=document.querySelector(".bubble"); if(!b) return; const r=b.getBoundingClientRect(); if(!r.width) return;
+  const hit=[...document.querySelectorAll(".nxex,.nxask,.nmk,.nstrip")].some(e=>{ const q=e.getBoundingClientRect(); return q.width&&q.right>r.left-8&&q.left<r.right+8&&q.bottom>r.top-8&&q.top<r.bottom+8; });
+  b.classList.toggle("nxoff",hit); }
+const nxBubbleSoon=()=>{ if(!NXBT) NXBT=requestAnimationFrame(nxBubble); };
+addEventListener("scroll",nxBubbleSoon,{capture:true,passive:true}); addEventListener("resize",nxBubbleSoon);
+new MutationObserver(nxBubbleSoon).observe(document.documentElement,{childList:true,subtree:true});
 
 function route(){
   const h=location.hash.replace(/^#/,"")||"/";
