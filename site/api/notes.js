@@ -144,7 +144,7 @@ export default async function handler(req, res) {
     const mesure = isFil ? null : B.byId[cible];
     if (!mesure && !(isFil && UUID.test(cible.slice(4)))) return res.status(400).json({ error: "cible" });
     const anchor = isFil ? "" : String(b.anchor || "");
-    if (!isFil && !/^(c\d{1,2}|pq|k\d{1,2})$/.test(anchor)) return res.status(400).json({ error: "point" });   // sur une carte, on écrit toujours sur un point
+    if (!isFil && !/^(c\d{1,2}|pq|k\d{1,2})?$/.test(anchor)) return res.status(400).json({ error: "point" });   // un point de la carte, ou vide = avis sur la mesure en général
     const type = TYPES.has(b.type) ? b.type : "analyse", side = type === "avis" && ["pour", "contre"].includes(b.side) ? b.side : null;
     if (type === "avis" && !side) return res.status(400).json({ error: "camp" });
     if (type === "source" && !url) return res.status(400).json({ error: "url" });
@@ -157,7 +157,7 @@ export default async function handler(req, res) {
     }
     let ctx;
     if (isFil) { const f = (await select("forum_fils", `select=titre,statut&id=eq.${cible.slice(4)}`))[0]; if (!f || f.statut !== "publie") return res.status(400).json({ error: "cible" }); ctx = `Message dans la discussion « ${f.titre} ».`; }
-    else ctx = `Mesure de ${B.candidats[mesure.P]?.cand || mesure.P} : « ${mesure.t} »\nPoint de la fiche concerné : « ${pointText(cible, anchor).slice(0, 900)} »`;
+    else ctx = `Mesure de ${B.candidats[mesure.P]?.cand || mesure.P} : « ${mesure.t} »\n` + (anchor ? `Point de la fiche concerné : « ${pointText(cible, anchor).slice(0, 900)} »` : "Le lecteur parle de la mesure en général.");
     if (parentTxt) ctx += `\nEn réponse à : « ${parentTxt.slice(0, 600)} »`;
     if (!(await consume(req, "forum"))) return res.status(429).json({ error: "quota" });   // quota par adresse, compté seulement pour un envoi valide
     const E = await evaluer({ texte, url, type, side, contexte: ctx });

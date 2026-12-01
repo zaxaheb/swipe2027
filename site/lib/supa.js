@@ -8,7 +8,8 @@ const H = () => (String(KEY).startsWith("sb_")
 export async function rpc(fn, args) {
   const r = await fetch(`${URL_}/rest/v1/rpc/${fn}`, { method: "POST", headers: H(), body: JSON.stringify(args) });
   if (!r.ok) throw new Error(`rpc ${fn}: ${r.status} ${await r.text()}`);
-  return r.json();
+  const t = await r.text();   // une fonction qui ne renvoie rien répond sans corps (204)
+  return t ? JSON.parse(t) : null;
 }
 export async function select(table, query) {
   const r = await fetch(`${URL_}/rest/v1/${table}?${query}`, { headers: H() });
