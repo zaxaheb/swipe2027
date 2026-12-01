@@ -218,7 +218,7 @@ details[open] summary span{display:none}
 .swiper{display:flex;align-items:flex-start;gap:12px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(-1*var(--pad));padding:0 var(--pad);scroll-padding:0 var(--pad);transition:height .2s}
 .swiper::-webkit-scrollbar{display:none}
 .swiper.drag{user-select:none}
-.panel{flex:0 0 100%;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
+.panel{flex:0 0 100%;min-width:0;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
 .panel .body{padding:14px 14px 16px}
 .panel h3{font-size:16px;margin:0 0 10px}
 .dots{display:flex;justify-content:center;gap:5px;margin-top:10px}
@@ -766,6 +766,296 @@ body[data-v="home"] .live{margin-top:30px}
   .appframe:not(.panel){width:calc(100vw - 2*var(--ed))!important}
   .nav::before{white-space:nowrap}
 }
+/* ---------- Débats (démo) ---------- */
+.dbdemo{display:inline-block;font:700 10.5px/1 var(--sans);letter-spacing:.04em;text-transform:uppercase;color:#8a6200;background:#fff4d9;border-radius:99px;padding:4px 7px;vertical-align:middle}
+.dbhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:26px 0 6px}
+.dbhead h2{font-size:15px;font-weight:600;margin:0;display:flex;align-items:center;gap:8px}
+.dbhead h2 small{font-size:12px;font-weight:700;color:var(--muted);background:var(--soft,#f4f2ef);border-radius:99px;padding:2px 8px}
+.dbhead a{font-size:14px;font-weight:600;color:var(--accent)}
+.dbl{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:2px 14px}
+.dbl:empty{display:none}
+.dbc{display:flex;gap:10px;padding:13px 0;border-top:1px solid var(--line)}
+.dbl>.dbc:first-child{border-top:0}
+.dbv{display:flex;flex-direction:column;align-items:center;flex:none;width:30px;font-size:13.5px}
+.dbv button{border:0;background:none;width:28px;height:24px;border-radius:7px;color:#9a97a0;font-size:13px;line-height:1;padding:0}
+.dbv button:hover{background:var(--soft,#f4f2ef)}
+.dbv button.on{color:var(--accent)}.dbv button.dn.on{color:var(--like)}
+.dbb{flex:1;min-width:0}
+.dbb p{margin:5px 0 7px;font-size:15px;line-height:1.5}
+.dbh{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12.5px;color:var(--muted)}
+.dbh b{color:var(--ink)}
+.dbq{display:inline-flex;align-items:center;font:700 11px/1 var(--sans);padding:3px 7px;border-radius:99px;background:#fff4d9;color:#8a6200}
+.dbq.hi{background:#e3f4ec;color:#1f8a5b}
+.dbs{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 6px}
+.dbs span{font-size:12px;font-weight:600;color:#2b56b8;background:#f1f6ff;border:1px solid #dfe8fb;border-radius:8px;padding:3px 8px}
+.dba{display:flex;gap:14px}
+.dba button{border:0;background:none;padding:0;font:600 12.5px var(--sans);color:var(--muted)}
+.dba button:hover{color:var(--ink)}
+.dba button.vb{border:1px solid var(--line);border-radius:99px;padding:6px 12px;color:var(--ink);background:#fff}
+.dba button.vb.on{border-color:var(--accent);color:var(--accent)}
+.dbrep{margin-left:40px;border-left:2px solid var(--line);padding-left:12px}
+.dbrep .dbc{padding:10px 0}
+.dbc.pend{background:#fbfaf7;margin:0 -14px;padding:13px 14px}
+.dbst{font-weight:700;color:#3a6fd8}
+.dbempty{font-size:14px;color:var(--muted);margin:12px 0}
+.dbrow{display:flex;gap:12px;align-items:flex-start;padding:13px 14px;border-top:1px solid var(--line);color:inherit;text-decoration:none}
+.list>.dbrow:first-child{border-top:0}
+.dbn{flex:none;width:38px;text-align:center;font-size:11px;color:var(--muted);line-height:1.1}
+.dbn b{display:block;font-size:16px;color:var(--ink)}
+.dbt{font:600 16px/1.3 var(--serif)}
+.dbm{font-size:12.5px;color:var(--muted);margin-top:3px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.dbtags{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
+.dbtag{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;text-decoration:none;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.dbtag.s{background:#efe8ff;color:#5b2fd1}.dbtag.c{background:#eef3f0;color:#24473a}.dbtag.m{background:#fff2e2;color:#8a5200}
+.dbtag .dot{width:7px;height:7px}
+.dbtitle{font:600 27px/1.2 var(--serif);margin:10px 0 6px}
+.dbtxt{font-size:16px;line-height:1.6;margin:12px 0 8px}
+.dbfil{display:flex;gap:8px;flex-wrap:wrap}
+.dbfil select{flex:1;min-width:0;font:600 14px var(--sans);padding:9px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink)}
+.dbrules{padding-left:18px;margin:6px 0 10px;font-size:14.5px;line-height:1.5}.dbrules li{margin:5px 0}
+#sheet #db-ti,#sheet #db-tx,#sheet #db-src{width:100%;font:15px/1.45 var(--sans);padding:11px 13px;border:1px solid var(--line);border-radius:12px;margin-top:8px;background:#fff;color:var(--ink)}
+#sheet{max-height:92vh;overflow-y:auto}
+.dbeval{margin-top:12px;border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:#fcfbf9}
+.dbbig{font:600 36px/1 var(--serif);margin-bottom:8px}.dbbig small{font:600 13px var(--sans);color:var(--muted)}
+.dbcrit{display:grid;grid-template-columns:90px 1fr 42px;gap:8px;align-items:center;font-size:13px;margin:5px 0}
+.dbcrit i{height:7px;border-radius:99px;background:#ece9e3;overflow:hidden}.dbcrit i b{display:block;height:100%;border-radius:99px}
+.dbverd{margin-top:10px;padding:10px 12px;border-radius:12px;font-size:14px}
+.dbverd.ko{background:#fdecea;color:#8f2a22}.dbverd.ok{background:#eef6ff;color:#1d4c94}
+.dbverd ul{margin:6px 0 0;padding-left:18px}
+@media (min-width:1100px){
+  .dbl,.list .dbrow{background:#fff}
+  .dbt{font-size:18px}
+  .dbtitle{font-size:34px}
+  
+}
+.seg{grid-template-columns:repeat(4,auto)!important}
+.seg a{padding-left:8px!important;padding-right:8px!important}
+.dba button.vb{white-space:nowrap}
+@media (min-width:1100px){.seg{max-width:620px!important}}
+/* zone d'écriture dans la page */
+.dbfoot{border-top:1px solid var(--line);margin:0 -14px;padding:12px 14px}
+.dbl>.dbfoot:first-child{border-top:0}
+.dbbox textarea{width:100%;font:15px/1.45 var(--sans);padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);resize:vertical;display:block}
+.dbbox textarea:focus,.dbbox input:focus,.dbnew input:focus,.dbnew textarea:focus{outline:2px solid #d9ccff;border-color:var(--accent)}
+.dbbox:not(.open) textarea{resize:none;min-height:0;height:44px;overflow:hidden;border-radius:999px;padding:11px 16px;background:var(--soft,#f4f2ef)}
+.dbmore{display:none}.dbbox.open .dbmore{display:block}
+.dbbox input{width:100%;font:14px var(--sans);padding:9px 12px;border:1px solid var(--line);border-radius:12px;margin-top:8px;background:#fff;color:var(--ink)}
+.dbgo{display:flex;align-items:center;gap:8px;margin-top:10px;flex-wrap:wrap}
+.dbgo .btn{padding:9px 18px}
+.dbgo a{color:var(--accent);font-weight:600}
+.dbrbox:empty{display:none}.dbrbox{margin-top:10px}
+.dbwarn{margin-top:10px;background:#fff6e6;color:#7a4b00;border-radius:12px;padding:10px 12px;font-size:14px}
+.dbwarn ul{margin:6px 0 0;padding-left:18px}
+.dbkind{font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:6px;margin-bottom:3px}
+.dbkind .dot{width:7px;height:7px}
+.dbclamp{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.dbtop{font-size:13.5px;color:#4a4752;margin-top:5px;font-style:italic;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.dbtop span{font-style:normal;color:var(--muted);font-weight:600}
+.dbnew{margin-top:8px}
+.dblab{display:block;font-size:14px;font-weight:700;margin:16px 0 6px}
+.dbnew input,.dbnew textarea{width:100%;font:15px/1.45 var(--sans);padding:11px 13px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);display:block}
+.dbnew #dbn-t{font:600 17px/1.3 var(--serif)}
+.dbnew .dbtags:empty{display:none}
+.dbnew .dbtags{margin:0 0 8px}
+.dbtag button{border:0;background:none;padding:0 0 0 4px;font-size:11px;color:inherit;opacity:.7;cursor:pointer}
+#dbn-s{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:12px;margin-top:6px;overflow:hidden}
+#dbn-s:empty{display:none}
+#dbn-s button{border:0;border-top:1px solid var(--line);background:#fff;text-align:left;padding:10px 12px;font:14px/1.35 var(--sans);color:var(--ink);cursor:pointer}
+#dbn-s button:first-child{border-top:0}#dbn-s button:hover{background:var(--soft,#f4f2ef)}
+.dbrow .dbtags .dbtag.m{max-width:260px}
+@media (min-width:1100px){ body[data-v="forum"] .wrap{max-width:900px!important} }
+
+/* forum dans le volet de la carte */
+.dbpanel .dbc{border-top:1px solid var(--line)}
+.dbpanel>.dbc:first-of-type{border-top:0}
+.dbpanel .dbfoot{margin:6px 0 0;padding:10px 0 0}
+.dbsorts{display:flex;gap:12px;font-size:13px;font-weight:600;margin:0 0 4px}
+.dbsorts a{color:var(--muted)}.dbsorts a.on{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.dbrel{display:flex;flex-direction:column;gap:4px;margin:14px 0 6px;font-size:14px}
+.dbrel b{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.dbrel a{color:var(--ink);font:600 15px/1.35 var(--serif)}
+
+/* boutons du forum en noir franc */
+#db-pub,.dbgo .btn.dark,#dbn-go,.dbpanel .btn.dark,body[data-v="explorer"] a.btn.dark[href^="#/forum/nouveau"],.dbl~.btn.dark{background:#111!important;border-color:#111!important;color:#fff!important}
+/* pendant qu'on écrit sur téléphone : on cache la barre du bas et la bulle de chat pour libérer la place au-dessus du clavier */
+body.db-typing .nav,body.db-typing .bubble{display:none!important}
+
+/* suivre, notifications, activité */
+.dbtop2{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 8px}
+.dbfollow{flex:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font:600 12.5px var(--sans);color:var(--ink);cursor:pointer;white-space:nowrap}
+.dbfollow.on{background:#efe8ff;border-color:#d9ccff;color:#5b2fd1}
+.dba .dbfollow{margin-left:auto}
+.nav a{position:relative}
+.dbbadge{position:absolute;top:2px;right:calc(50% - 22px);min-width:17px;height:17px;padding:0 5px;border-radius:99px;background:var(--like);color:#fff;font:700 10.5px/17px var(--sans);text-align:center}
+.dbbadge.in{position:static;display:inline-block;margin-left:4px}
+@media (min-width:1100px){ .nav a .dbbadge{top:2px;right:2px} }
+.dbact{display:inline-flex;align-items:center;gap:4px;margin-top:12px;font-size:14px;font-weight:600;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;text-decoration:none}
+.dbnotif{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-top:1px solid var(--line);color:inherit;text-decoration:none;font-size:14.5px;line-height:1.4}
+.list>.dbnotif:first-child{border-top:0}
+.dbnotif.new{background:#f6f2ff}
+.dbnotif .ic{flex:none;width:28px;height:28px;border-radius:50%;background:var(--soft,#f4f2ef);display:grid;place-items:center;font-size:13px}
+.dbnotif small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.dbpref{display:flex;gap:10px;align-items:center;font-size:14.5px;padding:7px 0}
+.dbpref input{width:18px;height:18px;accent-color:var(--accent)}
+
+/* ---------- Notes de lecteurs ----------
+   Règle visuelle (reprise de la variante C) : ce qu'écrivent les lecteurs est sur fond beige (--rd), la fiche reste sur fond blanc. */
+:root{--rd:#f6f3ee;--rd-line:#e6e0d6;--n-src:#2f5fc4;--n-src-bg:#eaf0fd;--n-ana:#5b2fd1;--n-ana-bg:var(--accent-soft);--n-av:#57525f;--n-av-bg:#f0eeea;--n-q:#93600a;--n-q-bg:#fdf0d5}
+/* chaque point de la carte se touche pour ouvrir ses notes */
+.nxpt{cursor:pointer;border-radius:8px;transition:background .15s}
+.nxpt:active{background:#faf8f4}
+.panel .nxpt>p{margin:0}
+/* repère sous un point annoté : les types en un coup d'œil */
+.nmk{display:flex;flex-wrap:wrap;align-items:center;gap:3px 10px;width:fit-content;max-width:100%;margin:6px 0 2px;padding:3px 10px 3px 9px;border:1px solid var(--rd-line);border-radius:14px;background:var(--rd);font:600 12.5px/1.35 var(--sans);color:var(--ink2);text-align:left;letter-spacing:0}
+.nmk span,.nxex-f span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.nmk i,.nxd{display:inline-block;width:7px;height:7px;border-radius:50%;flex:none;background:var(--muted)}
+.t-source>i,.nxd.t-source{background:var(--n-src)}.t-analyse>i,.nxd.t-analyse{background:var(--n-ana)}.t-avis>i,.nxd.t-avis{background:#a19ba8}.t-question>i,.nxd.t-question{background:#d99a1e}
+.t-pend{color:#3a6fd8}.t-pend i{background:none!important;border:1.5px solid #3a6fd8;width:8px!important;height:8px!important}
+.nmk::after{content:"›";font-size:15px;line-height:1;color:var(--muted);margin-left:-4px}
+.nmk:active,.nxex:active{filter:brightness(.97)}
+.panel .q .nmk{margin-bottom:0}
+/* l'extrait : la note la plus utile du volet, lisible sans toucher */
+.nxex{display:block;width:100%;text-align:left;margin:8px 0 2px;padding:9px 12px 10px;border:1px solid var(--rd-line);border-radius:12px;background:var(--rd);color:var(--ink)}
+.nxex-h{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.nxex-h .who{font-size:12px;color:var(--muted)}
+.nxex-x{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin-top:6px;font-size:14px;line-height:1.45;color:var(--ink2)}
+.nxex-f{display:flex;flex-wrap:wrap;gap:2px 10px;margin-top:6px;font:600 12.5px/1.3 var(--sans);color:var(--accent)}
+.nxex-f>span:first-child::after{content:" ›"}
+.panel .q .nxex{margin-bottom:0}
+/* l'invitation en fin de volet */
+.nxvol{display:flex;flex-direction:column;gap:6px;margin:14px 0 0}.nxvol>span{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.nxsec{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:16px 0 0;padding:11px 12px 11px 14px;border:1px solid var(--rd-line);border-radius:12px;background:var(--rd)}
+.nxsec>span:first-child{flex:1;min-width:0}.nxsec b{display:block;font-size:14px;line-height:1.3;color:var(--ink)}.nxsec small{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.nxsec .go{flex:none;font:600 13px var(--sans);color:#fff;background:#111;border-radius:99px;padding:7px 13px}
+.nxhint{font-size:13px;color:var(--muted);margin:14px 0 0}
+.nxask{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:16px 0 0;padding:11px 12px 11px 14px;border:1.5px dashed #d3cbbd;border-radius:12px;background:transparent}
+.nxask>span:first-child{flex:1;min-width:0}
+.nxask b{display:block;font-size:14px;line-height:1.3;color:var(--ink)}
+.nxask small{display:block;font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.35}
+.nxask .go{flex:none;font:600 13px var(--sans);color:#fff;background:#111;border-radius:99px;padding:7px 13px}
+/* bandeau sous le résumé : les lecteurs, d'un coup d'œil */
+.nstrip{display:flex;align-items:center;gap:11px;width:100%;margin:18px 0 -6px;padding:10px 12px 10px 14px;border:1px solid var(--rd-line);border-radius:var(--r);background:var(--rd);text-align:left}
+.nstrip:active{filter:brightness(.98)}
+.nx-ini{display:flex;flex:none}
+.nx-ini i{width:28px;height:28px;border-radius:50%;border:2px solid var(--rd);margin-left:-9px;display:grid;place-items:center;font:700 11.5px var(--sans);color:#fff;font-style:normal}
+.nx-ini i:first-child{margin-left:0}
+.nx-ini i.ic{background:#fff;color:var(--muted);border-color:var(--rd-line)}
+.nstrip .tx{flex:1;min-width:0}
+.nstrip b{display:block;font-size:14.5px;line-height:1.3}
+.nstrip small{display:block;font-size:12.5px;line-height:1.4;color:var(--muted);margin-top:1px}
+.nstrip small span{white-space:nowrap}
+.nstrip .go{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#fff;border:1px solid var(--rd-line);color:var(--ink2)}
+.nstrip .go svg{width:16px;height:16px}
+/* étiquette de type */
+.nxl{display:inline-flex;align-items:center;font:700 10.5px/1 var(--sans);letter-spacing:.05em;text-transform:uppercase;padding:4px 7px;border-radius:6px;white-space:nowrap}
+.nxl.t-source{color:var(--n-src);background:var(--n-src-bg)}.nxl.t-analyse{color:var(--n-ana);background:var(--n-ana-bg)}.nxl.t-avis{color:var(--n-av);background:var(--n-av-bg)}.nxl.t-question{color:var(--n-q);background:var(--n-q-bg)}
+.nxl.t-avis.pour{color:var(--pro);background:var(--pro-soft)}.nxl.t-avis.contre{color:var(--con);background:var(--con-soft)}
+/* la feuille d'un point */
+.nxs-h{font:700 11.5px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.nxq{margin:8px 0 6px;padding:1px 0 1px 12px;border-left:3px solid var(--accent);font:500 16.5px/1.42 var(--serif);color:var(--ink);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.nxq.sm{font-size:15px;-webkit-line-clamp:2;margin-bottom:14px}
+.nxn{padding:14px 0 12px;border-top:1px solid var(--line)}
+.nxq+.nxn,.nxav-n+.nxn{border-top:0}
+.nxn-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.nxn-h .who{font-size:12.5px;color:var(--muted)}
+.nxn-h .st,.nxr .st{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:#3a6fd8}
+.nxn-h .st i{width:8px;height:8px;border-radius:50%;border:1.5px solid #3a6fd8}
+.nxn.pend{background:#f5f8ff;border:1px solid #dfe8fb;border-radius:12px;padding:12px 13px;margin:4px 0 12px}
+.nxn.pend .hint{font-size:12.5px}
+.nxok{background:var(--pro-soft);color:#17643d;border-radius:12px;padding:10px 12px;font-size:14px;font-weight:600;margin:0 0 14px}
+.nxn p{margin:7px 0 9px;font-size:15px;line-height:1.5;color:var(--ink)}
+.nxn.nx-av p{font:400 16.5px/1.45 var(--serif)}
+.nxn.nx-av{border-left:3px solid #e0dcd5;padding-left:12px;border-top:0;margin-top:10px;padding-top:2px;padding-bottom:2px}
+.nxn.nx-pour{border-left-color:#9fd1b4}.nxn.nx-contre{border-left-color:#e4a79e}
+.nxn .clamp{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.nxsrc{display:grid;grid-template-columns:auto 1fr;column-gap:8px;padding:8px 11px;margin:0 0 10px;border:1px solid var(--line);border-radius:10px;font-size:13px;line-height:1.35;color:var(--ink);background:#fff}
+.nxsrc>span{color:var(--n-src);font-weight:700;grid-row:span 2}
+.nxsrc b{font-weight:600;min-width:0}
+.nxsrc small{grid-column:2;color:var(--muted);font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nxr{margin:0 0 9px 2px;padding:2px 0 2px 12px;border-left:2px solid var(--rd-line);font-size:14px;line-height:1.45;color:var(--ink2)}
+.nxr .who{font-size:12px;color:var(--muted);margin-bottom:1px}.nxr .who b{color:var(--ink)}
+.nxr.pend{border-left-color:#b9c8ec}
+.nxn-a{display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--muted)}
+.nxut{border:1px solid var(--line);border-radius:999px;padding:4px 11px;font:600 12.5px var(--sans);color:var(--ink2);background:#fff}
+.nxut b{font-weight:700;margin-left:2px}
+.nxut.on{color:var(--accent);border-color:#d9ccff;background:var(--accent-soft)}
+.nxrb{font:600 12.5px var(--sans);color:var(--accent)}
+.nxfl{font:600 12.5px var(--sans);color:var(--muted)}
+.nxbox{background:var(--rd);border:1px solid var(--rd-line);border-radius:12px;padding:10px 12px;margin-top:10px}
+.nxbox .dbbox textarea{margin-top:0;background:#fff;font-size:15px}
+.nxbox .dbbox input{width:100%;border:1px solid var(--line);border-radius:12px;padding:9px 12px;font:14px var(--sans);margin-top:8px;background:#fff}
+.nxbox .dbgo{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}
+.nxbox .dbgo .hint{flex:1 0 100%;font-size:12.5px}
+.nxbox .dbgo .btn{height:38px;padding:0 16px;font-size:14px}
+.nxbox .dbgo .btn.dark{background:#111;border-color:#111;color:#fff}
+.nxav{display:flex;align-items:center;gap:7px;margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:14px}
+.nxav b{margin-right:auto}
+.nxav span{font:700 11.5px/1 var(--sans);padding:4px 8px;border-radius:99px}
+.nxav .pour{color:var(--pro);background:var(--pro-soft)}.nxav .contre{color:var(--con);background:var(--con-soft)}
+.nxav-n{margin:4px 0 0}
+.nxempty{font-size:14.5px;color:var(--muted);margin:14px 0 4px;line-height:1.5}
+.nxfoot{position:sticky;bottom:calc(-16px - env(safe-area-inset-bottom));margin:14px calc(-1*var(--pad)) calc(-16px - env(safe-area-inset-bottom));padding:12px var(--pad) calc(14px + env(safe-area-inset-bottom));background:linear-gradient(rgba(255,255,255,.85),#fff 30%);border-top:1px solid var(--line);z-index:2}
+.nxfoot .btn{width:100%}
+.nxfoot .hint{text-align:center;margin-top:8px}
+.nxs .btn.dark,#nx-go{background:#111;border-color:#111;color:#fff}
+.nxback{font:600 13.5px var(--sans);color:var(--accent);margin:0 0 10px;display:block}
+.nxarg-t{font:600 21px/1.25 var(--serif)!important;margin:10px 0 6px!important}
+/* écrire une note */
+.nxw h3{font-size:19px!important;font-family:var(--serif);margin:0 0 4px}
+.nxlab{font:700 11.5px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:16px 0 8px}
+.nxsel{width:100%;font:15px/1.3 var(--sans);padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.nxtypes .opt{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:11px 11px 10px}
+.nxtypes .opt small{margin:0;line-height:1.35}
+.nxtypes .opt.on{border-color:var(--ink);background:#faf9f7;box-shadow:inset 0 0 0 1px var(--ink)}
+.nxside{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.nxside button{height:42px;border:1px solid var(--line);border-radius:10px;font-weight:600;font-size:14px;background:#fff}
+.nxside .pour.on{background:var(--pro-soft);border-color:var(--pro);color:var(--pro)}
+.nxside .contre.on{background:var(--con-soft);border-color:var(--con);color:var(--con)}
+.nxw textarea{margin-top:14px;font-size:15.5px;line-height:1.5;min-height:118px}
+.nxw textarea:focus,.nxw input:focus,.nxsel:focus,.nxbox textarea:focus{outline:none;border-color:var(--ink)}
+.nxs .hint a{color:var(--accent);font-weight:600}
+/* vue d'ensemble : feuille pleine hauteur */
+#sheet:has(.nxall){height:92vh}
+.nxall-h{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.nxall-h h3{font:600 22px/1.2 var(--serif)!important;margin:0!important}
+.nxall-p{font-size:13.5px!important;line-height:1.45;margin:6px 0 14px!important}
+.nxall-p a{color:var(--accent);font-weight:600}
+.nxdig{background:var(--rd);border:1px solid var(--rd-line);border-radius:14px;padding:12px 10px 10px;margin:0 0 14px}
+.nxdig-h{font:700 11.5px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 2px 9px}
+.nxdig-g{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:stretch}
+.nxdig-c{background:#fff;border-radius:11px;padding:9px 10px 4px;border-top:3px solid}
+.nxdig-c.pour{border-top-color:var(--pro)}.nxdig-c.contre{border-top-color:var(--con)}
+.nxdig-s{font:700 11.5px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.nxdig-c.pour .nxdig-s{color:var(--pro)}.nxdig-c.contre .nxdig-s{color:var(--con)}
+.nxdig-a{display:block;width:100%;text-align:left;padding:7px 0 8px;border-top:1px solid var(--line)}
+.nxdig-s+.nxdig-a{border-top:0}
+.nxdig-a>span{display:block;font:500 14.5px/1.3 var(--serif);color:var(--ink)}
+.nxdig-a small{display:block;font-size:12px;color:var(--muted);margin-top:3px}
+.nv-f{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 4px}
+.nv-f .chip{font-size:13px;padding:6px 11px}
+.nv-f .chip.on .nxd{box-shadow:0 0 0 1.5px #fff}
+.nv-g{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.nv-gh{display:block;width:100%;text-align:left;margin-bottom:2px}
+.nv-gh span{display:block;font:700 11.5px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.nv-gh q{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:5px;padding-left:10px;border-left:2px solid var(--accent);font:500 15px/1.4 var(--serif);color:var(--ink);quotes:none}
+.nv-g .nxn{padding:11px 0 4px}
+.nv-g .nxn:first-of-type{border-top:0}
+.nv-g .nxn.nx-av{padding:2px 0 2px 12px}
+.nxn.cp p{font-size:14.5px;margin:6px 0 7px}
+.nxn.cp.nx-av p{font-size:15.5px}
+.nxn.cp .clamp{-webkit-line-clamp:3}
+.nxn.cp .nxut{padding:3px 9px;font-size:12px}
+.nxh{font-weight:600;color:var(--n-src);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.nv-av,.nv-more{display:flex;align-items:center;gap:6px;width:100%;text-align:left;margin-top:10px;font-size:13.5px}
+.nv-av{padding:9px 12px;border-radius:12px;background:var(--rd);border:1px solid var(--rd-line)}
+.nv-av b{font-size:13.5px;margin-right:4px}
+.nv-av .go{margin-left:auto;font-weight:600;color:var(--accent)}
+.nv-more{font-weight:600;color:var(--accent);margin-top:8px}
+/* la bulle du chat : jamais sur une feuille de notes, ni sur un extrait, une invitation ou un repère */
+.bubble{transition:opacity .15s,transform .15s}
+.bubble.nxoff{opacity:0;transform:scale(.85);pointer-events:none}
+body:has(#sheet.on) .bubble{display:none!important}
+
 </style>
 </head>
 <body>
@@ -776,6 +1066,7 @@ body[data-v="home"] .live{margin-top:30px}
   <a href="#/explorer" data-n="explorer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Explorer</a>
   <a href="#/swipe" data-n="swipe" class="mid"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="12" height="17" rx="2.5"/><path d="M3 7v10M21 7v10"/></svg>Swipe</a>
   <a href="#/chat" data-n="chat"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg>Chat</a>
+  <a href="#/forum" data-n="forum" class="desk-only"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14.5h4.5"/></svg>Forum</a>
   <a href="#/info" data-n="info" class="desk-only"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>Infos</a>
   <a href="#/profil" data-n="profil"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>Profil</a>
 </div></nav>
@@ -937,6 +1228,7 @@ function vHome(){
     </div>
     ${d.length?`<section class="sec"><div class="sec-h"><h2>Les mesures du jour</h2><span style="font-size:13px;color:var(--muted)">dans l'actualité</span></div>
       <div class="daily">${d.map(m=>{ const f=F[m.id], nc=(f.critiques||[]).length; return `<a class="photo" href="#/m/${encodeURIComponent(m.id)}" style="background:${cgrad(m.P)}"><div class="who2">${esc(C[m.P].cand)}<small>· ${esc(C[m.P].nom)}</small></div><h2 class="q${m.t.length>150?" l":""}">${esc(m.t)}</h2><div class="meta2">${esc(THM[m.th].t)} · dans la presse le ${esc(dateFr(m.dp))}${nc?" · "+plural(nc,"critique","critiques"):""}</div></a>`; }).join("")}</div></section>`:""}
+    ${dbSection(null,"Le forum")}
     <section class="sec"><div class="sec-h"><h2>Explorer les sujets</h2><a href="#/explorer">${nEx}/${TH.length} explorés</a></div>
       <div class="tiles-h">${sugg.map(t=>tile(t,true)).join("")}</div></section>
     <section class="sec"><div class="sec-h"><h2>L'actu de la campagne</h2><a href="#/actus">Tout le fil</a></div><div class="card-l" id="home-act"></div></section>
@@ -962,14 +1254,17 @@ const dateFr=d=>{ const [y,m,j]=d.split("-").map(Number); return j+" "+MOIS[m-1]
 
 /* Explorer : sujets, candidats et condamnations au même endroit. */
 function vExplorer(tab){
-  tab=tab||LS.get("ex:tab")||"sujets"; LS.set("ex:tab",tab);
+  if(tab==="forum"&&!/^#\/forum/.test(location.hash)){ location.replace("#/forum"); return; }
+  tab=tab||LS.get("ex:tab")||"sujets"; if(tab==="forum"&&!/^#\/forum/.test(location.hash)) tab="sujets"; LS.set("ex:tab",tab);
+  if(tab==="forum") document.body.dataset.v="explorer";
   setTop("");
-  const seg=`<div class="seg">${[["sujets","Sujets"],["candidats","Candidats"],["condamnations","Condamnations"]].map(([k,l])=>`<a href="#/explorer/${k}" class="${tab===k?"on":""}">${l}</a>`).join("")}</div>`;
+  const seg=`<div class="seg">${[["sujets","Sujets"],["candidats","Candidats"],["forum","Forum"],["condamnations","Condamnations"]].map(([k,l])=>`<a href="${k==="forum"?"#/forum":"#/explorer/"+k}" class="${tab===k?"on":""}">${l}</a>`).join("")}</div>`;
   let body="";
   if(tab==="candidats"){
     const L=CK.slice().sort((a,b)=>C[b].n-C[a].n||lastName(C[a].cand).localeCompare(lastName(C[b].cand),"fr")), max=C[L[0]].n;
     body=`<div class="list" style="margin-top:12px">${L.map(P=>`<a class="crow" href="#/c/${P}"><b><i class="dot" style="background:${C[P].color}"></i>${esc(C[P].cand)}</b><span class="nb">${C[P].n}</span><span class="tr"><i style="width:${Math.max(1.5,100*C[P].n/max)}%;background:${C[P].color}"></i></span><small>${esc(C[P].nom)} · ${C[P].complet?"programme complet publié":"propositions annoncées"}</small></a>`).join("")}</div>`;
   } else if(tab==="condamnations"){ $("#app").innerHTML=seg; v1Frame("cond",condTidy,$("#app .seg").getBoundingClientRect().bottom+4); return; }
+  else if(tab==="forum") body=dbList();
   else body=`<div class="sqs" style="margin-top:12px">${TH.map(t=>tile(t,true)).join("")}</div>`;
   $("#app").innerHTML=seg+body;
 }
@@ -1016,6 +1311,7 @@ function vSujet(id,focus){
     <div class="hs" style="margin-top:14px"><a class="chip${fc?"":" on"}" href="#" data-sf="">Tous <small>${ms.length}</small></a>${has.map(P=>`<a class="chip${fc===P?" on":""}" href="#" data-sf="${P}"><i class="dot" style="background:${C[P].color}"></i>${esc(lastName(C[P].cand))} <small>${ms.filter(m=>m.P===P).length}</small></a>`).join("")}</div>
     ${body}
     ${none.length&&!fc?`<div class="absent"><b>Rien trouvé dans nos sources</b>${none.map(P=>esc(C[P].cand)).join(", ")}</div>`:""}
+    ${dbSection({th:id},"Forum")}
     <p class="hint">Pour chaque question, toutes les mesures de chaque candidat, par ordre alphabétique des candidats. Le classement a été fait par une IA, puis vérifié : signale les erreurs.</p>`;
   document.querySelectorAll("[data-sf]").forEach(a=>a.onclick=e=>{ e.preventDefault(); SF[id]=a.dataset.sf; const y=scrollY; vSujet(id); window.scrollTo(0,y); });
   if(focus) setTimeout(()=>{ const el=$("#pt-"+focus); if(el) window.scrollTo({top:el.getBoundingClientRect().top+scrollY-64,behavior:"smooth"}); },30);
@@ -1053,6 +1349,7 @@ function vCand(P){
       <div class="dive-h"><h2>Ses mesures par sujet</h2></div>
       <div class="hs" style="margin-bottom:10px"><a class="chip${fl==="tout"?" on":""}" href="#" data-f="tout">Toutes <small>${ms.length}</small></a>${nf&&nf<ms.length?`<a class="chip${fl==="fiches"?" on":""}" href="#" data-f="fiches">Avec fiche <small>${nf}</small></a>`:""}${ths.map(x=>`<a class="chip${fl===x.t.id?" on":""}" href="#" data-f="${x.t.id}">${esc(x.t.t)} <small>${x.n}</small></a>`).join("")}</div>
       ${rowsWithMore(list,20,false,"c-"+P+"-"+fl)}
+      ${dbSection({P},"Forum")}
       <section class="sec"><div class="sec-h"><h2>Son actu</h2><a href="#/actus/${P}">Tout</a></div><div class="card-l" id="c-act"></div></section></div></div>`;
     fillActus($("#c-act"),c.cand,4);
     document.querySelectorAll("[data-f]").forEach(a=>a.onclick=e=>{ e.preventDefault(); CF[P]=a.dataset.f; track("candidat:filtre"); const y=scrollY; draw(); window.scrollTo(0,y); });
@@ -1144,6 +1441,7 @@ function vMesure(id){
       <button class="src" id="b-flag" style="margin-top:14px">${ICO.flag} Signaler une erreur</button>
       <a class="bubble" style="bottom:calc(var(--nav) + 30px + env(safe-area-inset-bottom))" href="#/chat?m=${encodeURIComponent(m.id)}" aria-label="Poser une question sur cette proposition"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg></a>`;
     mountDive($("#app")); bindAvis($("#app")); $("#b-flag").onclick=()=>openFlag(m); deskPanel(m);
+    if(/\?forum/.test(location.hash)) setTimeout(dbOpenForumTab,60);
   }
 }
 /* « Pour aller plus loin » : onglets + volets qu'on fait glisser de gauche à droite. Même composant sur la fiche et dans le Swipe. */
@@ -1374,7 +1672,7 @@ function vChat(arg,qs){
 }
 function vProfilV1(){ setTop(""); $("#app").innerHTML="";
   // les réponses données dans la v2 (Swipe) sont relues avant d'afficher le profil
-  v1Frame("profil",w=>{ try{ w.eval('SW=store.get("sw2027",{}); renderProfil();'); }catch(e){} }); }
+  v1Frame("profil",w=>{ try{ w.eval('SW=store.get("sw2027",{}); renderProfil();'); }catch(e){} dbProfilBlock(w); }); }
 const PRINCIPE=`<div class="label">Le principe</div><div class="answer sm">Swipe 2027 t'aide à comprendre ce que proposent les candidats à la présidentielle, sans parti pris et en citant ses sources.</div>
   <div class="item"><div class="who">Explorer</div><div class="txt" style="font-size:16px">Choisis un sujet : tu découvres question par question ce que propose chaque candidat, puis tu retrouves la synthèse. Une pastille te signale les nouvelles propositions.</div></div>
   <div class="item"><div class="who">Une carte par proposition</div><div class="txt" style="font-size:16px">Ce qu'elle change concrètement, pourquoi elle est défendue, ce qu'on lui reproche.</div></div>
@@ -1403,7 +1701,7 @@ function propCard(m,o={}){
       <h2 class="q${m.t.length>170?" l":""}">${esc(mk(m.t))}</h2>
       ${o.sous&&m.sous.length?`<ul>${m.sous.slice(0,4).map(s=>`<li>${esc(s)}</li>`).join("")}${m.sous.length>4?`<li>et ${m.sous.length-4} autres points</li>`:""}</ul>`:""}</div>
     ${f&&f.resume?`<p class="sw-res">${esc(mk(f.resume))}</p>`:`<p class="hint">Pas encore de fiche détaillée pour cette mesure.</p>`}
-    ${o.closed?"":`${P3.length?diveHTML(P3):""}
+    ${o.closed?"":`${hidden?"":nxStrip(m)}${P3.length?diveHTML(P3):""}
     <div class="askm"><a class="in" href="#/chat?m=${id}">💬 Une question sur cette proposition ?</a>
       <div class="hs">${ASKM.map(q=>`<a class="chip" href="#/chat?m=${id}&q=${encodeURIComponent(q)}">${esc(q)}</a>`).join("")}</div></div>`}`;
 }
@@ -1425,9 +1723,10 @@ function vSwipe(){
 }
 function swipePanels(m,f,hidden){
   if(!f) return []; const lg=f.logique?(typeof f.logique==="string"?{texte:f.logique}:f.logique):null, crit=f.critiques||[], mk=h=>hidden?maskHtml(h,m.P):h, P=[];
-  if((f.concret||[]).length) P.push({k:"concret",label:"Concrètement",html:mk(`<ul>${f.concret.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`)});
-  if(lg) P.push({k:"pour",label:"Pourquoi",html:mk(`<p>${esc(lg.texte)}</p>`)});
-  if(crit.length) P.push({k:"contre",label:"Critiques",cnt:crit.length,html:mk(crit.slice(0,5).map(x=>`<div class="q c"><div class="h">${esc(x.camp||x.qui||"")}</div><div class="x">${esc(firstSentence(x.texte))}</div></div>`).join(""))});
+  // Hors mode « noms masqués », chaque volet porte les notes des lecteurs (nxTab) ; sinon, le texte seul.
+  if((f.concret||[]).length) P.push({k:"concret",label:"Concrètement",html:hidden?mk(`<ul>${f.concret.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`):nxTab(m,"concret")});
+  if(lg) P.push({k:"pour",label:"Pourquoi",html:hidden?mk(`<p>${esc(lg.texte)}</p>`):nxTab(m,"pour")});
+  if(crit.length) P.push({k:"contre",label:"Critiques",cnt:crit.length,html:hidden?mk(crit.slice(0,5).map(x=>`<div class="q c"><div class="h">${esc(x.camp||x.qui||"")}</div><div class="x">${esc(firstSentence(x.texte))}</div></div>`).join("")):nxTab(m,"contre")});
   return P;
 }
 function toast(t){ const d=document.createElement("div"); d.className="flash"; d.style.cssText="background:var(--dark);color:#fff;font-size:15px;top:22%;animation-duration:2.2s"; d.textContent=t; document.body.appendChild(d); setTimeout(()=>d.remove(),2300); }
@@ -1617,12 +1916,483 @@ function candHero(P){
     <div class="pills"><span>${esc(c.nom)}</span>${pollOf(P)!=null?`<a href="#/sondages">${pct(pollOf(P))} · ${esc(POLL.institut)}</a>`:""}<a href="#/actus/${P}">Son actu</a></div></div>`;
 }
 
+/* ---------- Forum : DÉMO (branche zak/participatif) ----------
+   Données fictives, rien n'est envoyé au serveur : votes et messages restent sur l'appareil (localStorage).
+   Côté lecteur, on parle seulement de relecture et de règles. La note de qualité calculée avant publication reste interne : elle sert au tri dans la file de modération (admin).
+   Vraie version : tables Supabase + /api/participer + file de modération dans admin.html (voir PARTICIPATIF.md). */
+const DB_SEUIL=60;
+/* Variante A (notes dans la marge) : chaque message a un type (source · analyse · avis · question), un point d'accroche dans la carte
+   (anchor : "c0".. = ligne de « Concrètement », "pq" = « Pourquoi », "k0".. = critique, "" = la mesure en général) et, pour un avis, un camp (side : pour / contre). */
+let DB_COM={}, DB_DIG={}, DB_AGO={}, DB_TH=[];   // rempli depuis /api/notes (voir « Forum : vraie version » plus bas)
+var NXL={}, FORUM=null, FORUMP=null, FORUMT=0;   // chargements en cours / faits, résumé du forum
+const FST={votes:{},vd:{},mine:[],notifs:[],suivis:[],moi:false};   // état venu du serveur (votes, mes messages, notifications, suivis)
+const dbVotes=()=>FST.votes, dbMine=()=>FST.mine;
+const dbV=c=>(c.v||0)+(FST.vd[c.id]||0);
+const dbAll=cible=>{ const L=(DB_COM[cible]||[]); return L.length+L.reduce((n,c)=>n+(c.rep||[]).length,0); };
+const dbHot=mid=>(DB_COM[mid]||[]).reduce((n,c)=>n+dbV(c)+(c.rep||[]).reduce((k,r)=>k+dbV(r),0),0);
+const DBDEMO="";
+/* Un message (ou une réponse) */
+function dbCom(c,cible,lvl){
+  const my=dbVotes()[c.id]||0;
+  return `<div class="dbc" id="dbc-${c.id}"><div class="dbv"><button data-dbv="${c.id}" data-d="1" class="${my>0?"on":""}" aria-label="Utile">▲</button><b>${dbV(c)}</b><button data-dbv="${c.id}" data-d="-1" class="dn${my<0?" on":""}" aria-label="Pas utile">▼</button></div>
+    <div class="dbb"><div class="dbh">${c.type&&NX_T[c.type]?nxLab(c):""}<b>@${esc(c.u)}</b><span>${esc(c.ago)}</span></div><p>${esc(c.t)}</p>
+    ${(c.src||[]).length?`<div class="dbs">${c.src.map(s=>`<span>↗ ${esc(s)}</span>`).join("")}</div>`:""}
+    <div class="dba">${lvl?"":`<button data-dbreply="${c.id}" data-cible="${esc(cible)}">Répondre</button>`}<button data-dbflag="${c.id}">Signaler</button></div>
+    <div class="dbrbox" id="dbr-${c.id}"></div></div></div>
+    ${(c.rep||[]).length||dbMine().some(x=>x.parent===c.id)?`<div class="dbrep">${(c.rep||[]).map(r=>dbCom(r,cible,1)).join("")}${dbMine().filter(x=>x.parent===c.id).map(dbPend).join("")}</div>`:""}`;
+}
+const DB_PUB=8000, DB_REP=25000;   // démo : publication 8 s après l'envoi, une réponse 25 s après
+const dbIsPub=x=>x.statut!=="attente";
+function dbPend(x){
+  if(dbIsPub(x)&&!x.fil) return dbCom({id:x.id,u:x.u,v:0,ago:dbAgo(x.ts),t:x.texte,mine:1,rep:x.repN&&!x.parent?[{id:"r"+x.id,u:"nadia_k",v:2,ago:dbAgo(x.ts+DB_REP),t:"Merci, c'est un point intéressant. Tu as un lien vers ce que tu cites ?"}]:[]},x.cible,x.parent?1:0);
+  return `<div class="dbc pend"><div class="dbv"><b>·</b></div><div class="dbb"><div class="dbh"><b>@${esc(x.u)}</b><span class="dbst">${dbIsPub(x)?"Publiée":"En attente de relecture"}</span></div>${x.titre?`<p><b>${esc(x.titre)}</b></p>`:""}<p>${esc(x.texte)}</p>${dbIsPub(x)?"":`<p class="hint" style="margin:0">Toi seul le vois pour l'instant : il sera publié après relecture par l'équipe de modération.</p>`}</div></div>`;
+}
+/* La zone d'écriture, directement dans la page (plus de panneau qui s'ouvre) */
+function dbBox(cible,parent,ph,open){
+  return `<div class="dbbox${open?" open":""}" data-cible="${esc(cible)}" data-parent="${esc(parent||"")}">
+    <textarea rows="${open?4:1}" placeholder="${esc(ph||"Écrire un message…")}" data-dbgrow></textarea>
+    <div class="dbmore"><input type="url" placeholder="Lien vers une source (facultatif)">
+      <div class="dbgo"><span class="hint" style="margin:0">Relu avant publication · <a href="#" data-dbrules>Règles du forum</a></span><span style="flex:1"></span>${parent?`<button class="btn" data-dbcancel>Annuler</button>`:""}<button class="btn dark" data-dbsend>Publier</button></div>
+      <div class="dbmsg"></div></div></div>`;
+}
+let DBSORT="utile";
+/* Le forum d'une mesure vit dans le volet « Forum » de la carte (fiche, Swipe, carrousel) : on y lit, vote, répond et écrit sans quitter la carte. */
+function dbPanel(mid){
+  const L=(DB_COM[mid]||[]).slice().sort((a,b)=>DBSORT==="utile"?dbV(b)-dbV(a):0), mine=dbMine().filter(x=>x.cible===mid&&!x.parent), n=dbAll(mid);
+  const th=DB_TH.filter(t=>t.m.includes(mid));
+  return `<div class="dbpanel" data-mid="${esc(mid)}">
+    <div class="dbtop2"><p class="hint" style="margin:0">Messages relus avant publication · <a href="#" data-dbrules>Règles du forum</a> · ▲ = utile ${DBDEMO}</p>${dbFollowBtn(mid)}</div>
+    ${n>1?`<div class="dbsorts"><a class="${DBSORT==="utile"?"on":""}" href="#" data-dbsort="utile">Les plus utiles</a><a class="${DBSORT==="rec"?"on":""}" href="#" data-dbsort="rec">Récents</a></div>`:""}
+    ${mine.map(dbPend).join("")}${L.map(c=>dbCom(c,mid,0)).join("")||(mine.length?"":`<p class="dbempty" style="margin:4px 0 10px">Pas encore de message sur cette mesure.</p>`)}
+    <div class="dbfoot">${dbBox(mid,"",n?"Ajouter un message…":"Lancer la discussion…")}</div>
+    ${th.length?`<div class="dbrel"><b>Discussions liées</b>${th.map(t=>`<a href="#/forum/${t.id}">${esc(t.t)}</a>`).join("")}</div>`:""}
+    <a class="src" href="#/forum/nouveau?m=${encodeURIComponent(mid)}">+ Ouvrir une discussion plus large</a></div>`;
+}
+/* le volet s'adapte à son contenu (réponse ouverte, message envoyé, repère mis à jour…) sans qu'on change d'onglet */
+function dbFit(){ document.querySelectorAll('.swiper>.panel').forEach(p=>{ if(p._ro) return; p._ro=new ResizeObserver(()=>{ const sw=p.parentElement, ps=[...sw.children], st=ps.length>1?ps[1].offsetLeft-ps[0].offsetLeft:1;
+  if(Math.round(sw.scrollLeft/st)===ps.indexOf(p)) sw.style.height=p.offsetHeight+"px"; }); p._ro.observe(p); }); }
+new MutationObserver(()=>dbFit()).observe(document.documentElement,{childList:true,subtree:true});
+// « ?forum » (liens du forum, notifications) : ouvre la vue d'ensemble des notes de lecteurs de la carte.
+function dbOpenForumTab(){ const h=location.hash.match(/^#\/m\/([^?]+)/); if(h&&MID[decodeURIComponent(h[1])]) nxAll(decodeURIComponent(h[1])); }
+/* Le forum mélange deux choses : les discussions créées par les lecteurs, et les cartes de mesures où l'on discute. */
+function dbItems(f){
+  f=f||{};
+  const fils=DB_TH.filter(t=>(!f.th||(f.th==="general"?t.general:t.th.includes(f.th)))&&(!f.P||t.P.includes(f.P))).map(t=>({k:"fil",t,hot:dbV(t),n:t.n,i:DB_TH.indexOf(t)}));
+  const cartes=Object.keys(DB_COM).filter(id=>MID[id]&&dbAll(id)&&(!f.th||MID[id].th===f.th)&&(!f.P||MID[id].P===f.P)).map((id,i)=>({k:"carte",m:MID[id],hot:dbHot(id),n:dbAll(id),i:i+.5}));
+  return f.type==="fil"?fils:f.type==="carte"?cartes:[...fils,...cartes];
+}
+const dbTag=(k,v)=>k==="th"?`<a class="dbtag s" href="#/s/${v}"># ${esc(THM[v]?THM[v].t:v)}</a>`:k==="P"?`<a class="dbtag c" href="#/c/${v}"><i class="dot" style="background:${C[v].color}"></i>${esc(lastName(C[v].cand))}</a>`:MID[v]?`<a class="dbtag m" href="#/m/${encodeURIComponent(v)}">📄 ${esc(MID[v].t.length>48?MID[v].t.slice(0,46)+"…":MID[v].t)}</a>`:"";
+const dbTags=(t,flat)=>{ const h=[...(t.general?[`<span class="dbtag s"># Général</span>`]:[]),...t.th.map(v=>dbTag("th",v)),...t.P.filter(P=>C[P]).map(v=>dbTag("P",v)),...t.m.map(v=>dbTag("m",v))].join("");
+  return flat?h.replace(/<a class=/g,"<span class=").replace(/ href="[^"]*"/g,"").replace(/<\/a>/g,"</span>"):h; };   // flat : dans une ligne déjà cliquable (pas de lien dans un lien)
+function dbRow(x,withTags){
+  if(x.k==="fil"){ const t=x.t;
+    return `<a class="dbrow" href="#/forum/${t.id}"><div class="dbn"><b>${dbV(t)}</b>▲</div><div style="min-width:0;flex:1"><div class="dbkind">Discussion</div><div class="dbt">${esc(t.t)}</div><div class="dbm">@${esc(t.u)} · ${esc(t.ago)} · ${plural(t.n,"message","messages")}</div>${withTags?`<div class="dbtags">${dbTags(t,true)}</div>`:""}</div></a>`; }
+  const m=x.m, c=C[m.P], top=(DB_COM[m.id]||[]).slice().sort((a,b)=>dbV(b)-dbV(a))[0];
+  return `<a class="dbrow" href="#/m/${encodeURIComponent(m.id)}?forum"><div class="dbn"><b>${x.n}</b>💬</div><div style="min-width:0;flex:1"><div class="dbkind"><i class="dot" style="background:${c.color}"></i>Mesure · ${esc(c.cand)}</div><div class="dbt dbclamp">${esc(m.t)}</div>
+    ${top?`<div class="dbtop">« ${esc(firstSentence(top.t))} » <span>@${esc(top.u)}</span></div>`:""}<div class="dbm">${plural(x.n,"message","messages")} · dernier ${esc(DB_AGO[m.id]||"récemment")}</div>${withTags?`<div class="dbtags"><span class="dbtag s"># ${esc(THM[m.th].t)}</span></div>`:""}</div></a>`;
+}
+function dbSection(f,title){
+  const L=dbItems(f).sort((a,b)=>b.hot-a.hot), q=new URLSearchParams(Object.entries(f||{}).filter(([k,v])=>v)).toString();
+  return `<section class="sec"><div class="sec-h"><h2>${title||"Forum"} ${DBDEMO}</h2><a href="#/forum">Tout le forum</a></div>
+    ${L.length?`<div class="list">${L.slice(0,4).map(x=>dbRow(x)).join("")}</div>`:`<p class="dbempty">Rien pour l'instant.</p>`}
+    <a class="btn" style="margin-top:10px" href="#/forum/nouveau${q?"?"+q:""}">+ Nouvelle discussion</a></section>`;
+}
+const DBF={th:"",P:"",type:"",tri:"pop"};
+function dbList(){
+  const L=dbItems(DBF).sort((a,b)=>DBF.tri==="pop"?b.hot-a.hot:DBF.tri==="peu"?a.n-b.n:a.i-b.i);
+  const mine=dbMine().filter(x=>x.fil);
+  return `${dbActLink()}<p class="lead" style="margin-top:12px">Les discussions des lecteurs : sur une mesure, ou plus larges, sur un sujet ou un candidat. Les messages sont relus avant publication. ${DBDEMO}</p>
+    <div class="dbfil"><select data-dbf="th"><option value="">Tous les sujets</option><option value="general"${DBF.th==="general"?" selected":""}>Général</option>${TH.map(t=>`<option value="${t.id}"${DBF.th===t.id?" selected":""}>${esc(t.t)}</option>`).join("")}</select>
+      <select data-dbf="P"><option value="">Tous les candidats</option>${CK.map(P=>`<option value="${P}"${DBF.P===P?" selected":""}>${esc(C[P].cand)}</option>`).join("")}</select></div>
+    <div class="hs" style="margin:10px 0">${[["","Tout"],["fil","Discussions"],["carte","Mesures commentées"]].map(([k,l])=>`<a class="chip${DBF.type===k?" on":""}" href="#" data-dbtype="${k}">${l}</a>`).join("")}<span style="flex:none;width:8px"></span>${[["pop","Populaires"],["rec","Récents"],["peu","Peu de réponses"]].map(([k,l])=>`<a class="chip${DBF.tri===k?" on":""}" href="#" data-dbtri="${k}">${l}</a>`).join("")}</div>
+    ${mine.length?`<div class="dbl" style="margin-bottom:10px">${mine.map(dbPend).join("")}</div>`:""}
+    <div class="list">${L.map(x=>dbRow(x,true)).join("")||`<p class="dbempty" style="padding:14px">Rien avec ces filtres.</p>`}</div>
+    <a class="btn dark" style="width:100%;margin-top:12px" href="#/forum/nouveau?${new URLSearchParams(Object.entries({th:DBF.th!=="general"?DBF.th:"",P:DBF.P}).filter(([k,v])=>v)).toString()}">+ Nouvelle discussion</a>`;
+}
+function vForumFil(id){
+  const t=DB_TH.find(x=>x.id===id);
+  if(!t||NXL["fil:"+id]!=="ok"){ if(NXL["fil:"+id]==="ko") return vNotFound(); backTop("Forum"); $("#app").innerHTML=`<p class="dbempty" style="padding:30px 0;text-align:center">Chargement…</p>`;
+    nxLoad("fil:"+id).then(()=>{ if(location.hash.startsWith("#/forum/"+id)) vForumFil(id); }); return; }
+  backTop("Forum"); track("forum:vue");
+  const my=dbVotes()[t.id]||0, cible="fil:"+t.id, rep=(DB_COM[t.com]||[]), mine=dbMine().filter(x=>x.cible===cible&&!x.parent);
+  $("#app").innerHTML=`<div class="dbtags" style="margin-top:10px">${dbTags(t)}</div>
+    <h1 class="dbtitle">${esc(t.t)}</h1><div class="dbm">@${esc(t.u)} · ${esc(t.ago)} ${DBDEMO}</div>
+    <p class="dbtxt">${esc(t.texte)}</p>${(t.src||[]).length?`<div class="dbs">${t.src.map(s=>`<span>↗ ${esc(s)}</span>`).join("")}</div>`:""}
+    <div class="dba" style="margin-top:8px"><button data-dbv="${t.id}" data-d="1" class="vb${my>0?" on":""}">▲ ${dbV(t)} utile</button><button data-dbfocus>Répondre</button><button data-dbflag="${t.id}">Signaler</button>${dbFollowBtn(cible)}</div>
+    ${t.m.filter(x=>MID[x]).length?`<div class="sec-h" style="margin-top:22px"><h2>Mesures reliées</h2></div><div class="list">${t.m.filter(x=>MID[x]).map(x=>row(MID[x])).join("")}</div>`:""}
+    <div class="sec-h" style="margin-top:22px"><h2>${plural(t.n,"message","messages")}</h2></div>
+    <div class="dbl">${mine.map(dbPend).join("")}${rep.map(c=>dbCom(c,cible,0)).join("")}<div class="dbfoot">${dbBox(cible,"","Répondre à la discussion…")}</div></div>`;
+}
+/* Nouvelle discussion : une vraie page, avec les liens pré-remplis d'après l'endroit d'où l'on vient */
+let DBNEW=null;
+function vForumNouveau(qs){
+  backTop("Nouvelle discussion");
+  const q=new URLSearchParams(qs||"");
+  if(!DBNEW||DBNEW.qs!==qs) DBNEW={qs,links:[...(q.get("th")?[["th",q.get("th")]]:[]),...(q.get("P")?[["P",q.get("P")]]:[]),...(q.get("m")&&MID[q.get("m")]?[["m",q.get("m")]]:[])]};
+  const chip=([k,v],i)=>`<span class="dbtag ${k==="th"?"s":k==="P"?"c":"m"}">${k==="th"?"# "+esc(THM[v].t):k==="P"?`<i class="dot" style="background:${C[v].color}"></i>`+esc(C[v].cand):"📄 "+esc(MID[v].t.slice(0,50))+(MID[v].t.length>50?"…":"")}<button data-dbunlink="${i}" aria-label="Retirer">✕</button></span>`;
+  $("#app").innerHTML=`<div class="dbnew">
+    <label class="dblab" for="dbn-t">Titre</label><input id="dbn-t" maxlength="140" placeholder="Une question précise, ex. « Peines planchers : que disent les évaluations ? »">
+    <label class="dblab" for="dbn-x">Ton message</label><textarea id="dbn-x" rows="7" placeholder="Explique ce que tu veux discuter : ce que tu as lu, ce qui te pose question, ce que changerait la mesure…"></textarea>
+    <label class="dblab">Relier à <span class="hint" style="margin:0;font-weight:500">(facultatif : sujet, candidat ou mesure)</span></label>
+    <div class="dbtags" id="dbn-l">${DBNEW.links.map(chip).join("")}</div>
+    <div class="dbfind"><input id="dbn-q" placeholder="Chercher un sujet, un candidat ou une mesure…" autocomplete="off"><div id="dbn-s"></div></div>
+    <label class="dblab" for="dbn-u">Source <span class="hint" style="margin:0;font-weight:500">(facultatif)</span></label><input id="dbn-u" type="url" placeholder="https://…">
+    <div class="dbmsg" id="dbn-m"></div>
+    <button class="btn dark" id="dbn-go" style="width:100%;margin-top:14px">Publier</button>
+    <p class="hint" style="text-align:center">Ta discussion sera visible après relecture par l'équipe de modération · <a href="#" data-dbrules>Règles du forum</a> ${DBDEMO}</p></div>`;
+  const qi=$("#dbn-q"), sg=$("#dbn-s");
+  qi.oninput=()=>{ const s=dbNorm(qi.value.trim()); if(s.length<2){ sg.innerHTML=""; return; }
+    const R=[...TH.filter(t=>dbNorm(t.t).includes(s)).slice(0,3).map(t=>["th",t.id,"# "+t.t]),...CK.filter(P=>dbNorm(C[P].cand).includes(s)).slice(0,3).map(P=>["P",P,"👤 "+C[P].cand]),...ML.filter(m=>dbNorm(m.t).includes(s)).slice(0,5).map(m=>["m",m.id,"📄 "+lastName(C[m.P].cand)+" · "+m.t])];
+    sg.innerHTML=R.map(([k,v,l])=>`<button data-dblink="${k}|${esc(v)}">${esc(l.length>110?l.slice(0,108)+"…":l)}</button>`).join("")||`<p class="hint" style="padding:6px 10px">Aucun résultat.</p>`; };
+  $("#dbn-go").onclick=()=>{
+    const ti=$("#dbn-t").value.trim(), tx=$("#dbn-x").value, src=$("#dbn-u").value;
+    if(ti.length<8){ $("#dbn-m").innerHTML=`<div class="dbwarn">Donne un titre à ta discussion (une question précise marche bien).</div>`; return; }
+    dbSubmit(tx,src,$("#dbn-m"),()=>nxPostFil({titre:ti,texte:tx.trim(),url:src.trim(),liens:DBNEW.links},()=>{ DBNEW=null; location.hash="#/forum"; }));
+  };
+}
+const dbNorm=s=>String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+function dbSubmit(tx,src,msgEl,done,back){
+  if(!USER){
+    msgEl.innerHTML=`<div class="dbwarn"><b>Il faut un compte pour publier.</b> Un pseudo suffit, sans e-mail. <div class="dbgo" style="margin-top:8px"><a class="btn dark" href="#/profil">Me connecter</a></div></div>`; return; }
+  if(tx.trim().length<3){ msgEl.innerHTML=`<div class="dbwarn">Ton message est vide.</div>`; return; }
+  msgEl.innerHTML="";
+  // Téléphone : on ferme d'abord le clavier, puis on ouvre les règles une fois l'écran stabilisé.
+  const ae=document.activeElement; if(ae&&ae.blur) ae.blur(); document.body.classList.remove("db-typing");
+  setTimeout(()=>dbRulesThen(done,back), ae&&/TEXTAREA|INPUT/.test(ae.tagName)?280:0);
+}
+function dbRulesThen(done,back){
+  // Au moment de publier : les règles, puis le message part en relecture. (Le contrôle de qualité se fait côté modération, jamais devant le lecteur.)
+  dbSheet(`<h3>Avant de publier</h3><ol class="dbrules">${DB_REGLES.map(([a,b])=>`<li><b>${a}</b> ${b}</li>`).join("")}</ol>
+    <p>Ton message sera visible par tous après relecture par l'équipe de modération.</p>
+    <div class="actions" style="display:grid;gap:8px"><button class="btn dark" id="db-pub">Je respecte les règles, publier</button><button class="btn" id="db-back">Modifier mon message</button></div>`);
+  $("#db-back").onclick=()=>back?back():closeSheet();   // back : rouvrir le brouillon (notes des lecteurs)
+  $("#db-pub").onclick=()=>{ closeSheet(); track("forum:envoi"); done(); };
+}
+const DB_REGLES=[["On explique, on ne milite pas.","Un avis est bienvenu s'il dit pourquoi, et il sera affiché comme un avis. Pas de « votez X » : parle de ce que change la mesure, pour qui, et pourquoi."],["On donne ses sources quand on peut.","Un lien aide les autres à vérifier un fait ou un chiffre."],["On respecte les gens.","On critique des idées, jamais des personnes, ni les candidats, ni les autres membres."],["On reste sur le sujet.","Celui de la mesure ou de la discussion."],["Pas de données personnelles.","Ni les tiennes, ni celles des autres."]];
+function dbSheet(h){ $("#sheet").innerHTML=`<div class="grab"></div>`+h; $("#sheet").classList.add("on"); $("#sheet-bg").classList.add("on"); }
+const dbRefresh=el=>{ if(el&&el.closest&&el.closest(".nxs")){ NXREP=null; return nxRefresh(true); }   // réponse envoyée depuis une feuille de notes : on la rouvre
+  const pn=el&&el.closest&&el.closest(".dbpanel"); if(pn){ pn.outerHTML=dbPanel(pn.dataset.mid); return; } const y=scrollY; route(); scrollTo(0,y); };
+document.addEventListener("click",e=>{
+  const v=e.target.closest("[data-dbv]");
+  if(v){ e.preventDefault(); return nxVote(v.dataset.dbv,+v.dataset.d,()=>dbRefresh(v)); }
+  const rp=e.target.closest("[data-dbreply]");
+  if(rp){ e.preventDefault(); document.querySelectorAll(".dbrbox").forEach(b=>{ if(b.id!=="dbr-"+rp.dataset.dbreply) b.innerHTML=""; });
+    const b=$("#dbr-"+rp.dataset.dbreply); if(b.innerHTML){ b.innerHTML=""; return; } b.innerHTML=dbBox(rp.dataset.cible,rp.dataset.dbreply,"Ta réponse…",true); b.querySelector("textarea").focus(); return; }
+  if(e.target.closest("[data-dbcancel]")){ e.preventDefault(); e.target.closest(".dbrbox").innerHTML=""; return; }
+  if(e.target.closest("[data-dbfocus]")){ e.preventDefault(); const t=document.querySelector(".dbfoot textarea"); t.scrollIntoView({block:"center",behavior:"smooth"}); t.focus(); return; }
+  if(e.target.closest("[data-dbtry]")){ e.preventDefault(); LS.set("debat:essai",1); const m=e.target.closest(".dbmsg"); if(m) m.innerHTML=""; return; }
+  const sd=e.target.closest("[data-dbsend]");
+  if(sd){ e.preventDefault(); const box=sd.closest(".dbbox"), tx=box.querySelector("textarea").value, src=box.querySelector("input").value;
+    return dbSubmit(tx,src,box.querySelector(".dbmsg"),()=>nxPostNote({cible:box.dataset.cible,parent:box.dataset.parent||null,anchor:"",type:"analyse",texte:tx.trim(),url:src.trim()},()=>dbRefresh(box),()=>dbRefresh(box))); }
+  const lk=e.target.closest("[data-dblink]");
+  if(lk){ e.preventDefault(); const [k,val]=lk.dataset.dblink.split("|"); if(!DBNEW.links.some(x=>x[0]===k&&x[1]===val)) DBNEW.links.push([k,val]); const keep={t:$("#dbn-t").value,x:$("#dbn-x").value,u:$("#dbn-u").value}; vForumNouveau(DBNEW.qs); $("#dbn-t").value=keep.t; $("#dbn-x").value=keep.x; $("#dbn-u").value=keep.u; $("#dbn-q").focus(); return; }
+  const ul=e.target.closest("[data-dbunlink]");
+  if(ul){ e.preventDefault(); DBNEW.links.splice(+ul.dataset.dbunlink,1); const keep={t:$("#dbn-t").value,x:$("#dbn-x").value,u:$("#dbn-u").value}; vForumNouveau(DBNEW.qs); $("#dbn-t").value=keep.t; $("#dbn-x").value=keep.x; $("#dbn-u").value=keep.u; return; }
+  const s=e.target.closest("[data-dbsort]"); if(s){ e.preventDefault(); DBSORT=s.dataset.dbsort; return dbRefresh(s); }
+  const t=e.target.closest("[data-dbtri]"); if(t){ e.preventDefault(); DBF.tri=t.dataset.dbtri; return dbRefresh(); }
+  const ty=e.target.closest("[data-dbtype]"); if(ty){ e.preventDefault(); DBF.type=ty.dataset.dbtype; return dbRefresh(); }
+  if(e.target.closest("[data-dbrules]")){ e.preventDefault(); return dbSheet(`<h3>Les règles du forum</h3><ol class="dbrules">${DB_REGLES.map(([a,b])=>`<li><b>${a}</b> ${b}</li>`).join("")}</ol><p>Chaque message est relu par l'équipe de modération avant d'être publié. Un message signalé plusieurs fois est masqué en attendant d'être revu.</p><div class="actions"><button class="btn dark" style="width:100%" onclick="closeSheet()">OK</button></div>`); }
+  const fl=e.target.closest("[data-dbflag]"); if(fl){ e.preventDefault(); return nxFlagSheet(fl.dataset.dbflag); }
+});
+/* la zone d'écriture s'ouvre quand on clique dedans */
+document.addEventListener("focusin",e=>{ const t=e.target.closest("[data-dbgrow]"); if(t){ t.closest(".dbbox").classList.add("open"); if(t.rows<4) t.rows=4; }
+  if(e.target.closest(".dbbox,.dbnew")&&matchMedia("(max-width:1099px)").matches) document.body.classList.add("db-typing"); });
+document.addEventListener("focusout",e=>{ if(e.target.closest(".dbbox,.dbnew")) setTimeout(()=>{ if(!document.activeElement||!document.activeElement.closest(".dbbox,.dbnew")) document.body.classList.remove("db-typing"); },150); });
+/* toucher « Publier » avec le clavier ouvert : on garde le focus jusqu'au clic (sinon le clavier se ferme, l'écran saute et le clic tombe à côté) */
+document.addEventListener("pointerdown",e=>{ if(e.target.closest("[data-dbsend],#dbn-go")) e.preventDefault(); });
+document.addEventListener("change",e=>{ const s=e.target.closest("[data-dbf]"); if(!s) return; DBF[s.dataset.dbf]=s.value; dbRefresh(); });
+
+/* ---------- Suivre, notifications, « Mon activité » (démo) ---------- */
+const dbNotifs=()=>FST.notifs, dbSuivis=()=>FST.suivis;
+const dbShort=t=>t.length>60?t.slice(0,58)+"…":t;
+const dbAgo=ts=>{ const s=Math.max(0,(Date.now()-ts)/1000); return s<60?"à l'instant":s<3600?"il y a "+Math.round(s/60)+" min":s<86400?"il y a "+Math.round(s/3600)+" h":"il y a "+Math.round(s/86400)+" j"; };
+function dbLabel(c){ if(String(c).startsWith("fil:")){ const t=DB_TH.find(x=>"fil:"+x.id===c); return t?t.t:"une discussion"; } return MID[c]?MID[c].t:"une mesure"; }
+const dbHref=c=>String(c).startsWith("fil:")?"#/forum/"+c.slice(4):"#/m/"+encodeURIComponent(c)+"?forum";
+function dbFollow(c,on){ if(!c) return; const S=dbSuivis().filter(x=>x!==c); if(on){ S.unshift(c); const f=LS.get("debat:fts")||{}; if(!(c in f)){ f[c]=Date.now(); LS.set("debat:fts",f); } } LS.set("debat:suivis",S); }
+const dbFollowBtn=c=>{ const on=dbSuivis().includes(c); return `<button class="dbfollow${on?" on":""}" data-dbfollow="${esc(c)}" title="${on?"Ne plus suivre":"Être prévenu des nouveaux messages"}">${on?"🔔 Suivi":"Suivre"}</button>`; };
+function dbNotify(n){ const N=dbNotifs(); if(N.some(x=>x.id===n.id)) return; N.unshift({...n,ts:Date.now(),lu:false}); LS.set("debat:notifs",N.slice(0,50)); }
+const dbUnread=()=>dbNotifs().filter(x=>!x.lu).length;
+function dbSync(){
+  const now=Date.now(), L=dbMine(); let ch=false;
+  for(const x of L){ if(!x.ts) continue;
+    if(now>x.ts+DB_PUB&&!x.pubN){ x.pubN=1; ch=true; dbNotify({id:"pub-"+x.id,ic:"✓",txt:x.fil?`Ta discussion « ${dbShort(x.titre)} » a été publiée`:`Ton message dans « ${dbShort(dbLabel(x.cible))} » a été publié`,href:x.fil?"#/forum/activite":dbHref(x.cible)}); }
+    if(now>x.ts+DB_REP&&!x.repN&&!x.parent&&!x.fil){ x.repN=1; ch=true; dbNotify({id:"rep-"+x.id,ic:"↩",txt:`@nadia_k a répondu à ton message dans « ${dbShort(dbLabel(x.cible))} »`,href:dbHref(x.cible)}); } }
+  if(ch) LS.set("debat:mine",L);
+  const f=LS.get("debat:fts")||{}; let cf=false;
+  for(const c of dbSuivis()){ if(f[c]&&now>f[c]+15000&&!dbMine().some(x=>x.cible===c)){ dbNotify({id:"new-"+c,ic:"💬",txt:`2 nouveaux messages dans « ${dbShort(dbLabel(c))} », que tu suis`,href:dbHref(c)}); f[c]=0; cf=true; } }
+  if(cf) LS.set("debat:fts",f);
+  dbBadge(); return ch;
+}
+function dbBadge(){ const n=dbUnread();
+  document.querySelectorAll('.nav a[data-n="profil"]').forEach(a=>{ let b=a.querySelector(".dbbadge"); if(!n){ if(b) b.remove(); return; } if(!b){ b=document.createElement("span"); b.className="dbbadge"; a.appendChild(b); } b.textContent=n>9?"9+":n; });
+  const fr=$("#v1"); try{ const d=fr&&fr.contentDocument, x=d&&d.getElementById("dbp-n"); if(x) x.textContent=n?plural(n,"nouvelle notification","nouvelles notifications"):"Aucune nouvelle notification"; }catch(e){} }
+setInterval(()=>{ if(!document.hidden) dbSync(); },60000); addEventListener("visibilitychange",()=>{ if(!document.hidden) dbSync(); });
+function dbRefreshSoft(){ if(document.querySelector(".nxtab,.nstrip")) return nxRefresh(); const pn=document.querySelector(".dbpanel"); if(pn){ pn.outerHTML=dbPanel(pn.dataset.mid); return; } if(/^#\/forum/.test(location.hash)){ const y=scrollY; route(); scrollTo(0,y); } }
+const dbActLink=()=>{ const n=dbUnread(); return `<a class="dbact" href="#/forum/activite">🔔 Mon activité${n?` <span class="dbbadge in">${n}</span>`:""}</a>`; };
+function vForumActivite(){
+  backTop("Mon activité");
+  if(!USER){ $("#app").innerHTML=`<div class="box" style="margin-top:14px"><h3>Connecte-toi pour suivre ton activité</h3><p style="margin:0 0 10px">Tes messages, ce que tu suis et tes notifications du forum sont liés à ton compte (un pseudo suffit).</p><a class="btn dark" href="#/profil">Me connecter</a></div>`; return; }
+  if(!FST.moi){ $("#app").innerHTML=`<p class="dbempty" style="padding:30px 0;text-align:center">Chargement…</p>`; dbSync().then(()=>{ if(/^#\/forum\/activite/.test(location.hash)) vForumActivite(); }); return; }
+  const N=dbNotifs(), M=dbMine(), S=dbSuivis(), P=LS.get("debat:prefs")||{rep:1,suivi:1,pub:1,push:0};
+  $("#app").innerHTML=`<p class="lead" style="margin-top:10px">Tes messages, ce que tu suis, et les notifications du forum. ${DBDEMO}</p>
+    <div class="sec-h" style="margin-top:18px"><h2>Notifications</h2>${N.some(x=>!x.lu)?`<a href="#" data-dbreadall>Tout marquer comme lu</a>`:""}</div>
+    <div class="list">${N.map(x=>`<a class="dbnotif${x.lu?"":" new"}" href="${x.href}" data-dbread="${x.id}"><span class="ic">${x.ic||"•"}</span><span style="flex:1;min-width:0">${esc(x.txt)}<small>${dbAgo(x.ts)}</small></span></a>`).join("")||`<p class="dbempty" style="padding:12px 14px;margin:0">Rien pour l'instant. Tu seras prévenu ici quand on te répond, quand ton message est publié, et quand il y a du nouveau dans ce que tu suis.</p>`}</div>
+    <div class="sec-h" style="margin-top:22px"><h2>Mes messages</h2></div>
+    <div class="list">${M.map(x=>`<a class="dbrow" href="${x.fil?"#/forum/"+x.id:dbHref(x.cible)}"><div style="min-width:0;flex:1"><div class="dbkind">${x.fil?"Discussion":"Message"} · <span style="color:${nxStCol(x)}">${nxStLab(x)}</span></div>
+      <div class="dbt dbclamp">${esc(x.titre||x.texte)}</div><div class="dbm">${x.fil?"":"dans « "+esc(dbShort(dbLabel(x.cible)))+" » · "}${x.ts?dbAgo(x.ts):""}${x.reponses?" · "+plural(x.reponses,"réponse","réponses"):""}</div></div></a>`).join("")||`<p class="dbempty" style="padding:12px 14px;margin:0">Tu n'as encore rien publié.</p>`}</div>
+    <div class="sec-h" style="margin-top:22px"><h2>Je suis</h2></div>
+    <div class="list">${S.map(c=>`<div class="dbrow"><div style="min-width:0;flex:1"><div class="dbkind">${String(c).startsWith("fil:")?"Discussion":"Mesure"}</div><a class="dbt dbclamp" href="${dbHref(c)}" style="color:inherit">${esc(dbLabel(c))}</a></div>${dbFollowBtn(c)}</div>`).join("")||`<p class="dbempty" style="padding:12px 14px;margin:0">Touche « Suivre » sur une carte ou une discussion pour être prévenu des nouveaux messages. Ce que tu commentes est suivi automatiquement.</p>`}</div>
+    <div class="sec-h" style="margin-top:22px"><h2>Me prévenir</h2></div>
+    <div class="box">${[["rep","Quand on répond à mes messages"],["suivi","Quand il y a du nouveau dans ce que je suis"],["pub","Quand mon message est publié"],["push","Aussi par notification sur ce téléphone"]].map(([k,l])=>`<label class="dbpref"><input type="checkbox" data-dbpref="${k}"${P[k]?" checked":""}> ${l}</label>`).join("")}</div>`;
+  // ouvrir la page vaut lecture : le badge disparaît, les nouveautés restent surlignées jusqu'à la prochaine visite
+  if(N.some(x=>!x.lu)) nxLu();
+}
+/* dans le profil (app intégrée) : un encart « Forum » en haut */
+function dbProfilBlock(w){ try{ const d=w.document, host=d.getElementById("profil"); if(!host) return; const old=d.getElementById("dbp"); if(old) old.remove();
+  const n=dbUnread(), el=d.createElement("div"); el.id="dbp";
+  el.style.cssText="display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #e8e6e2;border-radius:14px;padding:14px 16px;margin:14px 0 4px;cursor:pointer;font:15px/1.4 'DM Sans',system-ui,sans-serif";
+  el.innerHTML=`<span style="font-size:22px">🔔</span><span style="flex:1"><b style="display:block">Mon activité sur le forum</b><span id="dbp-n" style="color:#6b6b6b;font-size:13.5px">${n?plural(n,"nouvelle notification","nouvelles notifications"):"Aucune nouvelle notification"}</span></span><span style="color:#7a3cff;font-weight:600">Voir →</span>`;
+  el.onclick=()=>{ location.hash="#/forum/activite"; };
+  host.insertBefore(el,host.firstChild); }catch(e){} }
+document.addEventListener("click",e=>{
+  const f=e.target.closest("[data-dbfollow]"); if(f){ e.preventDefault(); e.stopPropagation(); const c=f.dataset.dbfollow; dbFollow(c,!dbSuivis().includes(c)); f.outerHTML=dbFollowBtn(c); return; }
+  if(e.target.closest("[data-dbreadall]")){ e.preventDefault(); nxLu(); return dbRefresh(); }
+},true);
+document.addEventListener("change",e=>{ const k=e.target.dataset&&e.target.dataset.dbpref; if(!k) return; const P=LS.get("debat:prefs")||{rep:1,suivi:1,pub:1,push:0}; P[k]=e.target.checked?1:0; LS.set("debat:prefs",P); });
+addEventListener("load",()=>setTimeout(dbSync,500));
+
+/* ---------- Notes de lecteurs (démo) ----------
+   Les contributions des lecteurs s'accrochent à un point précis de la carte (une ligne de « Concrètement », le « Pourquoi », une critique).
+   Règle visuelle : ce qu'écrivent les lecteurs est sur fond beige, la fiche reste sur fond blanc. Le contenu de la carte ne change jamais.
+   - Dans la lecture : chaque point se touche pour ouvrir ses notes. Sous un point annoté, un repère qui dit ce qu'il y a (« 2 sources · 1 avis ») ;
+     dans chaque volet, la note la plus utile (jamais un avis : une opinion seule casserait l'équilibre) est montrée en extrait. En fin de volet, une invitation.
+   - La feuille d'un point : le point rappelé en haut ; sources, analyses et questions (on peut répondre à une question) ; puis les avis, à part,
+     avec leur camp, en alternance pour / contre (jamais triés par nombre).
+   - Le bandeau sous le résumé ouvre la vue d'ensemble : les arguments les plus repris (pour / contre), puis toutes les notes par point, filtrables.
+   - Écrire : type, camp pour un avis, texte, lien ; puis les règles et la relecture du forum (dbSubmit). */
+const NX_T={
+  source:{l:"Source",one:"source",pl:"sources",s:"Un lien qui confirme, nuance ou corrige",ph:"Que dit ta source sur ce point ? Résume-la en une ou deux phrases."},
+  analyse:{l:"Analyse",one:"analyse",pl:"analyses",s:"Un éclairage argumenté, sans prendre parti",ph:"Qu'est-ce qui aide à comprendre ce point ? Un contexte, un chiffre, une comparaison…"},
+  avis:{l:"Avis",one:"avis",pl:"avis",s:"Ton point de vue, pour ou contre la mesure",ph:"Ce que tu en penses, et pourquoi. Ce sera affiché comme un avis."},
+  question:{l:"Question",one:"question",pl:"questions",s:"Ce qui n'est pas clair, ou ce qui manque",ph:"Qu'est-ce qui te manque pour comprendre ce point ?"}};
+const NX_ORD=["source","analyse","avis","question"];
+// l'invitation en fin de volet, avec le type déjà choisi
+const NX_ASK={concret:{b:"Une source ou une précision à ajouter ?",s:"Un chiffre officiel, un texte, un article qui éclaire ce que change la mesure.",type:"source"},
+  pour:{b:"Un argument en faveur qui manque ?",s:"Ce qui plaide pour la mesure et que la fiche ne dit pas.",type:"avis",side:"pour"},
+  contre:{b:"Une objection que personne n'a faite ?",s:"Ce qui plaide contre la mesure et que la fiche ne dit pas.",type:"avis",side:"contre"}};
+const NX_TABN={concret:"« Concrètement »",pour:"« Pourquoi »",contre:"les critiques"};
+const NX_ICO=`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c1.9.7 3.1 2.4 3.5 5.2"/></svg>`;
+const nxN=(t,n)=>n+" "+(n>1?NX_T[t].pl:NX_T[t].one);
+const nxCnt=L=>NX_ORD.map(t=>[t,L.filter(c=>c.type===t).length]).filter(x=>x[1]);
+const nxLab=c=>`<span class="nxl t-${c.type}${c.type==="avis"&&c.side?" "+c.side:""}">${NX_T[c.type].l}${c.type==="avis"&&c.side?" · "+c.side:""}</span>`;
+const nxCol=u=>["#8a7f72","#6f86a8","#9a7aa8","#6f9a86","#a8876f","#7f8fa0"][[...String(u)].reduce((n,ch)=>n+ch.charCodeAt(0),0)%6];
+/* les points d'accroche d'une carte, dans l'ordre de lecture (t = volet) */
+function nxAnchors(m){
+  const f=ficheOf(m.id), A=[];
+  if(f){ const lg=f.logique?(typeof f.logique==="string"?{texte:f.logique}:f.logique):null;
+    (f.concret||[]).forEach((x,i)=>A.push({k:"c"+i,t:"concret",tab:"Concrètement",txt:x}));
+    if((f.concret||[]).length) A.push({k:"vc",t:"concret",vol:1,tab:"Concrètement",txt:"Le volet « Concrètement » en général"});
+    if(lg){ A.push({k:"pq",t:"pour",tab:"Pourquoi "+C[m.P].cand+" le propose",txt:lg.texte}); A.push({k:"vp",t:"pour",vol:1,tab:"Pourquoi",txt:"Le volet « Pourquoi » en général"}); }
+    (f.critiques||[]).slice(0,5).forEach((x,i)=>A.push({k:"k"+i,t:"contre",tab:"Critique · "+(x.camp||x.qui||""),camp:x.camp||x.qui||"",txt:firstSentence(x.texte)}));
+    if((f.critiques||[]).length) A.push({k:"vk",t:"contre",vol:1,tab:"Critiques",txt:"Les critiques en général"}); }
+  A.push({k:"",t:"",tab:"Sur la mesure en général",txt:m.t});
+  return A;
+}
+const nxAnchor=(m,k)=>nxAnchors(m).find(a=>a.k===k)||nxAnchors(m)[0]||{k:"",t:"",tab:"",txt:m.t};
+// notes de démo qui visaient « la mesure en général » : rattachées au point qui leur correspond
+const NX_RE={c2:"pq",c11:"c0",n20:"pq",n21:"k0",n23:"k0",n24:"pq"};
+/* notes publiées (démo + les miennes une fois relues) et notes en attente */
+const nxMine=mid=>dbMine().filter(x=>x.cible===mid&&!x.parent&&x.type);
+function nxNotes(mid){
+  const mine=nxMine(mid).filter(dbIsPub).map(x=>({id:x.id,u:x.u,v:0,ago:dbAgo(x.ts),t:x.texte,type:x.type,anchor:x.anchor||"",side:x.side,url:x.url,mine:1}));
+  return [...mine,...(DB_COM[mid]||[]).map(c=>({...c,type:c.type||"analyse",anchor:c.anchor||NX_RE[c.id]||""}))].filter(c=>c.anchor);
+}
+const nxPending=(mid,k)=>nxMine(mid).filter(x=>!dbIsPub(x)&&(k==null||(x.anchor||"")===k));
+/* ordre : sources, analyses, questions (les plus utiles d'abord) ; puis les avis, en alternance pour / contre.
+   Le camp qui ouvre dépend du point (pas du nombre de votes), pour qu'aucun camp ne soit toujours en tête. */
+function nxSort(L,k){
+  const by=t=>L.filter(c=>c.type===t).sort((a,b)=>dbV(b)-dbV(a)), av=by("avis");
+  const pro=av.filter(c=>c.side==="pour"), con=av.filter(c=>c.side!=="pour"), alt=[];
+  const [a,b]=[...String(k)].reduce((n,ch)=>n+ch.charCodeAt(0),0)%2?[con,pro]:[pro,con];
+  for(let i=0;i<Math.max(a.length,b.length);i++){ if(a[i]) alt.push(a[i]); if(b[i]) alt.push(b[i]); }
+  return {info:[...by("source"),...by("analyse"),...by("question")],avis:alt,pro:pro.length,con:con.length};
+}
+/* dans un volet, la note montrée en extrait : la plus utile, jamais un avis */
+function nxBest(mid,keys){ return nxNotes(mid).filter(c=>c.type!=="avis"&&keys.includes(c.anchor)).sort((a,b)=>dbV(b)-dbV(a))[0]||null; }
+/* le repère sous un point : rien s'il n'y a rien ; l'extrait si c'est le point de la note la plus utile du volet ; sinon les types en un coup d'œil */
+function nxMark(mid,k,best){
+  const L=nxNotes(mid).filter(c=>c.anchor===k), pend=nxPending(mid,k).length, d=`data-nx="${esc(mid)}|${k}"`;
+  const pendH=pend?`<span class="t-pend"><i></i>${L.length?"":"ta note "}en relecture</span>`:"";
+  if(best&&best.anchor===k){ const rest=nxCnt(L.filter(c=>c.id!==best.id));
+    return `<button class="nxex" ${d}><span class="nxex-h">${nxLab(best)}<span class="who">@${esc(best.u)} · ▲ ${dbV(best)}</span></span>
+      <span class="nxex-x">${esc(best.t)}</span>${rest.length||pend?`<span class="nxex-f">${rest.length?`<span>Aussi ${rest.map(([t,n])=>nxN(t,n)).join(" · ")}</span>`:""}${pendH}</span>`:""}</button>`; }
+  if(!L.length&&!pend) return "";
+  return `<button class="nmk" ${d} aria-label="Voir les notes de lecteurs sur ce point">${nxCnt(L).map(([t,n])=>`<span class="t-${t}"><i></i>${nxN(t,n)}</span>`).join("")}${pendH}</button>`;
+}
+/* un volet de la carte avec ses notes : chaque point se touche, un extrait au plus, l'invitation à la fin */
+function nxTab(m,tab){
+  const f=ficheOf(m.id), mid=m.id, AV=nxAnchors(m).filter(a=>a.t===tab), A=AV.filter(a=>!a.vol), V=AV.find(a=>a.vol), best=nxBest(mid,A.map(a=>a.k)), Q=NX_ASK[tab], d=a=>`data-nx="${esc(mid)}|${a.k}"`;
+  const body=tab==="concret"?`<ul>${A.map(a=>`<li class="nxpt" ${d(a)}>${esc(a.txt)}${nxMark(mid,a.k,best)}</li>`).join("")}</ul>`
+    :tab==="pour"?A.map(a=>`<div class="nxpt" ${d(a)}><p>${esc(a.txt)}</p>${nxMark(mid,a.k,best)}</div>`).join("")
+    :A.map(a=>`<div class="q c nxpt" ${d(a)}><div class="h">${esc(a.camp)}</div><div class="x">${esc(a.txt)}</div>${nxMark(mid,a.k,best)}</div>`).join("");
+  const T=nxNotes(mid).filter(c=>AV.some(a=>a.k===c.anchor)), nT=T.length+nxPending(mid).filter(x=>AV.some(a=>a.k===(x.anchor||""))).length, vm=V?nxMark(mid,V.k,null):"";
+  return `<div class="nxtab" data-mid="${esc(mid)}" data-tab="${tab}">${body}
+    ${nT?`<button class="nxsec" data-nxsec="${esc(mid)}|${tab}"><span><b>${plural(T.length,"note de lecteur","notes de lecteurs")} sur ${NX_TABN[tab]}</b><small>${nxCnt(T).map(([t,n])=>nxN(t,n)).join(" · ")||"en relecture"}</small></span><span class="go">Tout voir ›</span></button>`
+      :""}
+    ${vm?`<div class="nxvol"><span>Sur le volet en général</span>${vm}</div>`:""}
+    ${V?`<button class="nxask" data-nxvol="${esc(mid)}|${tab}|${V.k}"><span><b>${Q.b}</b><small>${Q.s} Ou touche un point pour en parler en détail.</small></span><span class="go">Écrire</span></button>`:""}</div>`;
+}
+/* le bandeau sous le résumé : qui a contribué, quoi, et l'accès à la vue d'ensemble */
+function nxStrip(m){
+  const L=nxNotes(m.id), n=L.length, us=[...new Set(L.map(c=>c.u))].slice(0,3);
+  return `<button class="nstrip${n?"":" zero"}" data-nxall="${esc(m.id)}"><span class="nx-ini">${n?us.map(u=>`<i style="background:${nxCol(u)}">${esc(u[0].toUpperCase())}</i>`).join(""):`<i class="ic">${NX_ICO}</i>`}</span>
+    <span class="tx"><b>${n?plural(n,"note de lecteur","notes de lecteurs"):"Notes de lecteurs"}</b><small>${n?nxCnt(L).map(([t,c])=>`<span>${nxN(t,c)}</span>`).join(" · "):"Pas encore de note. Touche un point de la carte pour en ajouter une."}</small></span>
+    <span class="go" aria-hidden="true">${ICO.chev}</span></button>`;
+}
+/* une note */
+let NXREP=null;   // question à laquelle on est en train de répondre
+function nxNote(c,compact){
+  const on=(dbVotes()[c.id]||0)>0, lab=(c.src||[])[0]||(c.url?host(c.url):"");
+  const src=!lab?"":c.url?`<a class="nxsrc" href="${esc(c.url)}" target="_blank" rel="noopener"><span>↗</span><b>${esc(lab)}</b><small>${esc(host(c.url))}</small></a>`:`<div class="nxsrc"><span>↗</span><b>${esc(lab)}</b></div>`;
+  const ut=`<button class="nxut${on?" on":""}" data-nxv="${c.id}" aria-pressed="${on}">▲ Utile <b>${dbV(c)}</b></button>`;
+  const myR=dbMine().filter(x=>x.parent===c.id), R=[...(c.rep||[])], pR=myR.filter(x=>!dbIsPub(x));
+  const who=`<span class="who">@${esc(c.u)}${c.mine&&c.u!=="toi"?" (toi)":""} · ${esc(c.ago)}</span>`;
+  if(compact) return `<div class="nxn cp${c.type==="avis"?" nx-av nx-"+(c.side==="pour"?"pour":"contre"):""}"><div class="nxn-h">${nxLab(c)}${who}</div><p class="clamp">${esc(c.t)}</p>
+    <div class="nxn-a">${ut}${lab?(c.url?`<a class="nxh" href="${esc(c.url)}" target="_blank" rel="noopener">↗ ${esc(host(c.url))}</a>`:`<span class="nxh">↗ ${esc(lab)}</span>`):""}${R.length?`<span>${plural(R.length,"réponse","réponses")}</span>`:""}</div></div>`;
+  return `<div class="nxn${c.type==="avis"?" nx-av nx-"+(c.side==="pour"?"pour":"contre"):""}"><div class="nxn-h">${nxLab(c)}${who}</div><p>${esc(c.t)}</p>${src}
+    ${R.map(r=>`<div class="nxr"><div class="who"><b>@${esc(r.u)}</b> · ${esc(r.ago)}</div>${esc(r.t)}</div>`).join("")}
+    ${pR.map(x=>`<div class="nxr pend"><div class="who"><b>@${esc(x.u)}</b> · <span class="st">En attente de relecture</span></div>${esc(x.texte)}</div>`).join("")}
+    <div class="nxn-a">${ut}${c.type==="question"&&!c.mine?`<button class="nxrb" data-nxrep="${c.id}">${R.length?"Répondre aussi":"Répondre"}</button>`:""}<span style="flex:1"></span><button class="nxfl" data-dbflag="${c.id}">Signaler</button></div>
+    ${NXREP===c.id?`<div class="nxbox dbrbox">${dbBox(NXO.mid,c.id,"Ta réponse, avec une source si tu peux…",true)}</div>`:""}</div>`;
+}
+const nxPend=x=>`<div class="nxn pend"><div class="nxn-h">${nxLab(x)}<span class="st"><i></i>En attente de relecture</span></div><p>${esc(x.texte)}</p>${x.url?`<div class="nxsrc"><span>↗</span><b>${esc(host(x.url))}</b></div>`:""}
+  <p class="hint" style="margin:0">Toi seul la vois pour l'instant. Elle sera publiée ici après relecture par l'équipe de modération.</p></div>`;
+const nxRules=`<a href="#" data-dbrules>Règles</a>`;
+/* la feuille d'un point */
+let NXO=null, NXJUST=false;   // NXO : feuille ouverte {mid,k} ou {mid,all} ; NXJUST : on vient d'envoyer une note
+function nxOpen(mid,k,top,from){
+  const m=MID[mid]; if(!m) return; if(from!=null) NXO={mid,k,from}; else NXO={mid,k,from:NXO&&NXO.mid===mid?NXO.from:""};
+  const A=nxAnchor(m,k), L=nxNotes(mid).filter(c=>c.anchor===k), S=nxSort(L,k), pend=nxPending(mid,k), y=$("#sheet").scrollTop;
+  dbSheet(`<div class="nxs" data-mid="${esc(mid)}" data-k="${k}">
+    ${NXO.from==="all"?`<button class="nxback" data-nxall="${esc(mid)}">‹ Toutes les notes</button>`:String(NXO.from).startsWith("tab:")?`<button class="nxback" data-nxsec="${esc(mid)}|${NXO.from.slice(4)}">‹ Toutes les notes sur ${NX_TABN[NXO.from.slice(4)]}</button>`:""}
+    ${NXJUST?`<div class="nxok">✓ Merci ! Ta note part en relecture. Tu seras prévenu quand elle sera publiée.</div>`:""}
+    <div class="nxs-h">${esc(A.tab)}</div><blockquote class="nxq">${esc(A.txt)}</blockquote>
+    ${pend.map(nxPend).join("")}${S.info.map(c=>nxNote(c)).join("")}
+    ${S.avis.length?`<div class="nxav"><b>Avis de lecteurs</b>${S.pro?`<span class="pour">${S.pro} pour</span>`:""}${S.con?`<span class="contre">${S.con} contre</span>`:""}</div><p class="hint nxav-n">Des points de vue personnels, affichés en alternance pour et contre.</p>${S.avis.map(c=>nxNote(c)).join("")}`:""}
+    ${L.length||pend.length?"":`<p class="nxempty">Personne n'a encore rien ajouté sur ce point. Une source, une analyse, une question ou un avis ?</p>`}
+    <div class="nxfoot"><button class="btn dark" data-nxw="${esc(mid)}|${k}">+ Ajouter une note sur ce point</button>
+      <p class="hint">Chaque note est relue par l'équipe de modération avant d'être publiée · ${nxRules}</p></div></div>`);
+  $("#sheet").scrollTop=top?0:y; NXJUST=false;
+  if(NXREP){ const t=$("#sheet .nxbox textarea"); if(t){ t.closest(".nxbox").scrollIntoView({block:"center"}); t.focus(); } }
+}
+/* la vue d'ensemble (feuille pleine hauteur) : les arguments les plus repris, puis toutes les notes rangées par point */
+let NXF="";
+function nxAll(mid,keep,tab){
+  const m=MID[mid]; if(!m) return; NXO={mid,all:true,tab:tab||""}; NXREP=null;
+  const AK=nxAnchors(m).filter(a=>!tab||a.t===tab), inT=c=>AK.some(a=>a.k===(c.anchor||""));
+  const L=nxNotes(mid).filter(inT), pend=nxPending(mid).filter(inT), F=L.filter(c=>!NXF||c.type===NXF), th=tab?[]:DB_TH.filter(t=>t.m.includes(mid)), D=tab?null:DB_DIG[mid], y=$("#sheet").scrollTop;
+  const G=AK.map(a=>({a,L:F.filter(c=>c.anchor===a.k)})).filter(g=>g.L.length);
+  const col=s=>`<div class="nxdig-c ${s}"><div class="nxdig-s">${s==="pour"?"Pour":"Contre"}</div>${D[s].map((a,i)=>`<button class="nxdig-a" data-nxarg="${esc(mid)}|${s}|${i}"><span>${esc(a.t)}</span><small>${plural(a.ids.length,"lecteur","lecteurs")} ›</small></button>`).join("")}</div>`;
+  dbSheet(`<div class="nxs nxall" data-mid="${esc(mid)}">
+    ${tab?`<button class="nxback" data-nxall="${esc(mid)}">‹ Toutes les notes de la carte</button>`:""}<div class="nxall-h"><h3>${tab?"Notes sur "+NX_TABN[tab]:"Notes de lecteurs"}</h3>${dbFollowBtn(mid)}</div>
+    <p class="nxall-p">${L.length?`${plural(L.length,"note","notes")} de lecteurs, accrochées aux points de la carte et relues par l'équipe de modération. Elles complètent la fiche, elles ne la modifient pas.`:"Personne n'a encore rien ajouté ici. Touche un point de la carte, ou écris en bas d'un volet."} ${nxRules} ${DBDEMO}</p>
+    ${D?`<div class="nxdig"><div class="nxdig-h">Les arguments les plus repris</div><div class="nxdig-g">${col("pour")}${col("contre")}</div></div>`:""}
+    ${L.length>2?`<div class="nv-f">${[["","Tout",L.length],...nxCnt(L).map(([t,n])=>[t,NX_T[t].pl[0].toUpperCase()+NX_T[t].pl.slice(1),n])].map(([t,l,n])=>`<button class="chip${NXF===t?" on":""}" data-nxf="${t}">${t?`<i class="nxd t-${t}"></i>`:""}${l} <small>${n}</small></button>`).join("")}</div>`:""}
+    ${pend.length?`<div class="nv-g"><div class="nv-gh"><span>Tes notes</span></div>${pend.map(nxPend).join("")}</div>`:""}
+    ${G.map(({a,L})=>{ const S=nxSort(L,a.k), d=`data-nx="${esc(mid)}|${a.k}" data-from="${tab?"tab:"+tab:"all"}"`;
+      // « Tout » : au plus 2 notes factuelles par point, et les avis résumés (jamais un seul camp affiché). Avec un filtre : toutes les notes de ce type.
+      const shown=NXF?[...S.info,...S.avis]:S.info.slice(0,2), more=L.length-shown.length-(NXF?0:S.avis.length);
+      return `<div class="nv-g"><button class="nv-gh" ${d}><span>${esc(a.tab)}</span><q>${esc(a.txt)}</q></button>${shown.map(c=>nxNote(c,true)).join("")}
+        ${!NXF&&S.avis.length?`<button class="nv-av" ${d}><b>Avis</b>${S.pro?`<span class="nxl t-avis pour">${S.pro} pour</span>`:""}${S.con?`<span class="nxl t-avis contre">${S.con} contre</span>`:""}<span class="go">Lire ›</span></button>`:""}
+        ${more>0?`<button class="nv-more" ${d}>${plural(more,"autre note","autres notes")} sur ce point ›</button>`:""}</div>`; }).join("")}
+    ${th.length?`<div class="dbrel"><b>Discussions liées</b>${th.map(t=>`<a href="#/forum/${t.id}">${esc(t.t)}</a>`).join("")}</div>`:""}
+    ${tab?"":`<a class="src" style="margin-top:12px" href="#/forum/nouveau?m=${encodeURIComponent(mid)}">+ Ouvrir une discussion plus large</a>`}
+    <p class="nxhint" style="text-align:center;margin-top:16px">Pour ajouter une note : touche un point de la carte, ou écris en bas d'un volet (Concrètement, Pourquoi, Critiques).</p></div>`);
+  $("#sheet").scrollTop=keep?y:0;
+}
+/* un argument du résumé : les avis qui le portent */
+function nxArg(mid,side,i){
+  const a=DB_DIG[mid][side][+i], L=nxNotes(mid).filter(c=>a.ids.includes(c.id)); NXO={mid,arg:[side,i]};
+  dbSheet(`<div class="nxs"><button class="nxback" data-nxall="${esc(mid)}">‹ Toutes les notes</button>
+    <span class="nxl t-avis ${side}">Argument ${side}</span><h3 class="nxarg-t">${esc(a.t)}</h3>
+    <p class="hint" style="margin:0 0 4px">Repris par ${plural(a.ids.length,"lecteur","lecteurs")}. Leurs avis :</p>${L.map(c=>nxNote(c)).join("")}</div>`);
+  $("#sheet").scrollTop=0;
+}
+/* écrire une note : le brouillon reste si on change de type ou si on revient des règles.
+   Depuis un point, le point est fixé ; depuis une invitation ou la vue d'ensemble, on choisit le point (par défaut : la mesure en général). */
+let NXW=null;
+const nxKeep=()=>{ if(!NXW) return; const t=$("#nx-t"), u=$("#nx-u"), s=$("#nx-k"); if(t) NXW.t=t.value; if(u) NXW.u=u.value; if(s) NXW.k=s.value; };
+function nxWrite(mid,k,o){
+  if(o||!NXW||NXW.mid!==mid||NXW.k!==k) NXW={mid,k,type:"",side:"",t:"",u:"",pick:null,...(o||{})};
+  const m=MID[mid], A=nxAnchor(m,NXW.k), T=NXW.type, P=NXW.pick?nxAnchors(m).filter(a=>NXW.pick==="all"||a.t===NXW.pick||a.k===""):null;
+  dbSheet(`<div class="nxs nxw">${P?(NXW.pick==="all"?`<button class="nxback" data-nxall="${esc(mid)}">‹ Toutes les notes</button>`:""):`<button class="nxback" data-nx="${esc(mid)}|${NXW.k}">‹ Les notes sur ce point</button>`}
+    <h3>Ajouter une note</h3>
+    ${P?`<div class="nxlab">Sur quel point ?</div><select id="nx-k" class="nxsel">${P.map(a=>`<option value="${a.k}"${a.k===NXW.k?" selected":""}>${esc(a.k?(a.t==="contre"?a.camp+" : ":"")+(a.txt.length>70?a.txt.slice(0,68)+"…":a.txt):"La mesure en général")}</option>`).join("")}</select>`:`<blockquote class="nxq sm">${esc(A.txt)}</blockquote>`}
+    <div class="nxlab">Qu'est-ce que tu apportes ?</div>
+    <div class="opts nxtypes">${NX_ORD.map(t=>`<button class="opt${T===t?" on":""}" data-nxt="${t}"><span class="nxl t-${t}">${NX_T[t].l}</span><small>${NX_T[t].s}</small></button>`).join("")}</div>
+    ${T==="avis"?`<div class="nxlab">Tu es plutôt…</div><div class="nxside">${["pour","contre"].map(s=>`<button class="${s}${NXW.side===s?" on":""}" data-nxside="${s}">${s==="pour"?"Pour":"Contre"} la mesure</button>`).join("")}</div>`:""}
+    ${T?`<textarea id="nx-t" rows="5" placeholder="${esc(NX_T[T].ph)}">${esc(NXW.t)}</textarea>
+      <input id="nx-u" type="url" placeholder="${T==="source"?"Lien vers ta source":"Lien vers une source (facultatif)"}" value="${esc(NXW.u)}">
+      ${T==="avis"?`<p class="hint">Ton avis sera présenté comme un avis, avec ton camp, à côté de ceux de l'autre camp.</p>`:""}
+      <div class="dbmsg" id="nx-m"></div>
+      <button class="btn dark" id="nx-go" style="width:100%;margin-top:14px">Envoyer en relecture</button>
+      <p class="hint" style="text-align:center">Relue par l'équipe de modération avant publication · ${nxRules} ${DBDEMO}</p>`
+    :`<p class="hint">Le type s'affiche sur ta note : les autres lecteurs savent tout de suite s'ils lisent une source, une analyse, un avis ou une question.</p>`}</div>`);
+}
+function nxSend(){
+  nxKeep(); const W=NXW, msg=$("#nx-m");
+  if(W.type==="avis"&&!W.side){ msg.innerHTML=`<div class="dbwarn">Dis si tu es plutôt pour ou contre la mesure : c'est affiché avec ton avis.</div>`; return; }
+  if(W.type==="source"&&!/^https?:\/\/\S+\.\S+/.test(W.u.trim())){ msg.innerHTML=`<div class="dbwarn">Ajoute le lien vers ta source (il commence par https://).</div>`; return; }
+  dbSubmit(W.t,W.u,msg,()=>{
+    nxPostNote({cible:W.mid,anchor:W.k,type:W.type,side:W.type==="avis"?W.side:"",texte:W.t.trim(),url:W.u.trim()},()=>{ NXW=null; nxRefresh(); NXJUST=true; nxOpen(W.mid,W.k,true,""); },()=>nxRefresh());
+  },()=>nxWrite(W.mid,W.k));
+}
+/* tout remettre à jour sur place (vote, note envoyée puis publiée, réponse) sans perdre l'onglet ni la position */
+function nxRefresh(reopen){
+  document.querySelectorAll(".nxtab").forEach(t=>{ const h=nxTab(MID[t.dataset.mid],t.dataset.tab); if(t.outerHTML!==h) t.outerHTML=h; });
+  document.querySelectorAll(".nstrip").forEach(s=>s.outerHTML=nxStrip(MID[s.dataset.nxall]));
+  const sh=$("#sheet"), open=sh.classList.contains("on")&&$("#sheet .nxs:not(.nxw)");
+  if(NXO&&(open||reopen)){ if(NXO.all) nxAll(NXO.mid,true,NXO.tab); else if(NXO.arg) nxArg(NXO.mid,...NXO.arg); else nxOpen(NXO.mid,NXO.k); }
+}
+document.addEventListener("click",e=>{
+  if(e.target.closest(".nxs [data-dbcancel]")){ NXREP=null; return; }   // le forum a déjà vidé la zone de réponse
+  const v=e.target.closest("[data-nxv]");
+  if(v){ e.preventDefault(); return nxVote(v.dataset.nxv,1,()=>nxRefresh()); }
+  const r=e.target.closest("[data-nxrep]");
+  if(r){ e.preventDefault(); NXREP=NXREP===r.dataset.nxrep?null:r.dataset.nxrep; return nxOpen(NXO.mid,NXO.k); }
+  const o=e.target.closest("[data-nx]");
+  if(o){ e.preventDefault(); nxKeep(); NXREP=null; const [mid,k]=o.dataset.nx.split("|"); track("notes:ouvrir"); return nxOpen(mid,k,true,o.dataset.from||""); }
+  const al=e.target.closest("[data-nxall]");
+  if(al){ e.preventDefault(); track("notes:tout"); NXF=""; return nxAll(al.dataset.nxall); }
+  const ag=e.target.closest("[data-nxarg]");
+  if(ag){ e.preventDefault(); return nxArg(...ag.dataset.nxarg.split("|")); }
+  const q=e.target.closest("[data-nxask]");
+  if(q){ e.preventDefault(); const [mid,tab]=q.dataset.nxask.split("|"), Q=NX_ASK[tab]||{}; track("notes:ecrire"); return nxWrite(mid,"",{pick:tab,type:Q.type||"",side:Q.side||""}); }
+  const w=e.target.closest("[data-nxw]");
+  if(w){ e.preventDefault(); const [mid,k]=w.dataset.nxw.split("|"); track("notes:ecrire"); return nxWrite(mid,k); }
+  const t=e.target.closest("[data-nxt]"); if(t){ e.preventDefault(); nxKeep(); NXW.type=t.dataset.nxt; return nxWrite(NXW.mid,NXW.k); }
+  const s=e.target.closest("[data-nxside]"); if(s){ e.preventDefault(); nxKeep(); NXW.side=s.dataset.nxside; return nxWrite(NXW.mid,NXW.k); }
+  const f=e.target.closest("[data-nxf]"); if(f){ e.preventDefault(); NXF=f.dataset.nxf; return nxAll(NXO.mid,true,NXO.tab); }
+  const sc=e.target.closest("[data-nxsec]"); if(sc){ e.preventDefault(); const [mid,tab]=sc.dataset.nxsec.split("|"); NXF=""; track("notes:volet:"+tab); return nxAll(mid,false,tab); }
+  if(e.target.closest("#nx-go")){ e.preventDefault(); return nxSend(); }
+});
+document.addEventListener("change",e=>{ if(e.target.id==="nx-k"&&NXW) NXW.k=e.target.value; });
+document.addEventListener("pointerdown",e=>{ if(e.target.closest("#nx-go")) e.preventDefault(); });
+/* la bulle du chat ne doit jamais couvrir ce qu'écrivent les lecteurs (extrait, invitation, repère) : elle s'efface quand elle passe dessus */
+let NXBT=0;
+function nxBubble(){ NXBT=0; const b=document.querySelector(".bubble"); if(!b) return; const r=b.getBoundingClientRect(); if(!r.width) return;
+  const hit=[...document.querySelectorAll(".nxex,.nxsec,.nmk,.nstrip")].some(e=>{ const q=e.getBoundingClientRect(); return q.width&&q.right>r.left-8&&q.left<r.right+8&&q.bottom>r.top-8&&q.top<r.bottom+8; });
+  b.classList.toggle("nxoff",hit); }
+const nxBubbleSoon=()=>{ if(!NXBT) NXBT=requestAnimationFrame(nxBubble); };
+addEventListener("scroll",nxBubbleSoon,{capture:true,passive:true}); addEventListener("resize",nxBubbleSoon);
+new MutationObserver(nxBubbleSoon).observe(document.documentElement,{childList:true,subtree:true});
+
 function route(){
   const h=location.hash.replace(/^#/,"")||"/";
   const [path,qs]=h.split("?"); const p=path.split("/").filter(Boolean).map(decodeURIComponent);
   document.body.dataset.v=p[0]||"home";
-  const nav=p[0]==="swipe"?"swipe":p[0]==="chat"?"chat":p[0]==="profil"?"profil":p[0]==="info"?"info":["explorer","sujets","s","candidats","c"].includes(p[0])?"explorer":"home";
-  document.querySelectorAll(".nav a").forEach(a=>a.classList.toggle("on",a.dataset.n===nav));
+  const nav=p[0]==="forum"?"forum":p[0]==="swipe"?"swipe":p[0]==="chat"?"chat":p[0]==="profil"?"profil":p[0]==="info"?"info":["explorer","sujets","s","candidats","c"].includes(p[0])?"explorer":"home";
+  document.querySelectorAll(".nav a").forEach(a=>a.classList.toggle("on",a.dataset.n===nav||(nav==="forum"&&!DESK.matches&&a.dataset.n==="explorer")));
   closeSheet(); if(!["chat","profil","info"].includes(p[0])&&!(p[0]==="explorer"&&p[1]==="condamnations")&&!(DESK.matches&&["m","swipe"].includes(p[0]))) v1Hide();
   if(p[0]!=="parcours") document.body.classList.remove("story-on");
   if(p[0]!=="swipe") document.body.classList.remove("sw-on");
@@ -1642,6 +2412,7 @@ function route(){
   else if(p[0]==="candidats") vExplorer("candidats");
   else if(p[0]==="c") vCand(p[1]);
   else if(p[0]==="m") vMesure(p[1]);
+  else if(p[0]==="forum") p[1]==="nouveau"?vForumNouveau(qs||""):p[1]==="activite"?vForumActivite():p[1]?vForumFil(p[1]):vExplorer("forum");
   else if(p[0]==="sondages") vSondages();
   else if(p[0]==="actus") vActus(p[1]);
   else if(p[0]==="chercher") vChercher(qs?new URLSearchParams(qs).get("q")||"":null);
@@ -1653,6 +2424,129 @@ window.addEventListener("hashchange",()=>{ POS[last]=scrollY; if(location.hash.s
 document.addEventListener("click",e=>{ const b=e.target.closest("[data-more]"); if(!b) return; const k=b.dataset.more, step=+b.dataset.step; EXP[k]=(EXP[k]||step)+(step===1?1e6:20); const y=scrollY; route(); window.scrollTo(0,y); });
 window.addEventListener("scroll",()=>$("#top").classList.toggle("sc",scrollY>4),{passive:true});
 route();
+
+/* ---------- Forum : vraie version (Supabase via /api/notes) ----------
+   Les notes publiées viennent du serveur ; mes messages en attente, mes votes, ce que je suis et mes notifications aussi (compte obligatoire).
+   La note de qualité calculée à l'envoi ne sert qu'à la modération : elle ne revient jamais ici. */
+async function nxTok(){ try{ if(!SB) return ""; const {data}=await SB.auth.getSession(); return data&&data.session?data.session.access_token:""; }catch(e){ return ""; } }
+async function nxApi(q,body){
+  const t=await nxTok(), h={}; if(t) h.Authorization="Bearer "+t; if(body) h["Content-Type"]="application/json";
+  const r=await fetch(API+"/notes"+(q||""),{method:body?"POST":"GET",headers:h,body:body?JSON.stringify(body):undefined});
+  const d=await r.json().catch(()=>({})); if(!r.ok){ const e=new Error(d.error||"erreur"); e.code=d.error||String(r.status); throw e; } return d;
+}
+var nxTs=d=>d?Date.parse(d):Date.now();
+var nxMap=n=>({id:n.id,u:n.pseudo,v:n.votes||0,ago:dbAgo(nxTs(n.publie_le||n.created_at)),ts:nxTs(n.publie_le||n.created_at),t:n.texte,type:n.type,anchor:n.anchor||"",side:n.side||"",url:n.url||"",src:[],parent:n.parent||null,mine:USER&&n.pseudo===pseudoOf(USER)?1:0,rep:[]});
+var nxMineMap=n=>({id:n.id,cible:n.cible,anchor:n.anchor||"",parent:n.parent||"",type:n.type,side:n.side||"",texte:n.texte,url:n.url||"",statut:n.statut,u:n.pseudo,ts:nxTs(n.created_at),reponses:n.reponses||0});
+var nxLiens=(f,k)=>(f.liens||[]).filter(l=>l[0]===k).map(l=>l[1]);
+var nxFil=f=>({id:f.id,t:f.titre,u:f.pseudo,v:f.votes||0,n:f.n||0,ago:dbAgo(nxTs(f.publie_le||f.created_at)),at:f.publie_le||f.created_at,th:nxLiens(f,"th"),P:nxLiens(f,"P"),m:nxLiens(f,"m"),general:!(f.liens||[]).length,texte:f.texte,src:f.url?[host(f.url)]:[],url:f.url||"",com:"fil:"+f.id});
+function nxLoad(cible){
+  const st=NXL[cible]; if(st==="ok"||st==="ko") return Promise.resolve(); if(st) return st;
+  const p=nxApi("?cible="+encodeURIComponent(cible)).then(d=>{
+    const all=(d.notes||[]).map(nxMap), byId=Object.fromEntries(all.map(n=>[n.id,n]));
+    all.forEach(n=>{ if(n.parent&&byId[n.parent]) byId[n.parent].rep.push(n); });
+    DB_COM[cible]=all.filter(n=>!n.parent||!byId[n.parent]);
+    (d.votes||[]).forEach(v=>{ FST.votes[v.objet]=v.valeur; });
+    for(const id in FST.vd) if(byId[id]) delete FST.vd[id];   // les totaux du serveur comptent déjà mon vote
+    FST.mine=[...FST.mine.filter(x=>x.cible!==cible||x.statut==="publie"||String(x.id).startsWith("tmp")),...(d.mine||[]).map(nxMineMap)];
+    if(d.suivi&&!FST.suivis.includes(cible)) FST.suivis.unshift(cible);
+    if(d.fil){ const F=nxFil({...d.fil,n:all.length}), i=DB_TH.findIndex(x=>x.id===F.id); if(i>=0) DB_TH[i]=F; else DB_TH.push(F); }
+    NXL[cible]="ok";
+  }).catch(()=>{ NXL[cible]="ko"; });
+  NXL[cible]=p; return p;
+}
+/* les notes d'une carte : chargées à la première lecture, puis la carte se met à jour toute seule */
+function nxNotes(mid){ if(!NXL[mid]) nxLoad(mid).then(()=>{ if(typeof nxRefresh==="function") nxRefresh(); }); return DB_COM[mid]||[]; }
+function dbPend(x){
+  if(x.statut!=="attente") return "";
+  return `<div class="dbc pend"><div class="dbv"><b>·</b></div><div class="dbb"><div class="dbh"><b>@${esc(x.u)}</b><span class="dbst">En attente de relecture</span></div>${x.titre?`<p><b>${esc(x.titre)}</b></p>`:""}<p>${esc(x.texte)}</p><p class="hint" style="margin:0">Toi seul le vois pour l'instant : il sera publié après relecture par l'équipe de modération.</p></div></div>`;
+}
+var nxStLab=x=>x.statut==="publie"?"Publié":x.statut==="attente"?"En attente de relecture":"Non publié";
+var nxStCol=x=>x.statut==="publie"?"#1f8a5b":x.statut==="attente"?"#3a6fd8":"#8d8a94";
+var nxErr=e=>e.code==="connexion"?"Connecte-toi pour participer.":e.code==="quota"?"Tu as atteint la limite de messages pour aujourd'hui.":e.code==="bloque"?"Ton compte ne peut plus publier sur le forum.":e.code==="url"?"Le lien n'est pas valide.":"L'envoi a échoué. Réessaie dans un instant.";
+function nxLoginSheet(){ dbSheet(`<h3>Connecte-toi pour participer</h3><p>Lire est libre. Pour publier, répondre, voter ou suivre, il faut un compte : un pseudo suffit, sans e-mail.</p><div class="actions"><a class="btn dark" style="width:100%" href="#/profil" onclick="closeSheet()">Me connecter</a></div>`); }
+async function nxVote(id,val,after){
+  if(!USER) return nxLoginSheet();
+  const cur=FST.votes[id]||0, nv=cur===val?0:val; FST.votes[id]=nv; FST.vd[id]=(FST.vd[id]||0)+(nv-cur); if(after) after();
+  try{ await nxApi("",{action:"vote",id,valeur:val}); }
+  catch(e){ FST.votes[id]=cur; FST.vd[id]=(FST.vd[id]||0)-(nv-cur); if(after) after(); toast(nxErr(e)); }
+}
+async function nxPostNote(o,after,onErr){
+  if(!USER) return nxLoginSheet();
+  if(!o.anchor&&o.parent&&!String(o.cible).startsWith("fil:")){ const f=(DB_COM[o.cible]||[]).find(c=>c.id===o.parent); if(f) o.anchor=f.anchor; }
+  const tmp={id:"tmp"+Date.now(),cible:o.cible,anchor:o.anchor||"",parent:o.parent||"",type:o.type||"analyse",side:o.side||"",texte:o.texte,url:o.url||"",statut:"attente",u:pseudoOf(USER),ts:Date.now()};
+  FST.mine.unshift(tmp); if(!FST.suivis.includes(o.cible)) FST.suivis.unshift(o.cible); if(after) after();
+  try{ const d=await nxApi("",{action:"note",...o}); tmp.id=d.id; track("forum:envoi"); }
+  catch(e){ FST.mine=FST.mine.filter(x=>x!==tmp); if(onErr) onErr(); toast(nxErr(e)); }
+}
+async function nxPostFil(o,after){
+  if(!USER) return nxLoginSheet();
+  try{ const d=await nxApi("",{action:"fil",...o}); FST.mine.unshift({id:d.id,fil:true,titre:o.titre,texte:o.texte,statut:"attente",u:pseudoOf(USER),ts:Date.now(),cible:"fil:"+d.id}); track("forum:discussion"); if(after) after(); }
+  catch(e){ toast(e.code==="titre"?"Donne un titre plus précis (8 caractères au moins).":nxErr(e)); }
+}
+function nxFlagSheet(id){
+  if(!USER) return nxLoginSheet();
+  dbSheet(`<h3>Signaler ce message</h3><div class="opts">${["Hors sujet","Irrespectueux","Fausse information","Données personnelles","Spam"].map(x=>`<button class="opt" data-nxflag="${esc(id)}|${x}">${x}</button>`).join("")}</div><p class="hint">Un message signalé plusieurs fois est masqué en attendant que l'équipe de modération le relise.</p>`);
+}
+document.addEventListener("click",e=>{ const b=e.target.closest("[data-nxflag]"); if(!b) return; e.preventDefault(); const [id,motif]=b.dataset.nxflag.split("|");
+  nxApi("",{action:"signaler",id,motif}).then(()=>toast("Merci, c'est signalé.")).catch(err=>toast(nxErr(err))); closeSheet(); });
+function dbFollow(c,on){
+  if(!c) return; if(!USER) return nxLoginSheet();
+  FST.suivis=FST.suivis.filter(x=>x!==c); if(on) FST.suivis.unshift(c);
+  nxApi("",{action:"suivre",cible:c,on:!!on}).catch(()=>{});
+}
+function nxNotif(n){
+  const c=n.cible||"", fil=c.startsWith("fil:"), lab=dbShort(dbLabel(c)), quoi=fil?"la discussion":"la carte";
+  const T={publie:["✓",fil&&n.objet===c.slice(4)?`Ta discussion « ${lab} » a été publiée`:`Ton message sur ${quoi} « ${lab} » a été publié`],
+    reponse:["↩",`@${n.acteur||"quelqu'un"} a répondu à ton message sur ${quoi} « ${lab} »`],
+    nouveau:["💬",`Nouveau message de @${n.acteur||"quelqu'un"} sur ${quoi} « ${lab} », que tu suis`],
+    source:["↗",`Ton message sur ${quoi} « ${lab} » a besoin d'une source pour être publié`]}[n.type]||["•","Du nouveau sur le forum"];
+  return {id:n.id,lu:!!n.lu,ts:nxTs(n.created_at),ic:T[0],txt:T[1],href:dbHref(c)};
+}
+function nxLu(){ FST.notifs.forEach(x=>x.lu=true); dbBadge(); nxApi("",{action:"lu"}).catch(()=>{}); }
+async function dbSync(){
+  if(!USER){ FST.notifs=[]; FST.moi=false; dbBadge(); return false; }
+  try{
+    const d=await nxApi("?moi=1"), sig=L=>JSON.stringify(L.filter(x=>!String(x.id).startsWith("tmp")).map(x=>[x.id,x.statut]).sort()), before=sig(FST.mine);
+    FST.mine=[...FST.mine.filter(x=>String(x.id).startsWith("tmp")),...(d.notes||[]).map(nxMineMap),...(d.fils||[]).map(f=>({id:f.id,fil:true,titre:f.titre,texte:f.texte,statut:f.statut,u:f.pseudo,ts:nxTs(f.created_at),cible:"fil:"+f.id}))];
+    FST.notifs=(d.notifs||[]).map(nxNotif); FST.suivis=d.suivis||[]; FST.moi=true; dbBadge();
+    const ch=before!==sig(FST.mine);
+    if(ch&&FST.moi){   // une de mes notes a été relue : on recharge ce qui est à l'écran
+      new Set(FST.mine.map(x=>x.cible)).forEach(c=>{ if(NXL[c]==="ok") delete NXL[c]; });
+      if(document.querySelector(".nxtab,.nstrip")&&!document.querySelector("#sheet.on")) nxRefresh();
+    }
+    return ch;
+  }catch(e){ return false; }
+}
+/* le forum : discussions publiées + mesures commentées, rechargé au plus toutes les minutes */
+function nxForum(force){
+  if(FORUMP&&!force&&Date.now()-FORUMT<60000) return FORUMP;
+  FORUMT=Date.now();
+  FORUMP=nxApi("?forum=1").then(d=>{ FORUM={cartes:d.cartes||[]}; DB_TH=(d.fils||[]).map(nxFil);
+    if(/^#\/?$|^$|^#\/(s|c|forum|explorer)\b/.test(location.hash)&&!document.activeElement?.closest?.(".dbbox,.dbnew")&&!document.querySelector("#sheet.on")){ const y=scrollY; route(); scrollTo(0,y); } })
+    .catch(()=>{ FORUM={cartes:[]}; });
+  return FORUMP;
+}
+function dbItems(f){
+  f=f||{};
+  if(!FORUM||Date.now()-FORUMT>60000) nxForum();
+  if(!FORUM) return [];
+  const fils=DB_TH.filter(t=>(!f.th||(f.th==="general"?t.general:t.th.includes(f.th)))&&(!f.P||t.P.includes(f.P))).map(t=>({k:"fil",t,hot:dbV(t),n:t.n,i:-nxTs(t.at)}));
+  const cartes=FORUM.cartes.filter(x=>MID[x.cible]&&(!f.th||MID[x.cible].th===f.th)&&(!f.P||MID[x.cible].P===f.P)).map(x=>({k:"carte",m:MID[x.cible],hot:Number(x.v)||0,n:Number(x.n)||0,i:-nxTs(x.last),top:x.top,last:x.last}));
+  return f.type==="fil"?fils:f.type==="carte"?cartes:[...fils,...cartes];
+}
+function dbRow(x,withTags){
+  if(x.k==="fil"){ const t=x.t;
+    return `<a class="dbrow" href="#/forum/${t.id}"><div class="dbn"><b>${dbV(t)}</b>▲</div><div style="min-width:0;flex:1"><div class="dbkind">Discussion</div><div class="dbt">${esc(t.t)}</div><div class="dbm">@${esc(t.u)} · ${esc(t.ago)} · ${plural(t.n,"message","messages")}</div>${withTags?`<div class="dbtags">${dbTags(t,true)}</div>`:""}</div></a>`; }
+  const m=x.m, c=C[m.P], top=x.top;
+  return `<a class="dbrow" href="#/m/${encodeURIComponent(m.id)}?forum"><div class="dbn"><b>${x.n}</b>💬</div><div style="min-width:0;flex:1"><div class="dbkind"><i class="dot" style="background:${c.color}"></i>Mesure · ${esc(c.cand)}</div><div class="dbt dbclamp">${esc(m.t)}</div>
+    ${top&&top.t?`<div class="dbtop">« ${esc(firstSentence(top.t))} » <span>@${esc(top.u)}</span></div>`:""}<div class="dbm">${plural(x.n,"note","notes")} de lecteurs · dernière ${esc(dbAgo(nxTs(x.last)))}</div>${withTags?`<div class="dbtags"><span class="dbtag s"># ${esc(THM[m.th].t)}</span></div>`:""}</div></a>`;
+}
+addEventListener("load",()=>setTimeout(dbSync,400));
+if(SB) SB.auth.onAuthStateChange(()=>{ setTimeout(()=>{ FST.mine=[]; FST.votes={}; FST.vd={}; for(const k in NXL) delete NXL[k]; dbSync(); },50); });
+/* écrire en bas d'un volet : la note est liée au volet entier (vc, vp, vk), le type est préchoisi mais modifiable */
+document.addEventListener("click",e=>{ const g=e.target.closest("[data-nxvol]"); if(!g) return; e.preventDefault(); e.stopPropagation(); if(!USER) return nxLoginSheet();
+  const [mid,tab,k]=g.dataset.nxvol.split("|"), Q=NX_ASK[tab]||{}; track("notes:ecrire:volet"); nxWrite(mid,k,{type:Q.type||"",side:Q.side||""}); },true);
+
 </script>
 </body>
 </html>
