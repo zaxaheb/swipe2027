@@ -15,13 +15,14 @@ json.dump(x, open(F, "w"), ensure_ascii=False, indent=1)
 S = os.path.join(D, "..", "actu", "sondages.json"); s = json.load(open(S)); L = s["sondages"]
 NEW = [
  {"institut": "Cluster17", "pour": "Politico", "date": "2026-11-26", "terrain": "24 au 26 novembre 2026", "echantillon": "1 640 personnes, dont 1 534 inscrites sur les listes électorales",
-  "hypothese": "avec David Lisnard, Édouard Philippe, Bruno Retailleau, Dominique de Villepin, Gabriel Attal, Natacha Polony, Teddy Riner et François Asselineau", "complet": False,
-  "scores": {"RN": 28.5, "LFI": 20, "LISNARD": 10, "GLUCKSMANN": 9, "PHILIPPE": 8, "RETAILLEAU": 5}, "url": "https://sondage-presidentielle.fr/dernier-sondage"},
+  "hypothese": "avec David Lisnard, Édouard Philippe, Bruno Retailleau, Dominique de Villepin, Gabriel Attal, Natacha Polony, Teddy Riner et François Asselineau", "complet": True,
+  "scores": {"RN": 28.5, "LFI": 20, "LISNARD": 10, "GLUCKSMANN": 9, "PHILIPPE": 8, "RETAILLEAU": 5, "VILLEPIN": 3, "ATTAL": 2.5, "ROUSSEL": 2, "TONDELIER": 2,
+             "POLONY": 2, "RINER": 2, "DUPONTAIGNAN": 2, "ZEMMOUR": 2, "ASSELINEAU": 1.5, "ARTHAUD": 0.5}, "url": "https://sondage-presidentielle.fr/dernier-sondage"},
  {"institut": "OpinionWay", "date": "2026-11-26", "complet": False,
   "scores": {"RN": 33, "LFI": 16, "LISNARD": 12, "GLUCKSMANN": 10, "PHILIPPE": 8}, "url": "https://votons-2027.fr/sondages"},
 ]
 for n in reversed(NEW):
-    if not any(o["institut"] == n["institut"] and o["date"] == n["date"] for o in L): L.insert(0, n)
+    L[:] = [o for o in L if not (o["institut"] == n["institut"] and o["date"] == n["date"])]; L.insert(0, n)
 L.sort(key=lambda o: o["date"], reverse=True)
 json.dump(s, open(S, "w"), ensure_ascii=False, indent=1)
 print("ok :", len(L), "sondages ; note Tondelier à jour")
