@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="fr">
 <head>
-<meta name="robots" content="noindex, nofollow"><!-- /v3 : version test de Max (branche maxime_participative, 9cc7c44), données du forum fictives -->
+<meta name="robots" content="noindex, nofollow"><!-- /v3 : version test (notes de lecteurs de Max + volets en entier, écriture seulement depuis un point) -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Swipe 2027 · les mesures des candidats</title>
@@ -924,6 +924,10 @@ body.db-typing .nav,body.db-typing .bubble{display:none!important}
 .nxex-f>span:first-child::after{content:" ›"}
 .panel .q .nxex{margin-bottom:0}
 /* l'invitation en fin de volet */
+.nxsec{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:16px 0 0;padding:11px 12px 11px 14px;border:1px solid var(--rd-line);border-radius:12px;background:var(--rd)}
+.nxsec>span:first-child{flex:1;min-width:0}.nxsec b{display:block;font-size:14px;line-height:1.3;color:var(--ink)}.nxsec small{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.nxsec .go{flex:none;font:600 13px var(--sans);color:#fff;background:#111;border-radius:99px;padding:7px 13px}
+.nxhint{font-size:13px;color:var(--muted);margin:14px 0 0}
 .nxask{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:16px 0 0;padding:11px 12px 11px 14px;border:1.5px dashed #d3cbbd;border-radius:12px;background:transparent}
 .nxask>span:first-child{flex:1;min-width:0}
 .nxask b{display:block;font-size:14px;line-height:1.3;color:var(--ink)}
@@ -2227,6 +2231,7 @@ const NX_ORD=["source","analyse","avis","question"];
 const NX_ASK={concret:{b:"Une source ou une précision à ajouter ?",s:"Un chiffre officiel, un texte, un article qui éclaire ce que change la mesure.",type:"source"},
   pour:{b:"Un argument en faveur qui manque ?",s:"Ce qui plaide pour la mesure et que la fiche ne dit pas.",type:"avis",side:"pour"},
   contre:{b:"Une objection que personne n'a faite ?",s:"Ce qui plaide contre la mesure et que la fiche ne dit pas.",type:"avis",side:"contre"}};
+const NX_TABN={concret:"« Concrètement »",pour:"« Pourquoi »",contre:"les critiques"};
 const NX_ICO=`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c1.9.7 3.1 2.4 3.5 5.2"/></svg>`;
 const nxN=(t,n)=>n+" "+(n>1?NX_T[t].pl:NX_T[t].one);
 const nxCnt=L=>NX_ORD.map(t=>[t,L.filter(c=>c.type===t).length]).filter(x=>x[1]);
@@ -2239,15 +2244,16 @@ function nxAnchors(m){
     (f.concret||[]).forEach((x,i)=>A.push({k:"c"+i,t:"concret",tab:"Concrètement",txt:x}));
     if(lg) A.push({k:"pq",t:"pour",tab:"Pourquoi "+C[m.P].cand+" le propose",txt:lg.texte});
     (f.critiques||[]).slice(0,5).forEach((x,i)=>A.push({k:"k"+i,t:"contre",tab:"Critique · "+(x.camp||x.qui||""),camp:x.camp||x.qui||"",txt:firstSentence(x.texte)})); }
-  A.push({k:"",t:"",tab:"La mesure en général",txt:m.t});
   return A;
 }
-const nxAnchor=(m,k)=>nxAnchors(m).find(a=>a.k===k)||nxAnchors(m).pop();
+const nxAnchor=(m,k)=>nxAnchors(m).find(a=>a.k===k)||nxAnchors(m)[0]||{k:"",t:"",tab:"",txt:m.t};
+// notes de démo qui visaient « la mesure en général » : rattachées au point qui leur correspond
+const NX_RE={c2:"pq",c11:"c0",n20:"pq",n21:"k0",n23:"k0",n24:"pq"};
 /* notes publiées (démo + les miennes une fois relues) et notes en attente */
 const nxMine=mid=>dbMine().filter(x=>x.cible===mid&&!x.parent&&x.type);
 function nxNotes(mid){
   const mine=nxMine(mid).filter(dbIsPub).map(x=>({id:x.id,u:x.u,v:0,ago:dbAgo(x.ts),t:x.texte,type:x.type,anchor:x.anchor||"",side:x.side,url:x.url,mine:1}));
-  return [...mine,...(DB_COM[mid]||[]).map(c=>({...c,type:c.type||"analyse",anchor:c.anchor||""}))];
+  return [...mine,...(DB_COM[mid]||[]).map(c=>({...c,type:c.type||"analyse",anchor:c.anchor||NX_RE[c.id]||""}))].filter(c=>c.anchor);
 }
 const nxPending=(mid,k)=>nxMine(mid).filter(x=>!dbIsPub(x)&&(k==null||(x.anchor||"")===k));
 /* ordre : sources, analyses, questions (les plus utiles d'abord) ; puis les avis, en alternance pour / contre.
@@ -2277,8 +2283,10 @@ function nxTab(m,tab){
   const body=tab==="concret"?`<ul>${A.map(a=>`<li class="nxpt" ${d(a)}>${esc(a.txt)}${nxMark(mid,a.k,best)}</li>`).join("")}</ul>`
     :tab==="pour"?A.map(a=>`<div class="nxpt" ${d(a)}><p>${esc(a.txt)}</p>${nxMark(mid,a.k,best)}</div>`).join("")
     :A.map(a=>`<div class="q c nxpt" ${d(a)}><div class="h">${esc(a.camp)}</div><div class="x">${esc(a.txt)}</div>${nxMark(mid,a.k,best)}</div>`).join("");
+  const T=nxNotes(mid).filter(c=>A.some(a=>a.k===c.anchor)), nT=T.length+nxPending(mid).filter(x=>A.some(a=>a.k===(x.anchor||""))).length;
   return `<div class="nxtab" data-mid="${esc(mid)}" data-tab="${tab}">${body}
-    <button class="nxask" data-nxask="${esc(mid)}|${tab}"><span><b>${Q.b}</b><small>${Q.s}</small></span><span class="go">Écrire</span></button></div>`;
+    ${nT?`<button class="nxsec" data-nxsec="${esc(mid)}|${tab}"><span><b>${plural(T.length,"note de lecteur","notes de lecteurs")} sur ${NX_TABN[tab]}</b><small>${nxCnt(T).map(([t,n])=>nxN(t,n)).join(" · ")||"en relecture"}</small></span><span class="go">Tout voir ›</span></button>`
+      :`<p class="nxhint">Touche un point pour ajouter une source, une analyse, une question ou un avis.</p>`}</div>`;
 }
 /* le bandeau sous le résumé : qui a contribué, quoi, et l'accès à la vue d'ensemble */
 function nxStrip(m){
@@ -2312,7 +2320,7 @@ function nxOpen(mid,k,top,from){
   const m=MID[mid]; if(!m) return; if(from!=null) NXO={mid,k,from}; else NXO={mid,k,from:NXO&&NXO.mid===mid?NXO.from:""};
   const A=nxAnchor(m,k), L=nxNotes(mid).filter(c=>c.anchor===k), S=nxSort(L,k), pend=nxPending(mid,k), y=$("#sheet").scrollTop;
   dbSheet(`<div class="nxs" data-mid="${esc(mid)}" data-k="${k}">
-    ${NXO.from==="all"?`<button class="nxback" data-nxall="${esc(mid)}">‹ Toutes les notes</button>`:""}
+    ${NXO.from==="all"?`<button class="nxback" data-nxall="${esc(mid)}">‹ Toutes les notes</button>`:String(NXO.from).startsWith("tab:")?`<button class="nxback" data-nxsec="${esc(mid)}|${NXO.from.slice(4)}">‹ Toutes les notes sur ${NX_TABN[NXO.from.slice(4)]}</button>`:""}
     ${NXJUST?`<div class="nxok">✓ Merci ! Ta note part en relecture. Tu seras prévenu quand elle sera publiée.</div>`:""}
     <div class="nxs-h">${esc(A.tab)}</div><blockquote class="nxq">${esc(A.txt)}</blockquote>
     ${pend.map(nxPend).join("")}${S.info.map(c=>nxNote(c)).join("")}
@@ -2325,26 +2333,27 @@ function nxOpen(mid,k,top,from){
 }
 /* la vue d'ensemble (feuille pleine hauteur) : les arguments les plus repris, puis toutes les notes rangées par point */
 let NXF="";
-function nxAll(mid,keep){
-  const m=MID[mid]; if(!m) return; NXO={mid,all:true}; NXREP=null;
-  const L=nxNotes(mid), pend=nxPending(mid), F=L.filter(c=>!NXF||c.type===NXF), th=DB_TH.filter(t=>t.m.includes(mid)), D=DB_DIG[mid], y=$("#sheet").scrollTop;
-  const G=nxAnchors(m).map(a=>({a,L:F.filter(c=>c.anchor===a.k)})).filter(g=>g.L.length);
+function nxAll(mid,keep,tab){
+  const m=MID[mid]; if(!m) return; NXO={mid,all:true,tab:tab||""}; NXREP=null;
+  const AK=nxAnchors(m).filter(a=>!tab||a.t===tab), inT=c=>AK.some(a=>a.k===(c.anchor||""));
+  const L=nxNotes(mid).filter(inT), pend=nxPending(mid).filter(inT), F=L.filter(c=>!NXF||c.type===NXF), th=tab?[]:DB_TH.filter(t=>t.m.includes(mid)), D=tab?null:DB_DIG[mid], y=$("#sheet").scrollTop;
+  const G=AK.map(a=>({a,L:F.filter(c=>c.anchor===a.k)})).filter(g=>g.L.length);
   const col=s=>`<div class="nxdig-c ${s}"><div class="nxdig-s">${s==="pour"?"Pour":"Contre"}</div>${D[s].map((a,i)=>`<button class="nxdig-a" data-nxarg="${esc(mid)}|${s}|${i}"><span>${esc(a.t)}</span><small>${plural(a.ids.length,"lecteur","lecteurs")} ›</small></button>`).join("")}</div>`;
   dbSheet(`<div class="nxs nxall" data-mid="${esc(mid)}">
-    <div class="nxall-h"><h3>Notes de lecteurs</h3>${dbFollowBtn(mid)}</div>
-    <p class="nxall-p">${L.length?`${plural(L.length,"note","notes")} de lecteurs, accrochées aux points de la carte et relues par l'équipe de modération. Elles complètent la fiche, elles ne la modifient pas.`:"Personne n'a encore rien ajouté sur cette carte. Touche un point de la carte, ou ajoute une note sur la mesure en général."} ${nxRules} ${DBDEMO}</p>
+    ${tab?`<button class="nxback" data-nxall="${esc(mid)}">‹ Toutes les notes de la carte</button>`:""}<div class="nxall-h"><h3>${tab?"Notes sur "+NX_TABN[tab]:"Notes de lecteurs"}</h3>${dbFollowBtn(mid)}</div>
+    <p class="nxall-p">${L.length?`${plural(L.length,"note","notes")} de lecteurs, accrochées aux points de la carte et relues par l'équipe de modération. Elles complètent la fiche, elles ne la modifient pas.`:"Personne n'a encore rien ajouté ici. Touche un point de la carte pour ajouter une note."} ${nxRules} ${DBDEMO}</p>
     ${D?`<div class="nxdig"><div class="nxdig-h">Les arguments les plus repris</div><div class="nxdig-g">${col("pour")}${col("contre")}</div></div>`:""}
     ${L.length>2?`<div class="nv-f">${[["","Tout",L.length],...nxCnt(L).map(([t,n])=>[t,NX_T[t].pl[0].toUpperCase()+NX_T[t].pl.slice(1),n])].map(([t,l,n])=>`<button class="chip${NXF===t?" on":""}" data-nxf="${t}">${t?`<i class="nxd t-${t}"></i>`:""}${l} <small>${n}</small></button>`).join("")}</div>`:""}
     ${pend.length?`<div class="nv-g"><div class="nv-gh"><span>Tes notes</span></div>${pend.map(nxPend).join("")}</div>`:""}
-    ${G.map(({a,L})=>{ const S=nxSort(L,a.k), d=`data-nx="${esc(mid)}|${a.k}" data-from="all"`;
+    ${G.map(({a,L})=>{ const S=nxSort(L,a.k), d=`data-nx="${esc(mid)}|${a.k}" data-from="${tab?"tab:"+tab:"all"}"`;
       // « Tout » : au plus 2 notes factuelles par point, et les avis résumés (jamais un seul camp affiché). Avec un filtre : toutes les notes de ce type.
       const shown=NXF?[...S.info,...S.avis]:S.info.slice(0,2), more=L.length-shown.length-(NXF?0:S.avis.length);
       return `<div class="nv-g"><button class="nv-gh" ${d}><span>${esc(a.tab)}</span><q>${esc(a.txt)}</q></button>${shown.map(c=>nxNote(c,true)).join("")}
         ${!NXF&&S.avis.length?`<button class="nv-av" ${d}><b>Avis</b>${S.pro?`<span class="nxl t-avis pour">${S.pro} pour</span>`:""}${S.con?`<span class="nxl t-avis contre">${S.con} contre</span>`:""}<span class="go">Lire ›</span></button>`:""}
         ${more>0?`<button class="nv-more" ${d}>${plural(more,"autre note","autres notes")} sur ce point ›</button>`:""}</div>`; }).join("")}
     ${th.length?`<div class="dbrel"><b>Discussions liées</b>${th.map(t=>`<a href="#/forum/${t.id}">${esc(t.t)}</a>`).join("")}</div>`:""}
-    <a class="src" style="margin-top:12px" href="#/forum/nouveau?m=${encodeURIComponent(mid)}">+ Ouvrir une discussion plus large</a>
-    <div class="nxfoot"><button class="btn dark" data-nxask="${esc(mid)}|all">+ Ajouter une note</button></div></div>`);
+    ${tab?"":`<a class="src" style="margin-top:12px" href="#/forum/nouveau?m=${encodeURIComponent(mid)}">+ Ouvrir une discussion plus large</a>`}
+    <p class="nxhint" style="text-align:center;margin-top:16px">Pour ajouter une note, touche le point de la carte qui t'intéresse.</p></div>`);
   $("#sheet").scrollTop=keep?y:0;
 }
 /* un argument du résumé : les avis qui le portent */
@@ -2390,7 +2399,7 @@ function nxRefresh(reopen){
   document.querySelectorAll(".nxtab").forEach(t=>{ const h=nxTab(MID[t.dataset.mid],t.dataset.tab); if(t.outerHTML!==h) t.outerHTML=h; });
   document.querySelectorAll(".nstrip").forEach(s=>s.outerHTML=nxStrip(MID[s.dataset.nxall]));
   const sh=$("#sheet"), open=sh.classList.contains("on")&&$("#sheet .nxs:not(.nxw)");
-  if(NXO&&(open||reopen)){ if(NXO.all) nxAll(NXO.mid,true); else if(NXO.arg) nxArg(NXO.mid,...NXO.arg); else nxOpen(NXO.mid,NXO.k); }
+  if(NXO&&(open||reopen)){ if(NXO.all) nxAll(NXO.mid,true,NXO.tab); else if(NXO.arg) nxArg(NXO.mid,...NXO.arg); else nxOpen(NXO.mid,NXO.k); }
 }
 document.addEventListener("click",e=>{
   if(e.target.closest(".nxs [data-dbcancel]")){ NXREP=null; return; }   // le forum a déjà vidé la zone de réponse
@@ -2401,7 +2410,7 @@ document.addEventListener("click",e=>{
   const o=e.target.closest("[data-nx]");
   if(o){ e.preventDefault(); nxKeep(); NXREP=null; const [mid,k]=o.dataset.nx.split("|"); track("notes:ouvrir"); return nxOpen(mid,k,true,o.dataset.from||""); }
   const al=e.target.closest("[data-nxall]");
-  if(al){ e.preventDefault(); track("notes:tout"); return nxAll(al.dataset.nxall); }
+  if(al){ e.preventDefault(); track("notes:tout"); NXF=""; return nxAll(al.dataset.nxall); }
   const ag=e.target.closest("[data-nxarg]");
   if(ag){ e.preventDefault(); return nxArg(...ag.dataset.nxarg.split("|")); }
   const q=e.target.closest("[data-nxask]");
@@ -2410,7 +2419,8 @@ document.addEventListener("click",e=>{
   if(w){ e.preventDefault(); const [mid,k]=w.dataset.nxw.split("|"); track("notes:ecrire"); return nxWrite(mid,k); }
   const t=e.target.closest("[data-nxt]"); if(t){ e.preventDefault(); nxKeep(); NXW.type=t.dataset.nxt; return nxWrite(NXW.mid,NXW.k); }
   const s=e.target.closest("[data-nxside]"); if(s){ e.preventDefault(); nxKeep(); NXW.side=s.dataset.nxside; return nxWrite(NXW.mid,NXW.k); }
-  const f=e.target.closest("[data-nxf]"); if(f){ e.preventDefault(); NXF=f.dataset.nxf; return nxAll(NXO.mid,true); }
+  const f=e.target.closest("[data-nxf]"); if(f){ e.preventDefault(); NXF=f.dataset.nxf; return nxAll(NXO.mid,true,NXO.tab); }
+  const sc=e.target.closest("[data-nxsec]"); if(sc){ e.preventDefault(); const [mid,tab]=sc.dataset.nxsec.split("|"); NXF=""; track("notes:volet:"+tab); return nxAll(mid,false,tab); }
   if(e.target.closest("#nx-go")){ e.preventDefault(); return nxSend(); }
 });
 document.addEventListener("change",e=>{ if(e.target.id==="nx-k"&&NXW) NXW.k=e.target.value; });
@@ -2418,7 +2428,7 @@ document.addEventListener("pointerdown",e=>{ if(e.target.closest("#nx-go")) e.pr
 /* la bulle du chat ne doit jamais couvrir ce qu'écrivent les lecteurs (extrait, invitation, repère) : elle s'efface quand elle passe dessus */
 let NXBT=0;
 function nxBubble(){ NXBT=0; const b=document.querySelector(".bubble"); if(!b) return; const r=b.getBoundingClientRect(); if(!r.width) return;
-  const hit=[...document.querySelectorAll(".nxex,.nxask,.nmk,.nstrip")].some(e=>{ const q=e.getBoundingClientRect(); return q.width&&q.right>r.left-8&&q.left<r.right+8&&q.bottom>r.top-8&&q.top<r.bottom+8; });
+  const hit=[...document.querySelectorAll(".nxex,.nxsec,.nmk,.nstrip")].some(e=>{ const q=e.getBoundingClientRect(); return q.width&&q.right>r.left-8&&q.left<r.right+8&&q.bottom>r.top-8&&q.top<r.bottom+8; });
   b.classList.toggle("nxoff",hit); }
 const nxBubbleSoon=()=>{ if(!NXBT) NXBT=requestAnimationFrame(nxBubble); };
 addEventListener("scroll",nxBubbleSoon,{capture:true,passive:true}); addEventListener("resize",nxBubbleSoon);
