@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="fr">
 <head>
-<meta name="robots" content="noindex, nofollow"><!-- /v3 : version test (notes de lecteurs de Max + volets en entier, écriture seulement depuis un point) -->
+<meta name="robots" content="noindex, nofollow"><!-- /v3 : notes de lecteurs + forum, vraie version (branche zak/notes-lecteurs) -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Swipe 2027 · les mesures des candidats</title>
@@ -1923,80 +1923,26 @@ function candHero(P){
 const DB_SEUIL=60;
 /* Variante A (notes dans la marge) : chaque message a un type (source · analyse · avis · question), un point d'accroche dans la carte
    (anchor : "c0".. = ligne de « Concrètement », "pq" = « Pourquoi », "k0".. = critique, "" = la mesure en général) et, pour un avis, un camp (side : pour / contre). */
-const DB_COM={
- "augmenter-les-salaires-1":[
-  {id:"n1",type:"source",anchor:"c0",u:"camille_r",v:24,ago:"il y a 2 h",t:"Le montant de 1 501,90 € net vient du décret de revalorisation publié au Journal officiel. Pour mesurer l'écart avec 1 700 €, c'est cette base qu'il faut prendre, pas celle du début d'année.",src:["Légifrance · décret de revalorisation du Smic"],url:"https://www.legifrance.gouv.fr/"},
-  {id:"n2",type:"question",anchor:"c0",u:"lea_m",v:6,ago:"il y a 40 min",t:"Ces montants valent pour un temps plein à 35 h ? À temps partiel, la hausse serait proportionnelle aux heures ?",rep:[
-    {id:"n2r",u:"thomas_eco",v:3,ago:"il y a 25 min",t:"Oui : c'est le Smic mensuel pour 151,67 heures. À temps partiel, la hausse suit le nombre d'heures."}]},
-  {id:"n3",type:"analyse",anchor:"c1",u:"paul_d",v:31,ago:"il y a 6 h",t:"En France, le Smic se situe déjà autour de 60 % du salaire médian, l'un des niveaux les plus élevés de l'OCDE. Une hausse de 13 à 15 % le rapprocherait encore du médian : c'est ce ratio que les économistes regardent d'abord pour juger du risque sur l'emploi.",src:["OCDE · salaires minimums relatifs"],url:"https://www.oecd.org/"},
-  {id:"n4",type:"source",anchor:"c1",u:"nadia_k",v:18,ago:"il y a 5 h",t:"Pour l'employeur, +200 € net représentent davantage en coût total, même si les allègements de cotisations au niveau du Smic en amortissent une partie. Le simulateur de l'Urssaf permet de faire le calcul.",src:["Urssaf · simulateur de coût d'embauche"],url:"https://mon-entreprise.urssaf.fr/"},
-  {id:"n5",type:"avis",side:"pour",anchor:"c1",u:"julien_t",v:9,ago:"il y a 3 h",t:"Au Smic, 200 € par mois, c'est la différence entre finir le mois à découvert ou pas. Le débat sur l'emploi est légitime, mais il fait souvent oublier ce que la mesure change pour ceux qui la toucheraient."},
-  {id:"n6",type:"avis",side:"contre",anchor:"c1",u:"helene_p",v:8,ago:"il y a 4 h",t:"Je dirige une boulangerie de six salariés. +15 % d'un coup, sans calendrier, je ne vois pas comment l'absorber sans monter les prix ou réduire les heures. Une hausse étalée sur plusieurs années me paraîtrait plus tenable."},
-  {id:"n7",type:"analyse",anchor:"c2",u:"oscar_l",v:12,ago:"hier",t:"Le coût pour l'État dépend surtout des allègements de cotisations, calculés en fonction du Smic. Si le Smic monte, leur montant change aussi : la facture publique varie beaucoup selon qu'on les ajuste ou non. C'est une des raisons pour lesquelles un chiffrage à part est délicat."},
-  {id:"n8",type:"question",anchor:"c2",u:"sam_rx",v:4,ago:"il y a 1 h",t:"Les 81,7 Md€ de dépenses nouvelles comprennent-ils la hausse des salaires des fonctionnaires liée à l'indexation sur l'inflation ?"},
-  {id:"c1",type:"source",anchor:"c3",u:"thomas_eco",v:42,ago:"il y a 3 h",t:"Le point clé, c'est l'effet sur les petites entreprises. Le programme prévoit une caisse de péréquation financée par les grands groupes pour aider les TPE-PME à absorber la hausse : sans ce mécanisme, la mesure ne se lit pas de la même façon. Il manque encore un chiffrage public de cette caisse.",src:["Programme LFI · Un nouveau pacte productif pour les petites entreprises"],url:"https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/un-nouveau-pacte-productif-pour-les-petites-entreprises/",rep:[
-    {id:"c12",u:"jb_lyon",v:5,ago:"il y a 1 h",t:"D'accord sur la caisse, mais l'effet dépend du secteur : l'hôtellerie-restauration et le commerce ont beaucoup de salariés au Smic. Une analyse par branche serait utile.",src:["Dares : salariés au Smic par secteur"]}]},
-  {id:"n10",type:"analyse",anchor:"pq",u:"nadia_k",v:15,ago:"hier",t:"La relance par le salaire minimum a un précédent proche : l'Espagne l'a relevé de 22 % en 2019. Les évaluations publiées ensuite ne concluent pas pareil sur l'emploi : la Banque d'Espagne a trouvé un effet négatif pour certains publics, d'autres travaux un effet faible. De quoi mesurer l'incertitude.",src:["Banco de España · évaluation de la hausse du salaire minimum"],url:"https://www.bde.es/"},
-  {id:"n11",type:"avis",side:"contre",anchor:"pq",u:"marc_v",v:6,ago:"il y a 7 h",t:"Je ne suis pas convaincu par l'effet de relance : une partie de ce qui sera dépensé en plus partira en produits importés. J'ai peur que l'effet sur l'activité soit plus faible qu'annoncé."},
-  {id:"n12",type:"avis",side:"pour",anchor:"pq",u:"ines_b",v:7,ago:"il y a 2 h",t:"L'argument des cotisations me convainc : on parle beaucoup de ce que la mesure coûte, rarement de ce qu'elle rapporte à la Sécurité sociale et aux retraites."},
-  {id:"n13",type:"source",anchor:"k0",u:"camille_r",v:22,ago:"il y a 8 h",t:"Le « Vrai ou faux » de franceinfo explique d'où vient le chiffre de 230 000 emplois et le compare à des estimations plus basses. La note du ministère n'étant pas publique, ses hypothèses ne peuvent pas être vérifiées.",src:["franceinfo · Vrai ou faux sur les 230 000 emplois"],url:"https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-une-hausse-du-smic-a-1-700-euros-entrainerait-elle-la-destruction-de-230-000-emplois-comme-l-affirme-le-gouvernement_8274335.html"},
-  {id:"n14",type:"question",anchor:"k0",u:"lea_m",v:9,ago:"il y a 3 h",t:"230 000 emplois sur combien d'années ? Et s'agit-il d'emplois supprimés, ou d'emplois qui ne seraient pas créés ?"},
-  {id:"n15",type:"avis",side:"pour",anchor:"k0",u:"rayan_s",v:5,ago:"il y a 1 h",t:"Un chiffre dont la méthode n'est pas publiée ne devrait pas autant peser dans le débat. Tant que la note n'est pas rendue publique, je le prends avec prudence."},
-  {id:"n16",type:"avis",side:"contre",anchor:"k0",u:"vincent_g",v:4,ago:"il y a 50 min",t:"Même si le chiffre exact se discute, plusieurs économistes vont dans le même sens. Le risque pour l'emploi peu qualifié me paraît trop sérieux pour une hausse aussi brutale."},
-  {id:"n17",type:"analyse",anchor:"k4",u:"oscar_l",v:10,ago:"hier",t:"L'écart entre 22 € nets et 55 € de coût vient des cotisations et de la baisse des allègements quand le salaire s'éloigne du Smic. À +200 €, le rapport ne serait pas forcément le même : tout dépend de la façon dont ces allègements seraient revus."},
-  {id:"c2",type:"analyse",anchor:"",u:"nadia_k",v:23,ago:"il y a 5 h",t:"Comparaison utile avec l'Allemagne : le salaire minimum y est fixé par une commission où siègent syndicats et patronat. Ce choix de méthode change beaucoup la façon dont une hausse est acceptée par les entreprises.",rep:[]},
-  {id:"c11",type:"analyse",anchor:"",u:"camille_r",v:17,ago:"il y a 2 h",t:"L'indexation sur l'inflation existe déjà pour le Smic : la nouveauté est de l'étendre à tous les salaires. C'est cette extension qui fait le plus débat chez les économistes."},
-  {id:"n20",type:"avis",side:"pour",anchor:"",u:"karim_d",v:6,ago:"il y a 9 h",t:"Depuis des années, les salaires du bas de l'échelle suivent à peine les prix. Une hausse franche me semble plus juste que des petits coups de pouce qui ne rattrapent jamais l'inflation."},
-  {id:"n21",type:"avis",side:"contre",anchor:"",u:"claire_m",v:5,ago:"il y a 6 h",t:"Je travaille dans une agence d'intérim : à chaque hausse du Smic, les entreprises clientes réduisent d'abord les missions courtes. Je crains que ce soient les moins qualifiés qui paient la note."},
-  {id:"n23",type:"avis",side:"contre",anchor:"",u:"thierry_b",v:4,ago:"hier",t:"Avec un carnet de commandes déjà fragile, mon entreprise de nettoyage ne pourra pas répercuter 15 % de hausse sur ses clients du jour au lendemain."},
-  {id:"n24",type:"avis",side:"pour",anchor:"",u:"marie_t",v:3,ago:"il y a 3 h",t:"Plus de salaire, c'est plus de cotisations : je trouve que cet effet sur les comptes de la Sécurité sociale est trop peu discuté."}],
- "rn-3-1":[
-  {id:"c4",type:"analyse",anchor:"c0",u:"marc_v",v:12,ago:"hier",t:"Les peines planchers ont déjà existé en France. Avant d'en débattre, il faudrait regarder les évaluations publiées sur leur application et leur effet sur la récidive : c'est la meilleure base pour comparer avec la proposition.",rep:[]},
-  {id:"n30",type:"source",anchor:"c1",u:"jb_lyon",v:7,ago:"il y a 2 j",t:"Pour aller plus loin sur ces chiffres d'application, le service statistique du ministère de la Justice publie ses études dans la collection Infostat Justice.",src:["Ministère de la Justice · Infostat Justice"],url:"https://www.justice.gouv.fr/"}],
- "garantir-une-retraite-digne-1":[
-  {id:"c5",type:"analyse",anchor:"c1",u:"sofia_b",v:19,ago:"il y a 4 h",t:"Pour comparer les candidats, il faut regarder deux paramètres à la fois : l'âge légal et la durée de cotisation. Revenir à 60 ans avec 40 annuités ne touche pas les mêmes personnes qu'un simple retour à 62 ans.",src:["Conseil d'orientation des retraites : rapport annuel"],url:"https://www.cor-retraites.fr/",rep:[]}]
-};
-/* « Les arguments les plus repris » (repris de la variante B) : synthèse des avis, écrite à la main pour la démo.
-   Dans le vrai produit, l'équipe de modération la tient à jour à partir des avis publiés. ids = les avis qui portent l'argument. */
-const DB_DIG={
- "augmenter-les-salaires-1":{
-  pour:[{t:"Rattraper le pouvoir d'achat perdu face aux prix",ids:["n5","n20"]},
-        {t:"Plus de cotisations pour la Sécurité sociale et les retraites",ids:["n12","n24"]},
-        {t:"Un chiffre de 230 000 emplois dont la méthode n'est pas publique",ids:["n15"]}],
-  contre:[{t:"Un coût difficile à absorber pour les petites entreprises",ids:["n6","n23"]},
-          {t:"Un risque pour l'emploi des moins qualifiés",ids:["n16","n21"]},
-          {t:"Un effet de relance réduit par les importations",ids:["n11"]}]}
-};
-const DB_AGO={"augmenter-les-salaires-1":"il y a 1 h","rn-3-1":"hier","garantir-une-retraite-digne-1":"il y a 4 h"};
-const DB_TH=[
- {id:"t1",t:"Smic à 1 700 € : quels effets selon les secteurs ?",u:"thomas_eco",v:58,n:14,ago:"il y a 2 h",th:["salaires"],P:["LFI"],m:["augmenter-les-salaires-1"],
-  texte:"Ouvrons une discussion pour regarder secteur par secteur. Dans certaines branches, une grande part des salariés est payée au Smic : l'effet d'une hausse n'y est pas le même que dans l'industrie. Je propose de rassembler ici les données par branche et les mesures d'accompagnement prévues par les candidats qui veulent augmenter le Smic.",src:["Dares : salariés au Smic par secteur"],com:"augmenter-les-salaires-1"},
- {id:"t2",t:"Âge de départ : comparer les propositions des candidats",u:"camille_r",v:41,n:22,ago:"il y a 5 h",th:["retraites"],P:["RN","PHILIPPE","LFI"],m:["garantir-une-retraite-digne-1","rn-x7-3"],
-  texte:"Les propositions mélangent âge légal, durée de cotisation et carrières longues. Cette discussion sert à les mettre côte à côte, paramètre par paramètre, avec les chiffrages publics quand ils existent.",com:"garantir-une-retraite-digne-1"},
- {id:"t3",t:"Peines planchers : que disent les évaluations passées ?",u:"jb_lyon",v:33,n:9,ago:"hier",th:["securite"],P:["RN","RETAILLEAU"],m:["rn-3-1"],
-  texte:"Plusieurs candidats veulent rétablir les peines planchers. Le dispositif a déjà existé : rassemblons ici les évaluations publiées et ce qu'elles disent de son application.",com:"rn-3-1"},
- {id:"t4",t:"Comment lire un sondage à 6 mois de l'élection ?",u:"nadia_k",v:27,n:6,ago:"hier",th:[],P:[],m:[],general:true,
-  texte:"Marge d'erreur, intentions de vote, notices de la Commission des sondages : une discussion pour partager les bonnes pratiques de lecture."},
- {id:"t5",t:"Nucléaire et renouvelables : quels coûts de production comparer ?",u:"paul_d",v:12,n:3,ago:"il y a 2 j",th:["ecologie"],P:["TONDELIER","BERTRAND"],m:["organiser-le-100-d-energies-renouvelables-4"],
-  texte:"Les chiffres de coût qui circulent ne mesurent pas tous la même chose (coût complet, coût du réseau, stockage). Quels rapports publics comparer ?",src:["RTE : Futurs énergétiques 2050"]}
-];
-const dbVotes=()=>LS.get("debat:votes")||{}, dbMine=()=>LS.get("debat:mine")||[];
-const dbV=c=>c.v+(dbVotes()[c.id]||0);
+let DB_COM={}, DB_DIG={}, DB_AGO={}, DB_TH=[];   // rempli depuis /api/notes (voir « Forum : vraie version » plus bas)
+var NXL={}, FORUM=null, FORUMP=null, FORUMT=0;   // chargements en cours / faits, résumé du forum
+const FST={votes:{},vd:{},mine:[],notifs:[],suivis:[],moi:false};   // état venu du serveur (votes, mes messages, notifications, suivis)
+const dbVotes=()=>FST.votes, dbMine=()=>FST.mine;
+const dbV=c=>(c.v||0)+(FST.vd[c.id]||0);
 const dbAll=cible=>{ const L=(DB_COM[cible]||[]); return L.length+L.reduce((n,c)=>n+(c.rep||[]).length,0); };
 const dbHot=mid=>(DB_COM[mid]||[]).reduce((n,c)=>n+dbV(c)+(c.rep||[]).reduce((k,r)=>k+dbV(r),0),0);
-const DBDEMO=`<span class="dbdemo">Démo</span>`;
+const DBDEMO="";
 /* Un message (ou une réponse) */
 function dbCom(c,cible,lvl){
   const my=dbVotes()[c.id]||0;
   return `<div class="dbc" id="dbc-${c.id}"><div class="dbv"><button data-dbv="${c.id}" data-d="1" class="${my>0?"on":""}" aria-label="Utile">▲</button><b>${dbV(c)}</b><button data-dbv="${c.id}" data-d="-1" class="dn${my<0?" on":""}" aria-label="Pas utile">▼</button></div>
     <div class="dbb"><div class="dbh">${c.type&&NX_T[c.type]?nxLab(c):""}<b>@${esc(c.u)}</b><span>${esc(c.ago)}</span></div><p>${esc(c.t)}</p>
     ${(c.src||[]).length?`<div class="dbs">${c.src.map(s=>`<span>↗ ${esc(s)}</span>`).join("")}</div>`:""}
-    <div class="dba">${lvl?"":`<button data-dbreply="${c.id}" data-cible="${esc(cible)}">Répondre</button>`}<button data-dbflag>Signaler</button></div>
+    <div class="dba">${lvl?"":`<button data-dbreply="${c.id}" data-cible="${esc(cible)}">Répondre</button>`}<button data-dbflag="${c.id}">Signaler</button></div>
     <div class="dbrbox" id="dbr-${c.id}"></div></div></div>
     ${(c.rep||[]).length||dbMine().some(x=>x.parent===c.id)?`<div class="dbrep">${(c.rep||[]).map(r=>dbCom(r,cible,1)).join("")}${dbMine().filter(x=>x.parent===c.id).map(dbPend).join("")}</div>`:""}`;
 }
 const DB_PUB=8000, DB_REP=25000;   // démo : publication 8 s après l'envoi, une réponse 25 s après
-const dbIsPub=x=>x.ts&&Date.now()>x.ts+DB_PUB;
+const dbIsPub=x=>x.statut!=="attente";
 function dbPend(x){
   if(dbIsPub(x)&&!x.fil) return dbCom({id:x.id,u:x.u,v:0,ago:dbAgo(x.ts),t:x.texte,mine:1,rep:x.repN&&!x.parent?[{id:"r"+x.id,u:"nadia_k",v:2,ago:dbAgo(x.ts+DB_REP),t:"Merci, c'est un point intéressant. Tu as un lien vers ce que tu cites ?"}]:[]},x.cible,x.parent?1:0);
   return `<div class="dbc pend"><div class="dbv"><b>·</b></div><div class="dbb"><div class="dbh"><b>@${esc(x.u)}</b><span class="dbst">${dbIsPub(x)?"Publiée":"En attente de relecture"}</span></div>${x.titre?`<p><b>${esc(x.titre)}</b></p>`:""}<p>${esc(x.texte)}</p>${dbIsPub(x)?"":`<p class="hint" style="margin:0">Toi seul le vois pour l'instant : il sera publié après relecture par l'équipe de modération.</p>`}</div></div>`;
@@ -2064,13 +2010,15 @@ function dbList(){
     <a class="btn dark" style="width:100%;margin-top:12px" href="#/forum/nouveau?${new URLSearchParams(Object.entries({th:DBF.th!=="general"?DBF.th:"",P:DBF.P}).filter(([k,v])=>v)).toString()}">+ Nouvelle discussion</a>`;
 }
 function vForumFil(id){
-  const t=DB_TH.find(x=>x.id===id); if(!t) return vNotFound();
+  const t=DB_TH.find(x=>x.id===id);
+  if(!t||NXL["fil:"+id]!=="ok"){ if(NXL["fil:"+id]==="ko") return vNotFound(); backTop("Forum"); $("#app").innerHTML=`<p class="dbempty" style="padding:30px 0;text-align:center">Chargement…</p>`;
+    nxLoad("fil:"+id).then(()=>{ if(location.hash.startsWith("#/forum/"+id)) vForumFil(id); }); return; }
   backTop("Forum"); track("forum:vue");
   const my=dbVotes()[t.id]||0, cible="fil:"+t.id, rep=(DB_COM[t.com]||[]), mine=dbMine().filter(x=>x.cible===cible&&!x.parent);
   $("#app").innerHTML=`<div class="dbtags" style="margin-top:10px">${dbTags(t)}</div>
     <h1 class="dbtitle">${esc(t.t)}</h1><div class="dbm">@${esc(t.u)} · ${esc(t.ago)} ${DBDEMO}</div>
     <p class="dbtxt">${esc(t.texte)}</p>${(t.src||[]).length?`<div class="dbs">${t.src.map(s=>`<span>↗ ${esc(s)}</span>`).join("")}</div>`:""}
-    <div class="dba" style="margin-top:8px"><button data-dbv="${t.id}" data-d="1" class="vb${my>0?" on":""}">▲ ${dbV(t)} utile</button><button data-dbfocus>Répondre</button><button data-dbflag>Signaler</button>${dbFollowBtn(cible)}</div>
+    <div class="dba" style="margin-top:8px"><button data-dbv="${t.id}" data-d="1" class="vb${my>0?" on":""}">▲ ${dbV(t)} utile</button><button data-dbfocus>Répondre</button><button data-dbflag="${t.id}">Signaler</button>${dbFollowBtn(cible)}</div>
     ${t.m.filter(x=>MID[x]).length?`<div class="sec-h" style="margin-top:22px"><h2>Mesures reliées</h2></div><div class="list">${t.m.filter(x=>MID[x]).map(x=>row(MID[x])).join("")}</div>`:""}
     <div class="sec-h" style="margin-top:22px"><h2>${plural(t.n,"message","messages")}</h2></div>
     <div class="dbl">${mine.map(dbPend).join("")}${rep.map(c=>dbCom(c,cible,0)).join("")}<div class="dbfoot">${dbBox(cible,"","Répondre à la discussion…")}</div></div>`;
@@ -2099,13 +2047,13 @@ function vForumNouveau(qs){
   $("#dbn-go").onclick=()=>{
     const ti=$("#dbn-t").value.trim(), tx=$("#dbn-x").value, src=$("#dbn-u").value;
     if(ti.length<8){ $("#dbn-m").innerHTML=`<div class="dbwarn">Donne un titre à ta discussion (une question précise marche bien).</div>`; return; }
-    dbSubmit(tx,src,$("#dbn-m"),()=>{ const L=dbMine(); L.unshift({id:"m"+Date.now(),ts:Date.now(),fil:true,titre:ti,texte:tx,u:USER?pseudoOf(USER):"toi",links:DBNEW.links}); LS.set("debat:mine",L.slice(0,30)); DBNEW=null; location.hash="#/forum"; });
+    dbSubmit(tx,src,$("#dbn-m"),()=>nxPostFil({titre:ti,texte:tx.trim(),url:src.trim(),liens:DBNEW.links},()=>{ DBNEW=null; location.hash="#/forum"; }));
   };
 }
 const dbNorm=s=>String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
 function dbSubmit(tx,src,msgEl,done,back){
-  if(!USER&&!LS.get("debat:essai")){
-    msgEl.innerHTML=`<div class="dbwarn"><b>Il faut un compte pour publier.</b> Un pseudo suffit, sans e-mail. <div class="dbgo" style="margin-top:8px"><a class="btn dark" href="#/profil">Me connecter</a><button class="btn" data-dbtry>Continuer (démo)</button></div></div>`; return; }
+  if(!USER){
+    msgEl.innerHTML=`<div class="dbwarn"><b>Il faut un compte pour publier.</b> Un pseudo suffit, sans e-mail. <div class="dbgo" style="margin-top:8px"><a class="btn dark" href="#/profil">Me connecter</a></div></div>`; return; }
   if(tx.trim().length<3){ msgEl.innerHTML=`<div class="dbwarn">Ton message est vide.</div>`; return; }
   msgEl.innerHTML="";
   // Téléphone : on ferme d'abord le clavier, puis on ouvre les règles une fois l'écran stabilisé.
@@ -2126,8 +2074,7 @@ const dbRefresh=el=>{ if(el&&el.closest&&el.closest(".nxs")){ NXREP=null; return
   const pn=el&&el.closest&&el.closest(".dbpanel"); if(pn){ pn.outerHTML=dbPanel(pn.dataset.mid); return; } const y=scrollY; route(); scrollTo(0,y); };
 document.addEventListener("click",e=>{
   const v=e.target.closest("[data-dbv]");
-  if(v){ e.preventDefault(); if(!USER&&!LS.get("debat:essai")){ LS.set("debat:essai",1); }   // démo : on laisse voter
-    const V=dbVotes(), id=v.dataset.dbv, d=+v.dataset.d; V[id]=V[id]===d?0:d; LS.set("debat:votes",V); return dbRefresh(v); }
+  if(v){ e.preventDefault(); return nxVote(v.dataset.dbv,+v.dataset.d,()=>dbRefresh(v)); }
   const rp=e.target.closest("[data-dbreply]");
   if(rp){ e.preventDefault(); document.querySelectorAll(".dbrbox").forEach(b=>{ if(b.id!=="dbr-"+rp.dataset.dbreply) b.innerHTML=""; });
     const b=$("#dbr-"+rp.dataset.dbreply); if(b.innerHTML){ b.innerHTML=""; return; } b.innerHTML=dbBox(rp.dataset.cible,rp.dataset.dbreply,"Ta réponse…",true); b.querySelector("textarea").focus(); return; }
@@ -2136,7 +2083,7 @@ document.addEventListener("click",e=>{
   if(e.target.closest("[data-dbtry]")){ e.preventDefault(); LS.set("debat:essai",1); const m=e.target.closest(".dbmsg"); if(m) m.innerHTML=""; return; }
   const sd=e.target.closest("[data-dbsend]");
   if(sd){ e.preventDefault(); const box=sd.closest(".dbbox"), tx=box.querySelector("textarea").value, src=box.querySelector("input").value;
-    return dbSubmit(tx,src,box.querySelector(".dbmsg"),()=>{ const L=dbMine(); L.unshift({id:"m"+Date.now(),ts:Date.now(),cible:box.dataset.cible,parent:box.dataset.parent,texte:tx,u:USER?pseudoOf(USER):"toi"}); dbFollow(box.dataset.cible,true); LS.set("debat:mine",L.slice(0,30)); dbRefresh(box); }); }
+    return dbSubmit(tx,src,box.querySelector(".dbmsg"),()=>nxPostNote({cible:box.dataset.cible,parent:box.dataset.parent||null,anchor:"",type:"analyse",texte:tx.trim(),url:src.trim()},()=>dbRefresh(box),()=>dbRefresh(box))); }
   const lk=e.target.closest("[data-dblink]");
   if(lk){ e.preventDefault(); const [k,val]=lk.dataset.dblink.split("|"); if(!DBNEW.links.some(x=>x[0]===k&&x[1]===val)) DBNEW.links.push([k,val]); const keep={t:$("#dbn-t").value,x:$("#dbn-x").value,u:$("#dbn-u").value}; vForumNouveau(DBNEW.qs); $("#dbn-t").value=keep.t; $("#dbn-x").value=keep.x; $("#dbn-u").value=keep.u; $("#dbn-q").focus(); return; }
   const ul=e.target.closest("[data-dbunlink]");
@@ -2145,7 +2092,7 @@ document.addEventListener("click",e=>{
   const t=e.target.closest("[data-dbtri]"); if(t){ e.preventDefault(); DBF.tri=t.dataset.dbtri; return dbRefresh(); }
   const ty=e.target.closest("[data-dbtype]"); if(ty){ e.preventDefault(); DBF.type=ty.dataset.dbtype; return dbRefresh(); }
   if(e.target.closest("[data-dbrules]")){ e.preventDefault(); return dbSheet(`<h3>Les règles du forum</h3><ol class="dbrules">${DB_REGLES.map(([a,b])=>`<li><b>${a}</b> ${b}</li>`).join("")}</ol><p>Chaque message est relu par l'équipe de modération avant d'être publié. Un message signalé plusieurs fois est masqué en attendant d'être revu.</p><div class="actions"><button class="btn dark" style="width:100%" onclick="closeSheet()">OK</button></div>`); }
-  if(e.target.closest("[data-dbflag]")){ e.preventDefault(); dbSheet(`<h3>Signaler ce message</h3><div class="opts">${["Hors sujet","Irrespectueux","Fausse information","Données personnelles","Spam"].map(x=>`<button class="opt" onclick="closeSheet()">${x}</button>`).join("")}</div><p class="hint">Un message signalé plusieurs fois est masqué en attendant que l'équipe de modération le relise. (Démo : rien n'est envoyé.)</p>`); }
+  const fl=e.target.closest("[data-dbflag]"); if(fl){ e.preventDefault(); return nxFlagSheet(fl.dataset.dbflag); }
 });
 /* la zone d'écriture s'ouvre quand on clique dedans */
 document.addEventListener("focusin",e=>{ const t=e.target.closest("[data-dbgrow]"); if(t){ t.closest(".dbbox").classList.add("open"); if(t.rows<4) t.rows=4; }
@@ -2156,7 +2103,7 @@ document.addEventListener("pointerdown",e=>{ if(e.target.closest("[data-dbsend],
 document.addEventListener("change",e=>{ const s=e.target.closest("[data-dbf]"); if(!s) return; DBF[s.dataset.dbf]=s.value; dbRefresh(); });
 
 /* ---------- Suivre, notifications, « Mon activité » (démo) ---------- */
-const dbNotifs=()=>LS.get("debat:notifs")||[], dbSuivis=()=>LS.get("debat:suivis")||[];
+const dbNotifs=()=>FST.notifs, dbSuivis=()=>FST.suivis;
 const dbShort=t=>t.length>60?t.slice(0,58)+"…":t;
 const dbAgo=ts=>{ const s=Math.max(0,(Date.now()-ts)/1000); return s<60?"à l'instant":s<3600?"il y a "+Math.round(s/60)+" min":s<86400?"il y a "+Math.round(s/3600)+" h":"il y a "+Math.round(s/86400)+" j"; };
 function dbLabel(c){ if(String(c).startsWith("fil:")){ const t=DB_TH.find(x=>"fil:"+x.id===c); return t?t.t:"une discussion"; } return MID[c]?MID[c].t:"une mesure"; }
@@ -2179,24 +2126,26 @@ function dbSync(){
 function dbBadge(){ const n=dbUnread();
   document.querySelectorAll('.nav a[data-n="profil"]').forEach(a=>{ let b=a.querySelector(".dbbadge"); if(!n){ if(b) b.remove(); return; } if(!b){ b=document.createElement("span"); b.className="dbbadge"; a.appendChild(b); } b.textContent=n>9?"9+":n; });
   const fr=$("#v1"); try{ const d=fr&&fr.contentDocument, x=d&&d.getElementById("dbp-n"); if(x) x.textContent=n?plural(n,"nouvelle notification","nouvelles notifications"):"Aucune nouvelle notification"; }catch(e){} }
-setInterval(()=>{ if(dbSync()&&/^#\/(forum|m\/|swipe)/.test(location.hash)&&!document.activeElement.closest?.(".dbbox,.dbnew,.nxw")) dbRefreshSoft(); },3000);
+setInterval(()=>{ if(!document.hidden) dbSync(); },60000); addEventListener("visibilitychange",()=>{ if(!document.hidden) dbSync(); });
 function dbRefreshSoft(){ if(document.querySelector(".nxtab,.nstrip")) return nxRefresh(); const pn=document.querySelector(".dbpanel"); if(pn){ pn.outerHTML=dbPanel(pn.dataset.mid); return; } if(/^#\/forum/.test(location.hash)){ const y=scrollY; route(); scrollTo(0,y); } }
 const dbActLink=()=>{ const n=dbUnread(); return `<a class="dbact" href="#/forum/activite">🔔 Mon activité${n?` <span class="dbbadge in">${n}</span>`:""}</a>`; };
 function vForumActivite(){
-  backTop("Mon activité"); dbSync();
+  backTop("Mon activité");
+  if(!USER){ $("#app").innerHTML=`<div class="box" style="margin-top:14px"><h3>Connecte-toi pour suivre ton activité</h3><p style="margin:0 0 10px">Tes messages, ce que tu suis et tes notifications du forum sont liés à ton compte (un pseudo suffit).</p><a class="btn dark" href="#/profil">Me connecter</a></div>`; return; }
+  if(!FST.moi){ $("#app").innerHTML=`<p class="dbempty" style="padding:30px 0;text-align:center">Chargement…</p>`; dbSync().then(()=>{ if(/^#\/forum\/activite/.test(location.hash)) vForumActivite(); }); return; }
   const N=dbNotifs(), M=dbMine(), S=dbSuivis(), P=LS.get("debat:prefs")||{rep:1,suivi:1,pub:1,push:0};
   $("#app").innerHTML=`<p class="lead" style="margin-top:10px">Tes messages, ce que tu suis, et les notifications du forum. ${DBDEMO}</p>
     <div class="sec-h" style="margin-top:18px"><h2>Notifications</h2>${N.some(x=>!x.lu)?`<a href="#" data-dbreadall>Tout marquer comme lu</a>`:""}</div>
     <div class="list">${N.map(x=>`<a class="dbnotif${x.lu?"":" new"}" href="${x.href}" data-dbread="${x.id}"><span class="ic">${x.ic||"•"}</span><span style="flex:1;min-width:0">${esc(x.txt)}<small>${dbAgo(x.ts)}</small></span></a>`).join("")||`<p class="dbempty" style="padding:12px 14px;margin:0">Rien pour l'instant. Tu seras prévenu ici quand on te répond, quand ton message est publié, et quand il y a du nouveau dans ce que tu suis.</p>`}</div>
     <div class="sec-h" style="margin-top:22px"><h2>Mes messages</h2></div>
-    <div class="list">${M.map(x=>`<a class="dbrow" href="${x.fil?"#/forum":dbHref(x.cible)}"><div style="min-width:0;flex:1"><div class="dbkind">${x.fil?"Discussion":"Message"} · <span style="color:${dbIsPub(x)?"#1f8a5b":"#3a6fd8"}">${dbIsPub(x)?"Publié":"En attente de relecture"}</span></div>
-      <div class="dbt dbclamp">${esc(x.titre||x.texte)}</div><div class="dbm">${x.fil?"":"dans « "+esc(dbShort(dbLabel(x.cible)))+" » · "}${x.ts?dbAgo(x.ts):""}${x.repN?" · 1 réponse":""}</div></div></a>`).join("")||`<p class="dbempty" style="padding:12px 14px;margin:0">Tu n'as encore rien publié.</p>`}</div>
+    <div class="list">${M.map(x=>`<a class="dbrow" href="${x.fil?"#/forum/"+x.id:dbHref(x.cible)}"><div style="min-width:0;flex:1"><div class="dbkind">${x.fil?"Discussion":"Message"} · <span style="color:${nxStCol(x)}">${nxStLab(x)}</span></div>
+      <div class="dbt dbclamp">${esc(x.titre||x.texte)}</div><div class="dbm">${x.fil?"":"dans « "+esc(dbShort(dbLabel(x.cible)))+" » · "}${x.ts?dbAgo(x.ts):""}${x.reponses?" · "+plural(x.reponses,"réponse","réponses"):""}</div></div></a>`).join("")||`<p class="dbempty" style="padding:12px 14px;margin:0">Tu n'as encore rien publié.</p>`}</div>
     <div class="sec-h" style="margin-top:22px"><h2>Je suis</h2></div>
     <div class="list">${S.map(c=>`<div class="dbrow"><div style="min-width:0;flex:1"><div class="dbkind">${String(c).startsWith("fil:")?"Discussion":"Mesure"}</div><a class="dbt dbclamp" href="${dbHref(c)}" style="color:inherit">${esc(dbLabel(c))}</a></div>${dbFollowBtn(c)}</div>`).join("")||`<p class="dbempty" style="padding:12px 14px;margin:0">Touche « Suivre » sur une carte ou une discussion pour être prévenu des nouveaux messages. Ce que tu commentes est suivi automatiquement.</p>`}</div>
     <div class="sec-h" style="margin-top:22px"><h2>Me prévenir</h2></div>
     <div class="box">${[["rep","Quand on répond à mes messages"],["suivi","Quand il y a du nouveau dans ce que je suis"],["pub","Quand mon message est publié"],["push","Aussi par notification sur ce téléphone"]].map(([k,l])=>`<label class="dbpref"><input type="checkbox" data-dbpref="${k}"${P[k]?" checked":""}> ${l}</label>`).join("")}</div>`;
   // ouvrir la page vaut lecture : le badge disparaît, les nouveautés restent surlignées jusqu'à la prochaine visite
-  LS.set("debat:notifs",N.map(x=>({...x,lu:true}))); dbBadge();
+  if(N.some(x=>!x.lu)) nxLu();
 }
 /* dans le profil (app intégrée) : un encart « Forum » en haut */
 function dbProfilBlock(w){ try{ const d=w.document, host=d.getElementById("profil"); if(!host) return; const old=d.getElementById("dbp"); if(old) old.remove();
@@ -2207,7 +2156,7 @@ function dbProfilBlock(w){ try{ const d=w.document, host=d.getElementById("profi
   host.insertBefore(el,host.firstChild); }catch(e){} }
 document.addEventListener("click",e=>{
   const f=e.target.closest("[data-dbfollow]"); if(f){ e.preventDefault(); e.stopPropagation(); const c=f.dataset.dbfollow; dbFollow(c,!dbSuivis().includes(c)); f.outerHTML=dbFollowBtn(c); return; }
-  if(e.target.closest("[data-dbreadall]")){ e.preventDefault(); LS.set("debat:notifs",dbNotifs().map(x=>({...x,lu:true}))); dbBadge(); return dbRefresh(); }
+  if(e.target.closest("[data-dbreadall]")){ e.preventDefault(); nxLu(); return dbRefresh(); }
 },true);
 document.addEventListener("change",e=>{ const k=e.target.dataset&&e.target.dataset.dbpref; if(!k) return; const P=LS.get("debat:prefs")||{rep:1,suivi:1,pub:1,push:0}; P[k]=e.target.checked?1:0; LS.set("debat:prefs",P); });
 addEventListener("load",()=>setTimeout(dbSync,500));
@@ -2301,14 +2250,14 @@ function nxNote(c,compact){
   const on=(dbVotes()[c.id]||0)>0, lab=(c.src||[])[0]||(c.url?host(c.url):"");
   const src=!lab?"":c.url?`<a class="nxsrc" href="${esc(c.url)}" target="_blank" rel="noopener"><span>↗</span><b>${esc(lab)}</b><small>${esc(host(c.url))}</small></a>`:`<div class="nxsrc"><span>↗</span><b>${esc(lab)}</b></div>`;
   const ut=`<button class="nxut${on?" on":""}" data-nxv="${c.id}" aria-pressed="${on}">▲ Utile <b>${dbV(c)}</b></button>`;
-  const myR=dbMine().filter(x=>x.parent===c.id), R=[...(c.rep||[]),...myR.filter(dbIsPub).map(x=>({u:x.u,ago:dbAgo(x.ts),t:x.texte}))], pR=myR.filter(x=>!dbIsPub(x));
+  const myR=dbMine().filter(x=>x.parent===c.id), R=[...(c.rep||[])], pR=myR.filter(x=>!dbIsPub(x));
   const who=`<span class="who">@${esc(c.u)}${c.mine&&c.u!=="toi"?" (toi)":""} · ${esc(c.ago)}</span>`;
   if(compact) return `<div class="nxn cp${c.type==="avis"?" nx-av nx-"+(c.side==="pour"?"pour":"contre"):""}"><div class="nxn-h">${nxLab(c)}${who}</div><p class="clamp">${esc(c.t)}</p>
     <div class="nxn-a">${ut}${lab?(c.url?`<a class="nxh" href="${esc(c.url)}" target="_blank" rel="noopener">↗ ${esc(host(c.url))}</a>`:`<span class="nxh">↗ ${esc(lab)}</span>`):""}${R.length?`<span>${plural(R.length,"réponse","réponses")}</span>`:""}</div></div>`;
   return `<div class="nxn${c.type==="avis"?" nx-av nx-"+(c.side==="pour"?"pour":"contre"):""}"><div class="nxn-h">${nxLab(c)}${who}</div><p>${esc(c.t)}</p>${src}
     ${R.map(r=>`<div class="nxr"><div class="who"><b>@${esc(r.u)}</b> · ${esc(r.ago)}</div>${esc(r.t)}</div>`).join("")}
     ${pR.map(x=>`<div class="nxr pend"><div class="who"><b>@${esc(x.u)}</b> · <span class="st">En attente de relecture</span></div>${esc(x.texte)}</div>`).join("")}
-    <div class="nxn-a">${ut}${c.type==="question"&&!c.mine?`<button class="nxrb" data-nxrep="${c.id}">${R.length?"Répondre aussi":"Répondre"}</button>`:""}<span style="flex:1"></span><button class="nxfl" data-dbflag>Signaler</button></div>
+    <div class="nxn-a">${ut}${c.type==="question"&&!c.mine?`<button class="nxrb" data-nxrep="${c.id}">${R.length?"Répondre aussi":"Répondre"}</button>`:""}<span style="flex:1"></span><button class="nxfl" data-dbflag="${c.id}">Signaler</button></div>
     ${NXREP===c.id?`<div class="nxbox dbrbox">${dbBox(NXO.mid,c.id,"Ta réponse, avec une source si tu peux…",true)}</div>`:""}</div>`;
 }
 const nxPend=x=>`<div class="nxn pend"><div class="nxn-h">${nxLab(x)}<span class="st"><i></i>En attente de relecture</span></div><p>${esc(x.texte)}</p>${x.url?`<div class="nxsrc"><span>↗</span><b>${esc(host(x.url))}</b></div>`:""}
@@ -2390,8 +2339,7 @@ function nxSend(){
   if(W.type==="avis"&&!W.side){ msg.innerHTML=`<div class="dbwarn">Dis si tu es plutôt pour ou contre la mesure : c'est affiché avec ton avis.</div>`; return; }
   if(W.type==="source"&&!/^https?:\/\/\S+\.\S+/.test(W.u.trim())){ msg.innerHTML=`<div class="dbwarn">Ajoute le lien vers ta source (il commence par https://).</div>`; return; }
   dbSubmit(W.t,W.u,msg,()=>{
-    const L=dbMine(); L.unshift({id:"m"+Date.now(),ts:Date.now(),cible:W.mid,anchor:W.k,type:W.type,side:W.type==="avis"?W.side:"",texte:W.t.trim(),url:W.u.trim(),u:USER?pseudoOf(USER):"toi"});
-    LS.set("debat:mine",L.slice(0,30)); dbFollow(W.mid,true); NXW=null; nxRefresh(); NXJUST=true; nxOpen(W.mid,W.k,true,"");
+    nxPostNote({cible:W.mid,anchor:W.k,type:W.type,side:W.type==="avis"?W.side:"",texte:W.t.trim(),url:W.u.trim()},()=>{ NXW=null; nxRefresh(); NXJUST=true; nxOpen(W.mid,W.k,true,""); },()=>nxRefresh());
   },()=>nxWrite(W.mid,W.k));
 }
 /* tout remettre à jour sur place (vote, note envoyée puis publiée, réponse) sans perdre l'onglet ni la position */
@@ -2404,7 +2352,7 @@ function nxRefresh(reopen){
 document.addEventListener("click",e=>{
   if(e.target.closest(".nxs [data-dbcancel]")){ NXREP=null; return; }   // le forum a déjà vidé la zone de réponse
   const v=e.target.closest("[data-nxv]");
-  if(v){ e.preventDefault(); const V=dbVotes(), id=v.dataset.nxv; V[id]=V[id]===1?0:1; LS.set("debat:votes",V); return nxRefresh(); }
+  if(v){ e.preventDefault(); return nxVote(v.dataset.nxv,1,()=>nxRefresh()); }
   const r=e.target.closest("[data-nxrep]");
   if(r){ e.preventDefault(); NXREP=NXREP===r.dataset.nxrep?null:r.dataset.nxrep; return nxOpen(NXO.mid,NXO.k); }
   const o=e.target.closest("[data-nx]");
@@ -2471,6 +2419,126 @@ window.addEventListener("hashchange",()=>{ POS[last]=scrollY; if(location.hash.s
 document.addEventListener("click",e=>{ const b=e.target.closest("[data-more]"); if(!b) return; const k=b.dataset.more, step=+b.dataset.step; EXP[k]=(EXP[k]||step)+(step===1?1e6:20); const y=scrollY; route(); window.scrollTo(0,y); });
 window.addEventListener("scroll",()=>$("#top").classList.toggle("sc",scrollY>4),{passive:true});
 route();
+
+/* ---------- Forum : vraie version (Supabase via /api/notes) ----------
+   Les notes publiées viennent du serveur ; mes messages en attente, mes votes, ce que je suis et mes notifications aussi (compte obligatoire).
+   La note de qualité calculée à l'envoi ne sert qu'à la modération : elle ne revient jamais ici. */
+async function nxTok(){ try{ if(!SB) return ""; const {data}=await SB.auth.getSession(); return data&&data.session?data.session.access_token:""; }catch(e){ return ""; } }
+async function nxApi(q,body){
+  const t=await nxTok(), h={}; if(t) h.Authorization="Bearer "+t; if(body) h["Content-Type"]="application/json";
+  const r=await fetch(API+"/notes"+(q||""),{method:body?"POST":"GET",headers:h,body:body?JSON.stringify(body):undefined});
+  const d=await r.json().catch(()=>({})); if(!r.ok){ const e=new Error(d.error||"erreur"); e.code=d.error||String(r.status); throw e; } return d;
+}
+var nxTs=d=>d?Date.parse(d):Date.now();
+var nxMap=n=>({id:n.id,u:n.pseudo,v:n.votes||0,ago:dbAgo(nxTs(n.publie_le||n.created_at)),ts:nxTs(n.publie_le||n.created_at),t:n.texte,type:n.type,anchor:n.anchor||"",side:n.side||"",url:n.url||"",src:[],parent:n.parent||null,mine:USER&&n.pseudo===pseudoOf(USER)?1:0,rep:[]});
+var nxMineMap=n=>({id:n.id,cible:n.cible,anchor:n.anchor||"",parent:n.parent||"",type:n.type,side:n.side||"",texte:n.texte,url:n.url||"",statut:n.statut,u:n.pseudo,ts:nxTs(n.created_at),reponses:n.reponses||0});
+var nxLiens=(f,k)=>(f.liens||[]).filter(l=>l[0]===k).map(l=>l[1]);
+var nxFil=f=>({id:f.id,t:f.titre,u:f.pseudo,v:f.votes||0,n:f.n||0,ago:dbAgo(nxTs(f.publie_le||f.created_at)),at:f.publie_le||f.created_at,th:nxLiens(f,"th"),P:nxLiens(f,"P"),m:nxLiens(f,"m"),general:!(f.liens||[]).length,texte:f.texte,src:f.url?[host(f.url)]:[],url:f.url||"",com:"fil:"+f.id});
+function nxLoad(cible){
+  const st=NXL[cible]; if(st==="ok"||st==="ko") return Promise.resolve(); if(st) return st;
+  const p=nxApi("?cible="+encodeURIComponent(cible)).then(d=>{
+    const all=(d.notes||[]).map(nxMap), byId=Object.fromEntries(all.map(n=>[n.id,n]));
+    all.forEach(n=>{ if(n.parent&&byId[n.parent]) byId[n.parent].rep.push(n); });
+    DB_COM[cible]=all.filter(n=>!n.parent||!byId[n.parent]);
+    (d.votes||[]).forEach(v=>{ FST.votes[v.objet]=v.valeur; });
+    for(const id in FST.vd) if(byId[id]) delete FST.vd[id];   // les totaux du serveur comptent déjà mon vote
+    FST.mine=[...FST.mine.filter(x=>x.cible!==cible||x.statut==="publie"||String(x.id).startsWith("tmp")),...(d.mine||[]).map(nxMineMap)];
+    if(d.suivi&&!FST.suivis.includes(cible)) FST.suivis.unshift(cible);
+    if(d.fil){ const F=nxFil({...d.fil,n:all.length}), i=DB_TH.findIndex(x=>x.id===F.id); if(i>=0) DB_TH[i]=F; else DB_TH.push(F); }
+    NXL[cible]="ok";
+  }).catch(()=>{ NXL[cible]="ko"; });
+  NXL[cible]=p; return p;
+}
+/* les notes d'une carte : chargées à la première lecture, puis la carte se met à jour toute seule */
+function nxNotes(mid){ if(!NXL[mid]) nxLoad(mid).then(()=>{ if(typeof nxRefresh==="function") nxRefresh(); }); return (DB_COM[mid]||[]).filter(c=>c.anchor); }
+function dbPend(x){
+  if(x.statut!=="attente") return "";
+  return `<div class="dbc pend"><div class="dbv"><b>·</b></div><div class="dbb"><div class="dbh"><b>@${esc(x.u)}</b><span class="dbst">En attente de relecture</span></div>${x.titre?`<p><b>${esc(x.titre)}</b></p>`:""}<p>${esc(x.texte)}</p><p class="hint" style="margin:0">Toi seul le vois pour l'instant : il sera publié après relecture par l'équipe de modération.</p></div></div>`;
+}
+var nxStLab=x=>x.statut==="publie"?"Publié":x.statut==="attente"?"En attente de relecture":"Non publié";
+var nxStCol=x=>x.statut==="publie"?"#1f8a5b":x.statut==="attente"?"#3a6fd8":"#8d8a94";
+var nxErr=e=>e.code==="connexion"?"Connecte-toi pour participer.":e.code==="quota"?"Tu as atteint la limite de messages pour aujourd'hui.":e.code==="bloque"?"Ton compte ne peut plus publier sur le forum.":e.code==="url"?"Le lien n'est pas valide.":"L'envoi a échoué. Réessaie dans un instant.";
+function nxLoginSheet(){ dbSheet(`<h3>Connecte-toi pour participer</h3><p>Lire est libre. Pour publier, répondre, voter ou suivre, il faut un compte : un pseudo suffit, sans e-mail.</p><div class="actions"><a class="btn dark" style="width:100%" href="#/profil" onclick="closeSheet()">Me connecter</a></div>`); }
+async function nxVote(id,val,after){
+  if(!USER) return nxLoginSheet();
+  const cur=FST.votes[id]||0, nv=cur===val?0:val; FST.votes[id]=nv; FST.vd[id]=(FST.vd[id]||0)+(nv-cur); if(after) after();
+  try{ await nxApi("",{action:"vote",id,valeur:val}); }
+  catch(e){ FST.votes[id]=cur; FST.vd[id]=(FST.vd[id]||0)-(nv-cur); if(after) after(); toast(nxErr(e)); }
+}
+async function nxPostNote(o,after,onErr){
+  if(!USER) return nxLoginSheet();
+  if(!o.anchor&&o.parent&&!String(o.cible).startsWith("fil:")){ const f=(DB_COM[o.cible]||[]).find(c=>c.id===o.parent); if(f) o.anchor=f.anchor; }
+  const tmp={id:"tmp"+Date.now(),cible:o.cible,anchor:o.anchor||"",parent:o.parent||"",type:o.type||"analyse",side:o.side||"",texte:o.texte,url:o.url||"",statut:"attente",u:pseudoOf(USER),ts:Date.now()};
+  FST.mine.unshift(tmp); if(!FST.suivis.includes(o.cible)) FST.suivis.unshift(o.cible); if(after) after();
+  try{ const d=await nxApi("",{action:"note",...o}); tmp.id=d.id; track("forum:envoi"); }
+  catch(e){ FST.mine=FST.mine.filter(x=>x!==tmp); if(onErr) onErr(); toast(nxErr(e)); }
+}
+async function nxPostFil(o,after){
+  if(!USER) return nxLoginSheet();
+  try{ const d=await nxApi("",{action:"fil",...o}); FST.mine.unshift({id:d.id,fil:true,titre:o.titre,texte:o.texte,statut:"attente",u:pseudoOf(USER),ts:Date.now(),cible:"fil:"+d.id}); track("forum:discussion"); if(after) after(); }
+  catch(e){ toast(e.code==="titre"?"Donne un titre plus précis (8 caractères au moins).":nxErr(e)); }
+}
+function nxFlagSheet(id){
+  if(!USER) return nxLoginSheet();
+  dbSheet(`<h3>Signaler ce message</h3><div class="opts">${["Hors sujet","Irrespectueux","Fausse information","Données personnelles","Spam"].map(x=>`<button class="opt" data-nxflag="${esc(id)}|${x}">${x}</button>`).join("")}</div><p class="hint">Un message signalé plusieurs fois est masqué en attendant que l'équipe de modération le relise.</p>`);
+}
+document.addEventListener("click",e=>{ const b=e.target.closest("[data-nxflag]"); if(!b) return; e.preventDefault(); const [id,motif]=b.dataset.nxflag.split("|");
+  nxApi("",{action:"signaler",id,motif}).then(()=>toast("Merci, c'est signalé.")).catch(err=>toast(nxErr(err))); closeSheet(); });
+function dbFollow(c,on){
+  if(!c) return; if(!USER) return nxLoginSheet();
+  FST.suivis=FST.suivis.filter(x=>x!==c); if(on) FST.suivis.unshift(c);
+  nxApi("",{action:"suivre",cible:c,on:!!on}).catch(()=>{});
+}
+function nxNotif(n){
+  const c=n.cible||"", fil=c.startsWith("fil:"), lab=dbShort(dbLabel(c)), quoi=fil?"la discussion":"la carte";
+  const T={publie:["✓",fil&&n.objet===c.slice(4)?`Ta discussion « ${lab} » a été publiée`:`Ton message sur ${quoi} « ${lab} » a été publié`],
+    reponse:["↩",`@${n.acteur||"quelqu'un"} a répondu à ton message sur ${quoi} « ${lab} »`],
+    nouveau:["💬",`Nouveau message de @${n.acteur||"quelqu'un"} sur ${quoi} « ${lab} », que tu suis`],
+    source:["↗",`Ton message sur ${quoi} « ${lab} » a besoin d'une source pour être publié`]}[n.type]||["•","Du nouveau sur le forum"];
+  return {id:n.id,lu:!!n.lu,ts:nxTs(n.created_at),ic:T[0],txt:T[1],href:dbHref(c)};
+}
+function nxLu(){ FST.notifs.forEach(x=>x.lu=true); dbBadge(); nxApi("",{action:"lu"}).catch(()=>{}); }
+async function dbSync(){
+  if(!USER){ FST.notifs=[]; FST.moi=false; dbBadge(); return false; }
+  try{
+    const d=await nxApi("?moi=1"), sig=L=>JSON.stringify(L.filter(x=>!String(x.id).startsWith("tmp")).map(x=>[x.id,x.statut]).sort()), before=sig(FST.mine);
+    FST.mine=[...FST.mine.filter(x=>String(x.id).startsWith("tmp")),...(d.notes||[]).map(nxMineMap),...(d.fils||[]).map(f=>({id:f.id,fil:true,titre:f.titre,texte:f.texte,statut:f.statut,u:f.pseudo,ts:nxTs(f.created_at),cible:"fil:"+f.id}))];
+    FST.notifs=(d.notifs||[]).map(nxNotif); FST.suivis=d.suivis||[]; FST.moi=true; dbBadge();
+    const ch=before!==sig(FST.mine);
+    if(ch&&FST.moi){   // une de mes notes a été relue : on recharge ce qui est à l'écran
+      new Set(FST.mine.map(x=>x.cible)).forEach(c=>{ if(NXL[c]==="ok") delete NXL[c]; });
+      if(document.querySelector(".nxtab,.nstrip")&&!document.querySelector("#sheet.on")) nxRefresh();
+    }
+    return ch;
+  }catch(e){ return false; }
+}
+/* le forum : discussions publiées + mesures commentées, rechargé au plus toutes les minutes */
+function nxForum(force){
+  if(FORUMP&&!force&&Date.now()-FORUMT<60000) return FORUMP;
+  FORUMT=Date.now();
+  FORUMP=nxApi("?forum=1").then(d=>{ FORUM={cartes:d.cartes||[]}; DB_TH=(d.fils||[]).map(nxFil);
+    if(/^#\/?$|^$|^#\/(s|c|forum|explorer)\b/.test(location.hash)&&!document.activeElement?.closest?.(".dbbox,.dbnew")&&!document.querySelector("#sheet.on")){ const y=scrollY; route(); scrollTo(0,y); } })
+    .catch(()=>{ FORUM={cartes:[]}; });
+  return FORUMP;
+}
+function dbItems(f){
+  f=f||{};
+  if(!FORUM||Date.now()-FORUMT>60000) nxForum();
+  if(!FORUM) return [];
+  const fils=DB_TH.filter(t=>(!f.th||(f.th==="general"?t.general:t.th.includes(f.th)))&&(!f.P||t.P.includes(f.P))).map(t=>({k:"fil",t,hot:dbV(t),n:t.n,i:-nxTs(t.at)}));
+  const cartes=FORUM.cartes.filter(x=>MID[x.cible]&&(!f.th||MID[x.cible].th===f.th)&&(!f.P||MID[x.cible].P===f.P)).map(x=>({k:"carte",m:MID[x.cible],hot:Number(x.v)||0,n:Number(x.n)||0,i:-nxTs(x.last),top:x.top,last:x.last}));
+  return f.type==="fil"?fils:f.type==="carte"?cartes:[...fils,...cartes];
+}
+function dbRow(x,withTags){
+  if(x.k==="fil"){ const t=x.t;
+    return `<a class="dbrow" href="#/forum/${t.id}"><div class="dbn"><b>${dbV(t)}</b>▲</div><div style="min-width:0;flex:1"><div class="dbkind">Discussion</div><div class="dbt">${esc(t.t)}</div><div class="dbm">@${esc(t.u)} · ${esc(t.ago)} · ${plural(t.n,"message","messages")}</div>${withTags?`<div class="dbtags">${dbTags(t,true)}</div>`:""}</div></a>`; }
+  const m=x.m, c=C[m.P], top=x.top;
+  return `<a class="dbrow" href="#/m/${encodeURIComponent(m.id)}?forum"><div class="dbn"><b>${x.n}</b>💬</div><div style="min-width:0;flex:1"><div class="dbkind"><i class="dot" style="background:${c.color}"></i>Mesure · ${esc(c.cand)}</div><div class="dbt dbclamp">${esc(m.t)}</div>
+    ${top&&top.t?`<div class="dbtop">« ${esc(firstSentence(top.t))} » <span>@${esc(top.u)}</span></div>`:""}<div class="dbm">${plural(x.n,"note","notes")} de lecteurs · dernière ${esc(dbAgo(nxTs(x.last)))}</div>${withTags?`<div class="dbtags"><span class="dbtag s"># ${esc(THM[m.th].t)}</span></div>`:""}</div></a>`;
+}
+addEventListener("load",()=>setTimeout(dbSync,400));
+if(SB) SB.auth.onAuthStateChange(()=>{ setTimeout(()=>{ FST.mine=[]; FST.votes={}; FST.vd={}; for(const k in NXL) delete NXL[k]; dbSync(); },50); });
+
 </script>
 </body>
 </html>

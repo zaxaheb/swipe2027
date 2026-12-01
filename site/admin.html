@@ -183,5 +183,73 @@ const _load=load; load=async()=>{ await _load(); if(!$("#app").hidden) loadMesur
 $("#reload").onclick=load;
 if(KEY) load();
 </script>
+<style>
+#fq .fq-tabs{display:flex;gap:6px;margin:0 0 10px;flex-wrap:wrap}#fq .fq-tabs button[aria-pressed="true"]{background:var(--ink);color:#fff}
+#fq .it{border-top:1px solid var(--line);padding:14px 0}#fq .it:first-child{border-top:0}
+#fq .meta{font-size:12.5px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#fq .pt{font-size:13px;color:#4a4752;border-left:3px solid #d9ccff;padding:4px 10px;margin:8px 0;background:#faf8ff;border-radius:0 8px 8px 0}
+#fq .tx{font-size:15px;margin:8px 0;white-space:pre-wrap}
+#fq .ia{font-size:12.5px;background:#fbfaf7;border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0}
+#fq .sc{font-weight:700;border-radius:99px;padding:1px 8px;font-size:12px}
+#fq .sc.hi{background:#e6f5ec;color:var(--pour)}#fq .sc.mid{background:#fff4d9;color:#8a6200}#fq .sc.lo{background:#fdecea;color:var(--contre)}#fq .sc.na{background:#f0efec;color:var(--muted)}
+#fq .al{display:inline-block;background:#fdecea;color:var(--contre);border-radius:6px;padding:0 6px;margin:2px 4px 0 0;font-size:11.5px;font-weight:600}
+#fq .act{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}#fq .act .ko{color:var(--contre)}
+#fq .ty{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;border-radius:6px;padding:1px 7px;background:#efe8ff;color:var(--brand)}
+#fq .rg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}#fq .rg label{font-size:13px}#fq .rg input{width:100%;margin-top:4px}
+</style>
+  <div class="card" style="margin-bottom:14px" id="fq"><h2>Forum · modération <span class="muted small" id="fq-n"></span> <button id="fq-r" style="float:right;font-size:13px;font-weight:600">Actualiser</button></h2>
+    <div class="fq-tabs" id="fq-t"><button aria-pressed="true" data-v="file">À relire</button><button aria-pressed="false" data-v="sig">Signalés</button><button aria-pressed="false" data-v="reg">Réglages</button></div>
+    <div id="fq-b"><p class="muted small">Chargement…</p></div>
+  </div>
+<script>
+(()=>{
+  let FQ=null, FV="file";
+  const T={source:"Source",analyse:"Analyse",avis:"Avis",question:"Question"};
+  const sc=s=>s==null?`<span class="sc na" title="Pas d'évaluation">—</span>`:`<span class="sc ${s>=70?"hi":s>=45?"mid":"lo"}" title="Note de qualité interne">${s}/100</span>`;
+  const iaH=e=>!e?"":e.erreur?`<div class="ia">Évaluation indisponible (${esc(e.erreur)}).</div>`:`<div class="ia"><b>Avis IA :</b> ${esc(e.avis||"")}<br><span class="muted">Sources ${e.sources}/30 · profondeur ${e.profondeur}/30 · ton ${e.ton}/20 · pertinence ${e.pertinence}/20</span>${(e.alertes||[]).length?"<br>"+e.alertes.map(a=>`<span class="al">${esc(a.replace(/_/g," "))}</span>`).join(""):""}</div>`;
+  const when=d=>new Date(d).toLocaleString("fr-FR",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
+  const btns=(kind,x)=>`<div class="act">${x.statut!=="publie"?`<button class="primary" data-d="publier" data-k="${kind}" data-id="${x.id}">Publier</button>`:""}
+    ${x.statut==="attente"?`<button data-d="source" data-k="${kind}" data-id="${x.id}" title="Refusée pour l'instant, l'auteur est prévenu qu'il faut une source">Demander une source</button>`:""}
+    ${x.statut==="publie"?`<button data-d="masquer" data-k="${kind}" data-id="${x.id}" class="ko">Masquer</button>`:`<button data-d="refuser" data-k="${kind}" data-id="${x.id}" class="ko">Refuser</button>`}
+    ${x.bloque?`<button data-unblock="${x.user_id}">Débloquer l'auteur</button>`:`<button data-block="${x.user_id}" class="ko">Bloquer l'auteur</button>`}</div>`;
+  const noteH=n=>`<div class="it"><div class="meta"><b>@${esc(n.pseudo)}</b><span>${n.auteur_publies} publiée${n.auteur_publies>1?"s":""}</span>${n.bloque?`<span class="al">bloqué</span>`:""}<span>${when(n.created_at)}</span>${sc(n.score)}<span class="ty">${T[n.type]||n.type}${n.side?" · "+n.side:""}</span>${n.signalements?`<span class="al">${n.signalements} signalement${n.signalements>1?"s":""}</span>`:""}${n.statut!=="attente"?`<span class="al">${n.statut}</span>`:""}</div>
+    <div class="small" style="margin-top:6px">${esc(n.ou||"")}</div>${n.point?`<div class="pt">${esc(n.point.slice(0,400))}</div>`:""}${n.parent_texte?`<div class="pt">En réponse à : ${esc(n.parent_texte.slice(0,300))}</div>`:""}
+    <div class="tx">${esc(n.texte)}</div>${n.url?`<a class="small" href="${esc(n.url)}" target="_blank" rel="noopener">↗ ${esc(n.url)}</a>`:""}${iaH(n.eval)}${btns("note",n)}</div>`;
+  const filH=f=>`<div class="it"><div class="meta"><b>@${esc(f.pseudo)}</b><span>${when(f.created_at)}</span>${sc(f.score)}<span class="ty">Discussion</span>${f.signalements?`<span class="al">${f.signalements} signalement${f.signalements>1?"s":""}</span>`:""}${f.statut!=="attente"?`<span class="al">${f.statut}</span>`:""}</div>
+    <div class="tx"><b>${esc(f.titre)}</b>\n${esc(f.texte)}</div>${(f.liens_txt||[]).length?`<div class="small muted">Reliée à : ${f.liens_txt.map(esc).join(" · ")}</div>`:""}${f.url?`<a class="small" href="${esc(f.url)}" target="_blank" rel="noopener">↗ ${esc(f.url)}</a>`:""}${iaH(f.eval)}${btns("fil",f)}</div>`;
+  function draw(){
+    const b=document.getElementById("fq-b"); if(!FQ){ b.innerHTML=`<p class="muted small">Chargement…</p>`; return; }
+    if(FQ.erreur){ b.innerHTML=`<p class="small" style="color:var(--contre)">${esc(FQ.erreur)}</p>`; return; }
+    const S=FQ.stats||{}; document.getElementById("fq-n").textContent=`${S.attente||0} à relire · ${S.publies7||0} publiés et ${S.refuses7||0} refusés sur 7 jours · ${S.signales||0} signalés`;
+    if(FV==="reg"){ const R=FQ.reglages||{};
+      b.innerHTML=`<div class="rg">${[["seuil","Refus automatique sous ce score (0 = jamais)",0,100],["auto_pub","Publication directe à partir de ce score (101 = jamais)",50,101],["masque","Masquer un message publié après N signalements",1,50],["quota_jour","Messages par jour et par compte",1,500],["quota_nouveaux","… pour un compte de moins de 7 jours",1,100]].map(([k,l,lo,hi])=>`<label>${l}<input type="number" id="fr-${k}" min="${lo}" max="${hi}" value="${R[k]??""}"></label>`).join("")}</div>
+        <p class="small muted">Le score est une note de qualité interne (sources, profondeur, ton, pertinence), calculée par l'IA à l'envoi. Il ne juge pas l'opinion et n'est jamais montré aux lecteurs. ${S.bloques||0} compte(s) bloqué(s).</p><button class="primary" id="fr-ok">Enregistrer</button> <span class="small" id="fr-m"></span>`;
+      document.getElementById("fr-ok").onclick=async()=>{ const q=["seuil","auto_pub","masque","quota_jour","quota_nouveaux"].map(k=>k+"="+encodeURIComponent(document.getElementById("fr-"+k).value)).join("&");
+        try{ await api("PATCH","?forum=reglages&"+q); document.getElementById("fr-m").textContent="Enregistré ✓"; fqLoad(); }catch(e){ document.getElementById("fr-m").textContent=e.message; } };
+      return; }
+    const sig=x=>x.statut!=="attente";
+    const N=(FQ.notes||[]).filter(x=>FV==="sig"?sig(x):!sig(x)), F=(FQ.fils||[]).filter(x=>FV==="sig"?sig(x):!sig(x));
+    b.innerHTML=(F.map(filH).join("")+N.map(noteH).join(""))||`<p class="muted small">${FV==="sig"?"Aucun message signalé.":"Rien à relire. Les messages les plus douteux s'affichent en premier."}</p>`;
+  }
+  window.fqLoad=async()=>{ try{ FQ=await api("GET","?forum=file"); }catch(e){ FQ={erreur:/forum_|admin_forum|42883|404/.test(e.message)?"Lance d'abord supabase/migration-006.sql dans Supabase.":e.message}; } draw(); };
+  document.getElementById("fq-r").onclick=()=>window.fqLoad();
+  document.querySelectorAll("#fq-t button").forEach(b=>b.onclick=()=>{ FV=b.dataset.v; document.querySelectorAll("#fq-t button").forEach(x=>x.setAttribute("aria-pressed",x===b)); draw(); });
+  document.getElementById("fq").addEventListener("click",async e=>{
+    const d=e.target.closest("[data-d]"), bl=e.target.closest("[data-block]"), ub=e.target.closest("[data-unblock]"); if(!d&&!bl&&!ub) return;
+    const el=e.target.closest("button"); el.disabled=true;
+    try{
+      if(d) await api("PATCH",`?forum=${d.dataset.k}&id=${d.dataset.id}&decision=${d.dataset.d}`);
+      if(bl){ if(!confirm("Bloquer ce compte ? Il ne pourra plus publier, et ses messages en attente seront refusés.")){ el.disabled=false; return; } await api("PATCH",`?forum=bloquer&user=${bl.dataset.block}`); }
+      if(ub) await api("PATCH",`?forum=debloquer&user=${ub.dataset.unblock}`);
+      window.fqLoad();
+    }catch(err){ el.disabled=false; alert(err.message); }
+  });
+  // la carte se place en haut du tableau de bord, et la file se charge avec le reste
+  const fq=document.getElementById("fq"), app=document.getElementById("app"), k=app&&app.querySelector(".kpis"); if(k) k.after(fq); else if(app) app.prepend(fq);
+  // la file se charge avec le reste du tableau de bord
+  if(typeof render==="function"){ const r0=render; render=function(){ window.fqLoad(); return r0.apply(this,arguments); }; }
+})();
+</script>
+
 </body>
 </html>
