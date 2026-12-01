@@ -20,6 +20,42 @@ export default async function handler(req, res) {
       await patch("usage", `jour=eq.${jour}&kind=in.(chat,fiche,profil,remarque,inscription)`, { n: 0 });
       return res.status(200).json({ ok: true, jour });
     }
+    if (req.query?.forum) {                           // ---------- modération du forum (notes de lecteurs + discussions) ----------
+      const k = String(req.query.forum), U = /^[0-9a-f-]{36}$/i;
+      if (req.method === "PATCH" && k === "reglages") {  // ?forum=reglages&seuil=..&auto_pub=..&masque=..&quota_jour=..&quota_nouveaux=..
+        const v = {};
+        for (const [c, lo, hi] of [["seuil", 0, 100], ["auto_pub", 50, 101], ["masque", 1, 50], ["quota_jour", 1, 500], ["quota_nouveaux", 1, 100]])
+          if (req.query[c] != null) { const n = Math.round(Number(req.query[c])); if (n >= lo && n <= hi) v[c] = n; }
+        if (Object.keys(v).length) await patch("forum_reglages", "id=eq.1", v);
+        return res.status(200).json({ ok: true, ...v });
+      }
+      if (req.method === "PATCH" && (k === "bloquer" || k === "debloquer")) {   // ?forum=bloquer&user=<uuid>&motif=..
+        const u = String(req.query.user || ""); if (!U.test(u)) return res.status(400).json({ error: "user" });
+        if (k === "bloquer") await rpc("forum_bloquer", { p_user: u, p_motif: String(req.query.motif || "").slice(0, 200) });
+        else await del("forum_bloques", `user_id=eq.${u}`);
+        return res.status(200).json({ ok: true });
+      }
+      if (req.method === "PATCH" && (k === "note" || k === "fil")) {             // ?forum=note|fil&id=<uuid>&decision=publier|refuser|masquer|source&motif=..
+        const id = String(req.query.id || ""), d = String(req.query.decision || "");
+        if (!U.test(id) || !["publier", "refuser", "masquer", "source"].includes(d)) return res.status(400).json({ error: "param" });
+        await rpc("forum_moderer", { p_kind: k, p_id: id, p_decision: d, p_motif: String(req.query.motif || d).slice(0, 200) });
+        return res.status(200).json({ ok: true });
+      }
+      if (req.method === "GET") {                       // ?forum=file → la file, avec le contexte de chaque message
+        const F = await rpc("admin_forum", {}), B = base();
+        const filIds = [...new Set(F.notes.filter((n) => n.cible.startsWith("fil:")).map((n) => n.cible.slice(4)))];
+        const titres = filIds.length ? Object.fromEntries((await select("forum_fils", `select=id,titre&id=in.(${filIds.join(",")})`).catch(() => [])).map((f) => [f.id, f.titre])) : {};
+        const { pointText } = await import("./notes.js");
+        F.notes = F.notes.map((n) => {
+          if (n.cible.startsWith("fil:")) return { ...n, ou: "Discussion · " + (titres[n.cible.slice(4)] || "?") };
+          const m = B.byId[n.cible];
+          return { ...n, ou: m ? `${B.candidats[m.P]?.cand || m.P} · ${m.t}` : n.cible, point: pointText(n.cible, n.anchor) };
+        });
+        F.fils = F.fils.map((f) => ({ ...f, liens_txt: (f.liens || []).map((l) => l[0] === "m" ? (B.byId[l[1]]?.t || l[1]) : l[0] === "P" ? (B.candidats[l[1]]?.cand || l[1]) : "#" + l[1]) }));
+        return res.status(200).json(F);
+      }
+      return res.status(400).json({ error: "forum" });
+    }
     if (req.method === "PATCH") {                     // ?remarque=<id>&statut=traite|nouveau|rejete
       const id = Number(req.query?.remarque), st = String(req.query?.statut || "");
       if (!id || !["traite", "nouveau", "rejete"].includes(st)) return res.status(400).json({ error: "param" });
