@@ -924,6 +924,8 @@ body.db-typing .nav,body.db-typing .bubble{display:none!important}
 .nxex-f>span:first-child::after{content:" ›"}
 .panel .q .nxex{margin-bottom:0}
 /* l'invitation en fin de volet */
+.nstripw .nstrip{margin-bottom:0}
+.nxgen{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;margin:8px 0 -6px;padding:10px 12px;border:1.5px dashed #d3cbbd;border-radius:var(--r);background:transparent;font:600 14px var(--sans);color:var(--ink)}
 .nxsec{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:16px 0 0;padding:11px 12px 11px 14px;border:1px solid var(--rd-line);border-radius:12px;background:var(--rd)}
 .nxsec>span:first-child{flex:1;min-width:0}.nxsec b{display:block;font-size:14px;line-height:1.3;color:var(--ink)}.nxsec small{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
 .nxsec .go{flex:none;font:600 13px var(--sans);color:#fff;background:#111;border-radius:99px;padding:7px 13px}
@@ -2193,6 +2195,7 @@ function nxAnchors(m){
     (f.concret||[]).forEach((x,i)=>A.push({k:"c"+i,t:"concret",tab:"Concrètement",txt:x}));
     if(lg) A.push({k:"pq",t:"pour",tab:"Pourquoi "+C[m.P].cand+" le propose",txt:lg.texte});
     (f.critiques||[]).slice(0,5).forEach((x,i)=>A.push({k:"k"+i,t:"contre",tab:"Critique · "+(x.camp||x.qui||""),camp:x.camp||x.qui||"",txt:firstSentence(x.texte)})); }
+  A.push({k:"",t:"",tab:"Sur la mesure en général",txt:m.t});
   return A;
 }
 const nxAnchor=(m,k)=>nxAnchors(m).find(a=>a.k===k)||nxAnchors(m)[0]||{k:"",t:"",tab:"",txt:m.t};
@@ -2238,12 +2241,13 @@ function nxTab(m,tab){
       :`<p class="nxhint">Touche un point pour ajouter une source, une analyse, une question ou un avis.</p>`}</div>`;
 }
 /* le bandeau sous le résumé : qui a contribué, quoi, et l'accès à la vue d'ensemble */
-function nxStrip(m){
+let nxStrip=function(m){
   const L=nxNotes(m.id), n=L.length, us=[...new Set(L.map(c=>c.u))].slice(0,3);
   return `<button class="nstrip${n?"":" zero"}" data-nxall="${esc(m.id)}"><span class="nx-ini">${n?us.map(u=>`<i style="background:${nxCol(u)}">${esc(u[0].toUpperCase())}</i>`).join(""):`<i class="ic">${NX_ICO}</i>`}</span>
     <span class="tx"><b>${n?plural(n,"note de lecteur","notes de lecteurs"):"Notes de lecteurs"}</b><small>${n?nxCnt(L).map(([t,c])=>`<span>${nxN(t,c)}</span>`).join(" · "):"Pas encore de note. Touche un point de la carte pour en ajouter une."}</small></span>
     <span class="go" aria-hidden="true">${ICO.chev}</span></button>`;
 }
+const nxStripW=nxStrip; nxStrip=m=>`<div class="nstripw" data-mid="${esc(m.id)}">${nxStripW(m)}<button class="nxgen" data-nxgen="${esc(m.id)}"><span>✍️</span> Donner mon avis sur cette mesure</button></div>`;
 /* une note */
 let NXREP=null;   // question à laquelle on est en train de répondre
 function nxNote(c,compact){
@@ -2290,7 +2294,7 @@ function nxAll(mid,keep,tab){
   const col=s=>`<div class="nxdig-c ${s}"><div class="nxdig-s">${s==="pour"?"Pour":"Contre"}</div>${D[s].map((a,i)=>`<button class="nxdig-a" data-nxarg="${esc(mid)}|${s}|${i}"><span>${esc(a.t)}</span><small>${plural(a.ids.length,"lecteur","lecteurs")} ›</small></button>`).join("")}</div>`;
   dbSheet(`<div class="nxs nxall" data-mid="${esc(mid)}">
     ${tab?`<button class="nxback" data-nxall="${esc(mid)}">‹ Toutes les notes de la carte</button>`:""}<div class="nxall-h"><h3>${tab?"Notes sur "+NX_TABN[tab]:"Notes de lecteurs"}</h3>${dbFollowBtn(mid)}</div>
-    <p class="nxall-p">${L.length?`${plural(L.length,"note","notes")} de lecteurs, accrochées aux points de la carte et relues par l'équipe de modération. Elles complètent la fiche, elles ne la modifient pas.`:"Personne n'a encore rien ajouté ici. Touche un point de la carte pour ajouter une note."} ${nxRules} ${DBDEMO}</p>
+    <p class="nxall-p">${L.length?`${plural(L.length,"note","notes")} de lecteurs, accrochées aux points de la carte et relues par l'équipe de modération. Elles complètent la fiche, elles ne la modifient pas.`:"Personne n'a encore rien ajouté ici. Donne ton avis sur la mesure, ou touche un point de la carte pour en parler en détail."} ${nxRules} ${DBDEMO}</p>
     ${D?`<div class="nxdig"><div class="nxdig-h">Les arguments les plus repris</div><div class="nxdig-g">${col("pour")}${col("contre")}</div></div>`:""}
     ${L.length>2?`<div class="nv-f">${[["","Tout",L.length],...nxCnt(L).map(([t,n])=>[t,NX_T[t].pl[0].toUpperCase()+NX_T[t].pl.slice(1),n])].map(([t,l,n])=>`<button class="chip${NXF===t?" on":""}" data-nxf="${t}">${t?`<i class="nxd t-${t}"></i>`:""}${l} <small>${n}</small></button>`).join("")}</div>`:""}
     ${pend.length?`<div class="nv-g"><div class="nv-gh"><span>Tes notes</span></div>${pend.map(nxPend).join("")}</div>`:""}
@@ -2302,7 +2306,7 @@ function nxAll(mid,keep,tab){
         ${more>0?`<button class="nv-more" ${d}>${plural(more,"autre note","autres notes")} sur ce point ›</button>`:""}</div>`; }).join("")}
     ${th.length?`<div class="dbrel"><b>Discussions liées</b>${th.map(t=>`<a href="#/forum/${t.id}">${esc(t.t)}</a>`).join("")}</div>`:""}
     ${tab?"":`<a class="src" style="margin-top:12px" href="#/forum/nouveau?m=${encodeURIComponent(mid)}">+ Ouvrir une discussion plus large</a>`}
-    <p class="nxhint" style="text-align:center;margin-top:16px">Pour ajouter une note, touche le point de la carte qui t'intéresse.</p></div>`);
+    ${tab?`<p class="nxhint" style="text-align:center;margin-top:16px">Pour ajouter une note, touche le point qui t'intéresse.</p>`:`<div class="nxfoot"><button class="btn dark" data-nxgen="${esc(mid)}">Donner mon avis sur cette mesure</button><p class="hint">Ou touche un point de la carte pour parler de celui-là en détail.</p></div>`}</div>`);
   $("#sheet").scrollTop=keep?y:0;
 }
 /* un argument du résumé : les avis qui le portent */
@@ -2345,7 +2349,7 @@ function nxSend(){
 /* tout remettre à jour sur place (vote, note envoyée puis publiée, réponse) sans perdre l'onglet ni la position */
 function nxRefresh(reopen){
   document.querySelectorAll(".nxtab").forEach(t=>{ const h=nxTab(MID[t.dataset.mid],t.dataset.tab); if(t.outerHTML!==h) t.outerHTML=h; });
-  document.querySelectorAll(".nstrip").forEach(s=>s.outerHTML=nxStrip(MID[s.dataset.nxall]));
+  document.querySelectorAll(".nstripw").forEach(s=>s.outerHTML=nxStrip(MID[s.dataset.mid]));
   const sh=$("#sheet"), open=sh.classList.contains("on")&&$("#sheet .nxs:not(.nxw)");
   if(NXO&&(open||reopen)){ if(NXO.all) nxAll(NXO.mid,true,NXO.tab); else if(NXO.arg) nxArg(NXO.mid,...NXO.arg); else nxOpen(NXO.mid,NXO.k); }
 }
@@ -2450,7 +2454,7 @@ function nxLoad(cible){
   NXL[cible]=p; return p;
 }
 /* les notes d'une carte : chargées à la première lecture, puis la carte se met à jour toute seule */
-function nxNotes(mid){ if(!NXL[mid]) nxLoad(mid).then(()=>{ if(typeof nxRefresh==="function") nxRefresh(); }); return (DB_COM[mid]||[]).filter(c=>c.anchor); }
+function nxNotes(mid){ if(!NXL[mid]) nxLoad(mid).then(()=>{ if(typeof nxRefresh==="function") nxRefresh(); }); return DB_COM[mid]||[]; }
 function dbPend(x){
   if(x.statut!=="attente") return "";
   return `<div class="dbc pend"><div class="dbv"><b>·</b></div><div class="dbb"><div class="dbh"><b>@${esc(x.u)}</b><span class="dbst">En attente de relecture</span></div>${x.titre?`<p><b>${esc(x.titre)}</b></p>`:""}<p>${esc(x.texte)}</p><p class="hint" style="margin:0">Toi seul le vois pour l'instant : il sera publié après relecture par l'équipe de modération.</p></div></div>`;
@@ -2538,6 +2542,8 @@ function dbRow(x,withTags){
 }
 addEventListener("load",()=>setTimeout(dbSync,400));
 if(SB) SB.auth.onAuthStateChange(()=>{ setTimeout(()=>{ FST.mine=[]; FST.votes={}; FST.vd={}; for(const k in NXL) delete NXL[k]; dbSync(); },50); });
+/* avis général : on écrit sans choisir de point, l'avis est préchoisi (on peut changer de type) */
+document.addEventListener("click",e=>{ const g=e.target.closest("[data-nxgen]"); if(!g) return; e.preventDefault(); e.stopPropagation(); if(!USER) return nxLoginSheet(); track("notes:avis-general"); nxWrite(g.dataset.nxgen,"",{type:"avis",side:""}); },true);
 
 </script>
 </body>
