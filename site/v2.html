@@ -1056,6 +1056,17 @@ body.db-typing .nav,body.db-typing .bubble{display:none!important}
 .bubble.nxoff{opacity:0;transform:scale(.85);pointer-events:none}
 body:has(#sheet.on) .bubble{display:none!important}
 
+/* visite guidée */
+.cm{position:fixed;inset:0;z-index:100000}
+.cm-hole{position:fixed;box-shadow:0 0 0 9999px rgba(16,12,28,.58);transition:all .28s ease;pointer-events:none}
+.cm.cm-free .cm-hole{box-shadow:0 0 0 9999px rgba(16,12,28,.64)}
+.cm-tip{position:fixed;background:#fff;color:#1f1c27;border-radius:18px;padding:16px 18px 14px;box-shadow:0 18px 50px rgba(10,5,30,.35);transition:top .28s ease,left .28s ease;font:15px/1.45 var(--sans)}
+.cm-tip b{font-size:16.5px;display:block;margin-bottom:4px}.cm-tip p{margin:0;color:#4a4652}.cm-tip p b{display:inline;font-size:inherit}
+.cm-n{font-size:12px;font-weight:700;color:#7a3cff;letter-spacing:.04em;margin-bottom:4px}
+.cm-b{display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:10px}
+.cm-go{background:#111;color:#fff;border:0;border-radius:999px;padding:10px 18px;font:600 14.5px var(--sans);cursor:pointer}
+.cm-l{background:none;border:0;color:#6b6b6b;font:500 14px var(--sans);cursor:pointer;padding:8px 4px}
+.cm-ar{position:absolute;width:16px;height:16px;background:#fff;transform:rotate(45deg)}.cm-ar.up{top:-7px}.cm-ar.down{bottom:-7px}
 </style>
 </head>
 <body>
@@ -1695,7 +1706,7 @@ const PRINCIPE=`<div class="label">Le principe</div><div class="answer sm">Swipe
 function vInfo(){ setTop(""); $("#app").innerHTML=`<div class="empty" style="padding-top:30vh">Chargement…</div>`;
   // On cache l'app intégrée tant que la fiche Infos n'est pas prête : sinon on voit passer une autre page (Comprendre) avant elle.
   const f=$("#v1"); f.style.visibility="hidden"; clearTimeout(window.INFOT); window.INFOT=setTimeout(()=>{ f.style.visibility=""; },2500);
-  v1Frame(null,(w,d)=>{ w.renderInfo(); const b0=d.querySelector("#info-body .box"); if(b0) b0.innerHTML=PRINCIPE; d.getElementById("info").classList.add("on"); d.getElementById("info-body").scrollTop=0;
+  v1Frame(null,(w,d)=>{ w.renderInfo(); const b0=d.querySelector("#info-body .box"); if(b0) b0.innerHTML=PRINCIPE; if(b0&&!d.getElementById("cm-re")){ const bt=d.createElement("button"); bt.id="cm-re"; bt.textContent="▶ Revoir la visite guidée"; bt.style.cssText="margin-top:12px;font:600 14.5px 'DM Sans',system-ui,sans-serif;padding:10px 16px;border-radius:999px;border:1px solid #e8e6e2;background:#fff;color:#111;cursor:pointer"; bt.onclick=()=>{ location.hash="#/"; setTimeout(()=>coachTour(true),900); }; b0.appendChild(bt); } d.getElementById("info").classList.add("on"); d.getElementById("info-body").scrollTop=0;
   requestAnimationFrame(()=>{ clearTimeout(window.INFOT); f.style.visibility=""; });
   const x=d.getElementById("info-x"); if(!x.dataset.v2){ x.dataset.v2=1; x.addEventListener("click",()=>{ if(location.hash.startsWith("#/info")) location.hash=INFO_FROM&&!INFO_FROM.startsWith("#/info")?INFO_FROM:"#/"; }); } }); }
 function mdInline(s){ return s.replace(/^#{1,4}\s*(.+)$/gm,'<b>$1</b>').replace(/\[([^\]]{1,140})\]\((https?:\/\/[^\s)]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>')
@@ -1749,7 +1760,7 @@ function renderSwipe(dir){
   if(SW.i>=SW.deck.length){ SW.deck=SW.deck.concat(swipeDeck()); if(SW.i>=SW.deck.length){ $("#app").innerHTML=`<div class="empty">Tu as répondu à toutes les mesures.<br><br><a class="btn dark" href="#/profil">Voir mon profil</a></div>`; return; } }
   const m=SW.deck[SW.i], f=F[m.id], th=THM[m.th], pt=realPt(m)?PT[m.pt].t:th.t;
   const hidden=SW.blind&&!SW.shown.has(m.id), mk=t=>hidden?maskName(t,m.P,true):t;
-  const aide=!LS.get("swipe:aide"), P3=swipePanels(m,f,hidden);
+  const aide=false, P3=swipePanels(m,f,hidden);   // remplacé par les bulles de la première fois (TIPS.swipe)
   $("#app").innerHTML=`
     ${aide?`<div class="warn" style="margin:4px 0 8px;justify-content:space-between;align-items:center"><span>♥ ou glisse à droite si tu es <b>pour</b>, ✕ ou à gauche si tu es <b>contre</b>. Tes réponses restent sur ce téléphone et construisent ton profil.</span><button class="st-ico" id="sw-ok">OK</button></div>`:""}
     ${propCard(m,{hidden,id:"swc"})}
@@ -2430,9 +2441,71 @@ function route(){
   else if(p[0]==="actus") vActus(p[1]);
   else if(p[0]==="chercher") vChercher(qs?new URLSearchParams(qs).get("q")||"":null);
   else vNotFound();
+  coachRoute();
 }
 let last=location.hash;
 let INFO_FROM="#/", CHAT_FROM="#/";
+/* ---------- Visite guidée et conseils ----------
+   Au premier lancement (aucune réponse encore) : une visite en quelques bulles qui montrent où aller.
+   Puis, la première fois qu'on arrive sur certaines pages : une ou deux bulles pointées sur le bon bouton.
+   Tout est mémorisé sur l'appareil (tip:…) ; la visite peut être relancée depuis Infos. */
+var COACH=null;
+const cVis=s=>{ if(typeof s==="function") return s(); return [...document.querySelectorAll(s)].find(e=>{ const r=e.getBoundingClientRect(); return r.width>0&&r.height>0&&getComputedStyle(e).visibility!=="hidden"; })||null; };
+function coachEnd(save){ if(!COACH) return; const c=COACH; COACH=null; c.el.remove(); removeEventListener("resize",coachPlace); removeEventListener("scroll",coachPlace,true); if(save!==false&&c.key) LS.set(c.key,1); if(c.done) c.done(); }
+function coach(steps,key,done){
+  if(COACH) return false; steps=steps.filter(s=>!s.sel||cVis(s.sel)); if(!steps.length) return false;
+  const el=document.createElement("div"); el.className="cm"; el.innerHTML=`<div class="cm-hole"></div><div class="cm-tip" role="dialog" aria-live="polite"><i class="cm-ar"></i><div class="cm-c"></div></div>`;
+  document.body.appendChild(el); COACH={el,steps,i:0,key,done};
+  el.addEventListener("click",e=>{ const b=e.target.closest("[data-cm]"); if(!b) return; const a=b.dataset.cm; if(a==="next") coachGo(1); else if(a==="prev") coachGo(-1); else coachEnd(); });
+  addEventListener("resize",coachPlace); addEventListener("scroll",coachPlace,true); coachShow(); return true;
+}
+function coachGo(d){ const c=COACH; if(!c) return; c.i+=d; if(c.i>=c.steps.length) return coachEnd(); if(c.i<0) c.i=0; coachShow(); }
+function coachShow(){ const c=COACH, s=c.steps[c.i], n=c.steps.length, last=c.i===n-1;
+  const t=s.sel?cVis(s.sel):null; c.el.classList.toggle("cm-free",!t);
+  c.el.querySelector(".cm-c").innerHTML=`${n>1?`<div class="cm-n">${c.i+1} / ${n}</div>`:""}<b>${s.t}</b><p>${s.x}</p>
+    <div class="cm-b">${s.skip!==false&&!last?`<button data-cm="end" class="cm-l">${s.no||"Passer"}</button>`:"<span></span>"}<button data-cm="next" class="cm-go">${s.ok||(last?(n>1?"C'est parti":"OK, compris"):"Suivant")}</button></div>`;
+  if(t){ const r=t.getBoundingClientRect(); if(r.top<70||r.bottom>innerHeight-90) t.scrollIntoView({block:"center"}); }
+  if(s.on) s.on(); coachPlace(); }
+function coachPlace(){ const c=COACH; if(!c) return; const s=c.steps[c.i], t=s.sel?cVis(s.sel):null, hole=c.el.querySelector(".cm-hole"), tip=c.el.querySelector(".cm-tip"), ar=c.el.querySelector(".cm-ar");
+  const W=innerWidth, H=innerHeight, tw=Math.min(340,W-24); tip.style.width=tw+"px";
+  if(!t){ hole.style.cssText="left:50%;top:50%;width:0;height:0"; tip.style.left=(W-tw)/2+"px"; tip.style.top=Math.max(20,(H-tip.offsetHeight)/2)+"px"; ar.style.display="none"; return; }
+  const r=t.getBoundingClientRect(), p=s.pad??8; hole.style.cssText=`left:${r.left-p}px;top:${r.top-p}px;width:${r.width+2*p}px;height:${r.height+2*p}px;border-radius:${s.round||14}px`;
+  const th=tip.offsetHeight, below=r.bottom+p+14+th<H-8 && !(s.above&&r.top-p-14-th>8); const top=below?r.bottom+p+14:Math.max(8,r.top-p-14-th);
+  const cx=r.left+r.width/2, left=Math.min(W-tw-12,Math.max(12,cx-tw/2)); tip.style.left=left+"px"; tip.style.top=top+"px";
+  ar.style.display=""; ar.className="cm-ar "+(below?"up":"down"); ar.style.left=Math.min(tw-22,Math.max(14,cx-left-8))+"px"; }
+// La visite : au premier lancement, sur l'accueil.
+function coachTour(force){
+  if(!force&&(LS.get("tip:visite")||Object.keys(ANS).length)) { LS.set("tip:visite",1); return; }
+  const d=DESK.matches;
+  coach([
+    {t:"Bienvenue sur Swipe 2027 👋",x:"Les programmes de la présidentielle, une proposition à la fois. Neutre, sourcé, gratuit. On te montre l'essentiel en 30 secondes ?",ok:"C'est parti",no:"Plus tard"},
+    {sel:'.nav a[data-n="swipe"]',t:"Swipe",x:"Une proposition à la fois, sans savoir qui la propose si tu veux. <b>♥ pour, ✕ contre</b> : tes réponses construisent ton profil.",round:999},
+    {sel:'.nav a[data-n="explorer"]',t:"Explorer",x:d?"Un sujet, tous les candidats, question par question. Aussi les fiches des candidats et les condamnations.":"Un sujet, tous les candidats, question par question. Aussi les fiches des candidats, le forum et les condamnations.",round:999},
+    {sel:".hero-ask",t:"Une question ?",x:"Pose-la ici : la réponse est neutre et cite ses sources. Il y a aussi des mini-cours (le 49.3, la dette, les retraites…)."},
+    {sel:d?'.nav a[data-n="forum"]':'#app a[href="#/forum"]',t:"Le forum",x:"Les lecteurs complètent les fiches : sources, analyses, questions. Tout est relu avant publication.",round:d?999:12},
+    {sel:'.nav a[data-n="profil"]',t:"Ton profil",x:"Dès 5 réponses : ton radar politique, ton accord avec chaque candidat, et ton activité sur le forum.",round:999},
+    {sel:'a[href="#/info"]',t:"Besoin d'aide ?",x:"Comment ça marche, d'où viennent les fiches… et tu pourras revoir cette visite ici.",round:999,ok:"À toi de jouer"},
+  ],"tip:visite",()=>scrollTo(0,0));
+}
+// Les conseils de la première fois, page par page.
+const TIPS={
+  swipe:()=>[
+    {sel:"#sw-yes",t:"Pour ou contre ?",x:"<b>♥</b> si tu es pour, <b>✕</b> si tu es contre, <b>→</b> pour passer. Tu peux aussi glisser la carte. Tes réponses restent sur ton appareil.",round:999},
+    {sel:"#sw-blind",t:"Sans les noms",x:"Masque qui propose la mesure : tu juges l'idée, pas le camp. Le nom s'affiche quand tu as répondu.",round:999},
+    {sel:()=>{ const b=document.querySelector("#app button.chip"); return b&&b.parentElement; },t:"Pour aller plus loin",x:"Ce que la mesure change concrètement, pourquoi elle est proposée, ce que lui reprochent ses critiques. Touche un point pour lire les notes des lecteurs."}],
+  sujets:()=>[{sel:".sqs > *",t:"Choisis un sujet",x:"Tu verras, question par question, ce que propose chaque candidat, puis la synthèse."}],
+  parcours:()=>[
+    {sel:"#st-next",t:"Avance à ton rythme",x:"Une question, puis les positions des candidats une par une. À la fin, la synthèse du sujet.",round:999},
+    {sel:"#st-blind",t:"Sans les noms",x:"Tu peux masquer qui propose quoi, et le révéler carte par carte.",round:999}],
+  mesure:()=>[{sel:".nxpt",t:"Les notes des lecteurs",x:"Touche un point pour lire les sources et analyses des lecteurs, ou ajouter la tienne. Tout est relu avant publication."}],
+  forum:()=>[
+    {sel:'#app a[href^="#/forum/nouveau"]',t:"Lance une discussion",x:"Sur une mesure, un sujet ou un candidat. Les règles s'affichent avant d'envoyer, et chaque message est relu."},
+    {sel:'#app a[href="#/forum/activite"]',t:"Mon activité",x:"Tes messages, ce que tu suis, et les réponses qu'on t'a faites.",round:999}],
+};
+function coachRoute(){ if(COACH) coachEnd(false); clearTimeout(window.CMT); window.CMT=setTimeout(()=>{
+  const h=location.hash||"#/", k=h==="#/"||h==="#"?"home":/^#\/swipe/.test(h)?"swipe":/^#\/(explorer\/?$|explorer\/sujets|sujets)/.test(h)?"sujets":/^#\/parcours\//.test(h)?"parcours":/^#\/m\//.test(h)?"mesure":/^#\/(forum\/?$|explorer\/forum)/.test(h)?"forum":"";
+  if(k==="home") return coachTour();
+  if(TIPS[k]&&!LS.get("tip:"+k)) coach(TIPS[k](),"tip:"+k); },700); }
 window.addEventListener("hashchange",()=>{ POS[last]=scrollY; if(location.hash.startsWith("#/info")&&!last.startsWith("#/info")) INFO_FROM=last||"#/"; if(location.hash.startsWith("#/chat")&&!last.startsWith("#/chat")) CHAT_FROM=last||"#/"; last=location.hash; HIST++; route(); window.scrollTo(0,POS[location.hash]||0); });
 document.addEventListener("click",e=>{ const b=e.target.closest("[data-more]"); if(!b) return; const k=b.dataset.more, step=+b.dataset.step; EXP[k]=(EXP[k]||step)+(step===1?1e6:20); const y=scrollY; route(); window.scrollTo(0,y); });
 window.addEventListener("scroll",()=>$("#top").classList.toggle("sc",scrollY>4),{passive:true});
