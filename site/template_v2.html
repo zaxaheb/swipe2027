@@ -1549,7 +1549,7 @@ function vParcours(sid,onlyNew){
 }
 // Mode « noms masqués » : on retire aussi le nom du candidat et de son parti du texte des fiches.
 function maskName(txt,P,on){ if(!(on??(ST&&ST.blind))) return txt; const c=C[P];
-  const names=[c.cand,lastName(c.cand),c.nom,(c.long||"").split(" · ")[0]].filter(x=>x&&x.length>1).sort((a,b)=>b.length-a.length);
+  const names=[c.cand,lastName(c.cand),lastName(c.cand).replace(/^d[eu]\s+/i,""),c.nom,(c.long||"").split(" · ")[0]]   // « Villepin » seul, pas seulement « de Villepin ».filter(x=>x&&x.length>1).sort((a,b)=>b.length-a.length);
   let t=String(txt||""); for(const n of names) t=t.replace(new RegExp("(^|[^\\p{L}])"+n.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"(?=$|[^\\p{L}])","giu"),"$1[ce candidat]");
   return t; }
 // Masque les noms dans du HTML (texte seulement, pas les liens).

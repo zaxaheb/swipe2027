@@ -23,6 +23,7 @@ Statuts : 🔴 à faire · 🟡 en cours / à vérifier · 🟢 fait.
 | 2026-12-01 | Lancer `site/supabase/migration-006.sql` dans Supabase : sans ça, le forum et les notes de lecteurs restent vides et publier échoue. | 🔴 |
 | 2026-12-01 | Optionnel : variable `LLM_MODERATION` sur Vercel (modèle de la relecture automatique du forum). | 🔴 |
 | fin nov. 2026 | 42 fiches de mesures restent à refaire (recherche interrompue par le quota). | 🔴 |
+| 2026-12-02 | Refaire les 15 fiches mises de côté (`orphelines_2026-12-02.json`) pour les mesures qui portent maintenant ces identifiants, ou les rattacher si la mesure revient. Les réponses déjà données par des utilisateurs à ces 22 identifiants restent rattachées au nouveau texte. | 🔴 |
 
 ### Retours et corrections
 
@@ -32,5 +33,8 @@ Statuts : 🔴 à faire · 🟡 en cours / à vérifier · 🟢 fait.
 | 2026-12-02 | Sur ordi, avec les noms masqués, le chat à droite affichait le candidat | Le panneau est caché tant que la carte n'est pas révélée ; poser une question révèle la carte | e61a2c6 | 🟢 |
 | 2026-12-02 | Onboarding : besoin de tutos / de bulles qui montrent où aller | Visite guidée en 7 bulles (Swipe, Explorer, question, forum, profil, Infos), une fois pour tout le monde, relançable depuis Infos ; conseils la première fois sur Swipe, Explorer, parcours, mesure et forum | f629d07, 1e8f70a, f65679f | 🟢 (à vérifier en ligne) |
 | 2026-12-02 | `/onboarding` ne marchait pas | La visite est passée directement dans la version de base ; `/onboarding` renvoie vers l'accueil. Cause probable : déploiement Vercel (voir « À faire ») | 1e8f70a | 🟢 |
+| 2026-12-02 | Remarque : « Villepin est jamais masqué » (noms masqués) | Le masquage ne cachait que « de Villepin » : « Villepin » seul l'est aussi maintenant (idem pour les autres noms à particule) | voir commit du 2 déc. « Retours bêta » | 🟢 |
+| 2026-12-02 | Remarque : « Titre incohérent » sur Lisnard, « Revenir sur l'accord franco-algérien de 1968 » | Cause : le 26 nov., la reprise des programmes mot pour mot a renuméroté des mesures ; 22 anciens identifiants pointaient vers un autre texte que leur fiche et leur classement. Fiches déplacées vers la bonne mesure (5) ou mises de côté (15, dans `data/fiches_brouillons/orphelines_2026-12-02.json`), 22 mesures reclassées. Script : `data/programme/correctif_ids_2026_12_02.py` | voir commit du 2 déc. « Retours bêta » | 🟢 |
+| 2026-12-02 | Remarque : « Incohérence du texte descriptif et du reste de la page (immigration ou énergie ?) » sur Tondelier, « Garantir les droits fondamentaux des personnes exilées » | Même cause : la fiche était celle de la sortie du nucléaire. Fiche retirée, mesure reclassée en Immigration | voir commit du 2 déc. « Retours bêta » | 🟢 |
 
 Pour ajouter un retour : une ligne dans « Retours et corrections » avec la date, le retour tel qu'il a été dit, puis ce qui a été fait et le commit une fois corrigé.

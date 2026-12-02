@@ -5602,13 +5602,13 @@
 2
 ],
 "attal-15-1": [
-"salaires",
-"net-cotisations",
+"ecole",
+"ecole-autres",
 2
 ],
 "attal-15-2": [
-"travail",
-"droits-salaries",
+"societe",
+"enfance",
 2
 ],
 "attal-16-1": [
@@ -5662,13 +5662,13 @@
 2
 ],
 "glucksmann-21-1": [
-"ecole",
-"jeunesse",
+"immigration",
+"asile",
 2
 ],
 "glucksmann-21-2": [
-"ecole",
-"jeunesse",
+"immigration",
+"asile",
 2
 ],
 "glucksmann-22-1": [
@@ -5692,8 +5692,8 @@
 2
 ],
 "glucksmann-25-1": [
-"retraites",
-"carrieres-longues",
+"europe",
+"defense",
 2
 ],
 "glucksmann-26-1": [
@@ -5757,8 +5757,8 @@
 2
 ],
 "retailleau-30-1": [
-"retraites",
-"age-depart",
+"salaires",
+"net-cotisations",
 2
 ],
 "retailleau-31-1": [
@@ -5777,9 +5777,9 @@
 3
 ],
 "retailleau-32-1": [
-"ecologie",
-"nucleaire",
-3
+"europe",
+"fonctionnement-ue",
+2
 ],
 "retailleau-33-1": [
 "europe",
@@ -6002,8 +6002,8 @@
 3
 ],
 "bertrand-72-1": [
-"institutions",
-"referendum",
+"societe",
+"culture-sport",
 2
 ],
 "bertrand-73-1": [
@@ -6018,8 +6018,8 @@
 ],
 "lisnard-75-1": [
 "impots",
-"dette-deficit",
-3
+"impots-entreprises",
+2
 ],
 "lisnard-76-1": [
 "impots",
@@ -6042,13 +6042,13 @@
 3
 ],
 "lisnard-80-1": [
-"sante",
-"remboursement",
+"ecole",
+"prive-public",
 2
 ],
 "lisnard-81-1": [
-"ecole",
-"prive-public",
+"immigration",
+"immigration-autres",
 2
 ],
 "lisnard-82-1": [
@@ -6087,9 +6087,9 @@
 3
 ],
 "tondelier-89-1": [
-"ecologie",
-"nucleaire",
-3
+"immigration",
+"immigration-autres",
+2
 ],
 "tondelier-90-1": [
 "immigration",
@@ -6097,9 +6097,9 @@
 3
 ],
 "tondelier-91-1": [
-"institutions",
-"6e-republique",
-3
+"europe",
+"ukraine",
+2
 ],
 "tondelier-92-1": [
 "europe",
@@ -6172,9 +6172,9 @@
 3
 ],
 "bouamrane-106-1": [
-"sante",
-"hopital",
-3
+"europe",
+"place-ue",
+2
 ],
 "bouamrane-107-1": [
 "europe",
@@ -6287,8 +6287,8 @@
 3
 ],
 "arthaud-127-1": [
-"sante",
-"hopital",
+"economie",
+"nationalisations",
 2
 ],
 "arthaud-128-1": [
@@ -6307,13 +6307,13 @@
 3
 ],
 "dupontaignan-131-1": [
-"institutions",
-"referendum",
-3
+"europe",
+"place-ue",
+2
 ],
 "dupontaignan-131-2": [
-"institutions",
-"mode-de-scrutin",
+"ecologie",
+"prix-energie",
 2
 ],
 "dupontaignan-132-1": [
@@ -6342,9 +6342,9 @@
 3
 ],
 "philippot-137-1": [
-"salaires",
-"smic",
-3
+"economie",
+"libre-echange",
+2
 ],
 "philippot-138-1": [
 "economie",
@@ -6372,13 +6372,13 @@
 3
 ],
 "asselineau-143-1": [
-"sante",
-"hopital",
-3
+"immigration",
+"niveau-quotas",
+2
 ],
 "asselineau-144-1": [
-"immigration",
-"droit-du-sol",
+"salaires",
+"smic",
 2
 ],
 "asselineau-145-1": [
@@ -6407,9 +6407,9 @@
 3
 ],
 "kazib-150-1": [
-"economie",
-"nationalisations",
-3
+"immigration",
+"regularisations",
+2
 ],
 "kazib-151-1": [
 "immigration",
@@ -6427,9 +6427,9 @@
 2
 ],
 "branco-154-1": [
-"sante",
-"remboursement",
-3
+"ecole",
+"superieur",
+2
 ],
 "branco-155-1": [
 "ecole",

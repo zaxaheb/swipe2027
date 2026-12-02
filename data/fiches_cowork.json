@@ -2767,125 +2767,6 @@
   "maj": "13 nov. 2026",
   "genere": "cowork"
  },
- "attal-15-1": {
-  "statut": "documente",
-  "resume": "Gabriel Attal veut augmenter le salaire net en supprimant des cotisations sur le travail ; le financement (TVA sociale ou économies sociales, dont l'assurance chômage) divise économistes et partis.",
-  "logique": {
-   "texte": "Pour Gabriel Attal, le modèle social pèse trop sur ceux qui travaillent. Il veut que le travail paie davantage, sans passer par des hausses de salaire imposées aux entreprises. Il propose donc de supprimer des cotisations pour augmenter directement le net. Le manque à gagner serait compensé par une « TVA sociale » ou par des économies sur la sphère sociale, notamment une réforme plus stricte de l'assurance chômage. L'objectif affiché à long terme est un salaire médian bien plus élevé.",
-   "arguments": [
-    {
-     "texte": "Sur son site de campagne, il écrit que « Nos dépenses sociales ne peuvent plus reposer autant sur les Français qui travaillent ».",
-     "media": "Public Sénat",
-     "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires"
-    },
-    {
-     "texte": "Son programme promet +250 € nets par mois pour le salaire médian dès début 2027, par suppression de cotisations, sans nouvelle contrainte pour les entreprises.",
-     "media": "Votons 2027 (d'après attalpresident.fr, mesure 6)",
-     "url": "https://votons-2027.fr/candidats/attal/programme/economie"
-    },
-    {
-     "texte": "En juillet 2025, il affirmait pouvoir faire passer le salaire médian de 2 200 à 3 000 € nets en deux décennies.",
-     "media": "Public Sénat",
-     "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires"
-    },
-    {
-     "texte": "La réforme de l'assurance chômage qu'il avait lancée à Matignon serait reprise dès le début du mandat, avec un objectif de 5 Md€ d'économies et de retour à l'emploi.",
-     "media": "Votons 2027 (d'après attalpresident.fr, mesure 30)",
-     "url": "https://votons-2027.fr/candidats/attal/programme/economie"
-    }
-   ],
-   "accompagnement": [
-    {
-     "id": "attal-14-2",
-     "texte": "Baisser la dépense sociale pour réinvestir dans l'éducation et l'innovation."
-    },
-    {
-     "id": "attal-14-1",
-     "texte": "Inscrire une règle d'or budgétaire dans la Constitution, sans hausse d'impôt pour les ménages."
-    },
-    {
-     "id": "attal-15-2",
-     "texte": "Remplacer le Code du travail par une « Constitution du travail » négociée avec les partenaires sociaux."
-    }
-   ]
-  },
-  "concret": [
-   "Le salaire net augmenterait car une partie des cotisations aujourd'hui prélevées sur la fiche de paie serait supprimée.",
-   "La Sécurité sociale est financée à 56 % par les cotisations, 20 % par la CSG, le reste surtout par des impôts dont la TVA.",
-   "Une TVA sociale a déjà été votée en France en 2012 (+1,6 point, de 19,6 % à 21,2 %), puis abrogée dès l'été suivant.",
-   "Le taux normal de TVA en France est de 20 %, contre environ 22 % en moyenne dans l'UE."
-  ],
-  "eco": {
-   "chiffre": "Non chiffré",
-   "cout": "Le coût de la baisse des cotisations n'est pas chiffré publiquement.",
-   "financement": "TVA sociale ou économies sur la sphère sociale (réforme de l'assurance chômage : 5 Md€ visés ; frein sur les dépenses sociales).",
-   "rapporte": "Hausse du salaire net : +250 € par mois pour le salaire médian selon le programme.",
-   "sources": [
-    {
-     "media": "Public Sénat",
-     "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires"
-    },
-    {
-     "media": "Votons 2027",
-     "url": "https://votons-2027.fr/candidats/attal/programme/economie"
-    }
-   ]
-  },
-  "similaires": [
-   {
-    "camp": "PS (François Hollande)",
-    "prop": "Baisser les cotisations salariales, financé par +4 points de TVA."
-   },
-   {
-    "camp": "Patronat (Medef)",
-    "prop": "Allègement de cotisations contre +2,3 points de TVA."
-   },
-   {
-    "camp": "Droite (Bruno Le Maire)",
-    "prop": "Hausse de 2 à 3 points de TVA pour financer le modèle social."
-   }
-  ],
-  "critiques": [
-   {
-    "camp": "Économiste",
-    "qui": "Clément Carbonnier, économiste à l'université Paris 1",
-    "texte": "La TVA n'est pas progressive : elle pèserait plus sur les ménages modestes, les retraités et les allocataires de minima sociaux. Il y voit une « forme d'antiredistribution ».",
-    "media": "Public Sénat",
-    "url": "https://www.publicsenat.fr/actualites/emploi/presidentielle-le-regain-dinteret-pour-la-tva-sociale-idee-clivante-pour-augmenter-le-salaire-net"
-   },
-   {
-    "camp": "Économiste",
-    "qui": "Bruno Coquet, économiste associé à l'OFCE",
-    "texte": "La mesure favoriserait l'emploi mais « augmente l'inflation » et pèse sur la consommation ; il craint un recul du consentement à l'impôt.",
-    "media": "Public Sénat",
-    "url": "https://www.publicsenat.fr/actualites/emploi/presidentielle-le-regain-dinteret-pour-la-tva-sociale-idee-clivante-pour-augmenter-le-salaire-net"
-   },
-   {
-    "camp": "Opinion publique",
-    "qui": "Sondage Elabe pour Les Échos",
-    "texte": "54 % des sondés s'opposent à la TVA sociale, avec un rejet fort chez les électeurs du NFP et du RN.",
-    "media": "Public Sénat",
-    "url": "https://www.publicsenat.fr/actualites/emploi/presidentielle-le-regain-dinteret-pour-la-tva-sociale-idee-clivante-pour-augmenter-le-salaire-net"
-   }
-  ],
-  "reponses": [
-   {
-    "qui": "Sylvain Catherine, économiste (Wharton)",
-    "texte": "Les prestations sociales étant indexées sur les prix, leurs bénéficiaires seraient protégés de la hausse de TVA, sauf désindexation.",
-    "media": "Public Sénat",
-    "url": "https://www.publicsenat.fr/actualites/emploi/presidentielle-le-regain-dinteret-pour-la-tva-sociale-idee-clivante-pour-augmenter-le-salaire-net"
-   }
-  ],
-  "tensions": [
-   "Le mode de compensation n'est pas tranché : TVA sociale ou économies sur la protection sociale.",
-   "Une hausse de TVA paraît difficile à concilier avec la promesse de n'augmenter aucun impôt pendant le quinquennat.",
-   "Le programme mis en ligne évoque des économies sociales mais ne mentionne pas explicitement la TVA sociale.",
-   "L'« année blanche » sur les dépenses sociales peut se heurter à l'indexation des prestations, qui protège les ménages en cas de TVA sociale."
-  ],
-  "monde": [],
-  "maj": "13 nov. 2026",
-  "genere": "cowork"
- },
  "attal-17-1": {
   "statut": "documente",
   "resume": "Gabriel Attal veut ouvrir le débat sur une GPA « éthique », encadrée et non rémunérée ; la proposition est rejetée par la droite et contestée jusque dans son propre camp.",
@@ -3105,132 +2986,6 @@
     "url": "https://www.linfodurable.fr/bien-quen-baisse-les-impots-de-production-restent-relativement-eleves-en-france-selon-une-etude"
    }
   ],
-  "maj": "13 nov. 2026",
-  "genere": "cowork"
- },
- "retailleau-32-1": {
-  "statut": "documente",
-  "resume": "Retailleau veut tout miser sur le nucléaire et couper les aides à l'éolien et au solaire ; le gouvernement, une partie de LR et la filière y voient une erreur pour le climat et l'emploi.",
-  "logique": {
-   "texte": "Dans une tribune au Figaro en juillet 2025, cosignée avec François-Xavier Bellamy et Julien Aubert, Bruno Retailleau appelle à « rebâtir un parc nucléaire » et à arrêter le financement public de l'éolien et du photovoltaïque. Il juge que ces énergies intermittentes fragilisent le réseau et font courir un risque de black-out. Il estime aussi qu'elles pèsent sur le pouvoir d'achat, notamment via le coût du raccordement, et qu'elles abîment les paysages et la biodiversité. Il défend une logique de marché : les producteurs doivent assumer eux-mêmes leur production sans subvention. Le programme LR prévoit en parallèle de maîtriser les coûts et délais des EPR2 et de relancer la recherche sur un réacteur de 4e génération.",
-   "arguments": [
-    {
-     "texte": "L'intermittence de l'éolien et du solaire fait courir un risque de black-out au réseau électrique.",
-     "media": "Public Sénat (tribune au Figaro)",
-     "url": "https://www.publicsenat.fr/actualites/politique/fin-des-subventions-aux-eoliennes-et-au-photovoltaique-la-tribune-de-bruno-retailleau-met-le-socle-commun-en-surchauffe"
-    },
-    {
-     "texte": "Ces filières pèsent sur le pouvoir d'achat, notamment via le coût du raccordement, et portent atteinte aux paysages et à la biodiversité.",
-     "media": "Public Sénat",
-     "url": "https://www.publicsenat.fr/actualites/politique/fin-des-subventions-aux-eoliennes-et-au-photovoltaique-la-tribune-de-bruno-retailleau-met-le-socle-commun-en-surchauffe"
-    },
-    {
-     "texte": "Le soutien public aux renouvelables coûterait 10,67 Md€ au budget de l'État en 2027, contre 9,06 Md€ en 2026, selon la CRE.",
-     "media": "Banque des Territoires (AFP)",
-     "url": "https://www.banquedesterritoires.fr/vers-une-hausse-de-11-du-cout-du-soutien-public-aux-energies-renouvelables-en-2027"
-    },
-    {
-     "texte": "Selon Julien Aubert, cosignataire, le moratoire ne viserait pas toutes les renouvelables : la géothermie par exemple n'est pas concernée.",
-     "media": "Public Sénat",
-     "url": "https://www.publicsenat.fr/actualites/politique/fin-des-subventions-aux-eoliennes-et-au-photovoltaique-la-tribune-de-bruno-retailleau-met-le-socle-commun-en-surchauffe"
-    }
-   ],
-   "accompagnement": []
-  },
-  "concret": [
-   "L'État soutient l'éolien et le solaire par des contrats garantissant un prix aux producteurs ; ce sont les « charges de service public de l'énergie ».",
-   "Fin 2024, les contrats en cours représentaient 87 Md€ d'engagements à long terme selon la Cour des comptes ; arrêter les aides viserait donc surtout les nouveaux projets.",
-   "L'électricité renouvelable est passée de moins de 100 TWh en 2016 (18 % du mix) à environ 150 TWh en 2024 (27 %).",
-   "Le nouveau nucléaire (EPR2) ne doit pas produire avant la fin des années 2030."
-  ],
-  "eco": {
-   "chiffre": "≈ 9 à 11 Md€ / an de soutien aux renouvelables en jeu",
-   "cout": "La mesure est une économie, pas une dépense : le soutien public aux renouvelables est prévu à 10,67 Md€ en 2027 (prévision CRE). Mais les contrats déjà signés continuent d'être payés. Le coût de la relance nucléaire n'est pas chiffré par le candidat.",
-   "financement": "Non précisé pour le nouveau nucléaire.",
-   "rapporte": "Économie progressive sur les nouveaux contrats, de montant non chiffré par le candidat. Entre 2016 et 2024, l'État a versé en moyenne 2,9 Md€ par an, avec des recettes nettes en 2022-2023 quand les prix étaient hauts.",
-   "sources": [
-    {
-     "media": "Banque des Territoires (AFP)",
-     "url": "https://www.banquedesterritoires.fr/vers-une-hausse-de-11-du-cout-du-soutien-public-aux-energies-renouvelables-en-2027"
-    },
-    {
-     "media": "Selectra (rapport Cour des comptes)",
-     "url": "https://selectra.info/energie/actualites/marche/cour-des-comptes-87-milliards-euros-soutien-energies-renouvelables-france"
-    },
-    {
-     "media": "France-vote",
-     "url": "https://www.france-vote.fr/actualites/programme-bruno-retailleau-2027"
-    }
-   ]
-  },
-  "similaires": [
-   {
-    "camp": "Xavier Bertrand (LR · Nous France)",
-    "prop": "Donner la priorité au nucléaire et s'opposer aux projets éoliens terrestres."
-   },
-   {
-    "camp": "Éric Zemmour (Reconquête)",
-    "prop": "Construire de nouveaux réacteurs et s'opposer au développement de l'éolien."
-   }
-  ],
-  "critiques": [
-   {
-    "camp": "Gouvernement / Renaissance",
-    "qui": "Agnès Pannier-Runacher, ministre de la Transition écologique (en 2025)",
-    "texte": "Elle juge la position « irresponsable quand on prétend être un homme d'État ».",
-    "media": "Public Sénat",
-    "url": "https://www.publicsenat.fr/actualites/politique/fin-des-subventions-aux-eoliennes-et-au-photovoltaique-la-tribune-de-bruno-retailleau-met-le-socle-commun-en-surchauffe"
-   },
-   {
-    "camp": "Renaissance",
-    "qui": "Gabriel Attal, président des députés Renaissance",
-    "texte": "Il y voit « un contresens historique et scientifique ».",
-    "media": "Public Sénat",
-    "url": "https://www.publicsenat.fr/actualites/politique/fin-des-subventions-aux-eoliennes-et-au-photovoltaique-la-tribune-de-bruno-retailleau-met-le-socle-commun-en-surchauffe"
-   },
-   {
-    "camp": "Présidence",
-    "qui": "Emmanuel Macron, président de la République",
-    "texte": "La France a « besoin de renouvelable » pour atteindre la neutralité carbone en 2050 ; arrêter d'investir ne serait pas une bonne idée.",
-    "media": "Connaissance des énergies (AFP)",
-    "url": "https://www.connaissancedesenergies.org/afp/macron-repond-retailleau-apres-son-appel-stopper-les-subventions-publiques-pour-leolien-et-le-photovoltaique-250703"
-   },
-   {
-    "camp": "LR",
-    "qui": "Olivier Rietmann, sénateur LR",
-    "texte": "Il parle de « posture politique, populiste et inconsciente » et rappelle que les renouvelables représentent 102 000 emplois.",
-    "media": "Public Sénat",
-    "url": "https://www.publicsenat.fr/actualites/politique/fin-des-subventions-aux-eoliennes-et-au-photovoltaique-la-tribune-de-bruno-retailleau-met-le-socle-commun-en-surchauffe"
-   },
-   {
-    "camp": "LR",
-    "qui": "Antoine Vermorel-Marques, vice-président de LR chargé de l'écologie",
-    "texte": "Il refuse d'opposer 100 % nucléaire et 100 % renouvelables : « Les deux sont des voies d'échec ».",
-    "media": "Public Sénat",
-    "url": "https://www.publicsenat.fr/actualites/politique/fin-des-subventions-aux-eoliennes-et-au-photovoltaique-la-tribune-de-bruno-retailleau-met-le-socle-commun-en-surchauffe"
-   },
-   {
-    "camp": "Filière",
-    "qui": "Jules Nyssen, président du Syndicat des énergies renouvelables",
-    "texte": "Le nucléaire ne produira pas d'électricité nouvelle avant 2038 au mieux ; miser sur lui seul freinerait la sortie des énergies fossiles et maintiendrait la dépendance aux pays exportateurs.",
-    "media": "L'Info Durable",
-    "url": "https://www.linfodurable.fr/opter-pour-le-seul-nucleaire-renforce-la-dependance-letranger-defend-le-syndicat-des-energies-51927"
-   }
-  ],
-  "reponses": [
-   {
-    "qui": "Bruno Retailleau et les cosignataires de la tribune",
-    "texte": "Ils défendent une logique de marché : ceux qui vendent de l'électricité doivent pouvoir assumer leur production sans aide publique.",
-    "media": "Public Sénat",
-    "url": "https://www.publicsenat.fr/actualites/politique/fin-des-subventions-aux-eoliennes-et-au-photovoltaique-la-tribune-de-bruno-retailleau-met-le-socle-commun-en-surchauffe"
-   }
-  ],
-  "tensions": [
-   "Les nouveaux réacteurs n'arriveront pas avant la fin des années 2030 : comment couvrir la hausse de la demande d'électricité d'ici là ?",
-   "Les contrats déjà signés (87 Md€ d'engagements) resteront à payer, ce qui limite l'économie à court terme.",
-   "La position divise jusqu'au sein de LR."
-  ],
-  "monde": [],
   "maj": "13 nov. 2026",
   "genere": "cowork"
  },
@@ -5338,109 +5093,6 @@
    "L'effet réel sur la récidive est débattu : une étude d'Aurélie Ouss et Arnaud Philippe (2024) constate une hausse très nette des peines prononcées après 2007, l'effet dissuasif restant à évaluer.",
    "Une version vraiment automatique, sans possibilité pour le juge de l'écarter, pose un problème constitutionnel (individualisation et proportionnalité des peines).",
    "Le programme ne dit pas comment absorber l'afflux de détenus dans des prisons déjà surpeuplées."
-  ],
-  "monde": [],
-  "maj": "13 nov. 2026",
-  "genere": "cowork"
- },
- "dupontaignan-131-2": {
-  "statut": "documente",
-  "resume": "Revenir à un mandat présidentiel de sept ans et introduire une dose de proportionnelle (100 députés sur 500) : plus de stabilité et de représentativité, ou risque de cohabitations ?",
-  "logique": {
-   "texte": "Nicolas Dupont-Aignan veut revenir à « l'esprit de la Ve République ». Le septennat donnerait au président du temps long, au-dessus des échéances électorales. Il serait couplé à un référendum révocatoire à mi-mandat, pour garder un contrôle citoyen. La dose de proportionnelle doit permettre aux courants politiques sous-représentés d'avoir des députés, sans perdre la majorité. La baisse à 500 députés réduit aussi le nombre d'élus.",
-   "arguments": [
-    {
-     "texte": "Il propose « d'introduire une dose de proportionnelle (100 sur 500 Députés) ».",
-     "media": "Réponse de N. Dupont-Aignan au questionnaire d'Anticor (2022)",
-     "url": "https://archives.anticor.org/wp-content/uploads/2022/02/REPONSE-N-DUPONT-AIGNAN-ANTICOR.pdf"
-    },
-    {
-     "texte": "Le retour au septennat va avec un référendum révocatoire d'initiative citoyenne à mi-mandat, pour « remettre le citoyen au centre du jeu démocratique ».",
-     "media": "Réponse à Anticor (2022)",
-     "url": "https://archives.anticor.org/wp-content/uploads/2022/02/REPONSE-N-DUPONT-AIGNAN-ANTICOR.pdf"
-    }
-   ],
-   "accompagnement": [
-    {
-     "id": "dupontaignan-131-1",
-     "texte": "Référendum d'initiative citoyenne dès qu'une pétition atteint un million d'inscrits."
-    }
-   ]
-  },
-  "concret": [
-   "Le mandat présidentiel est passé de 7 à 5 ans après le référendum de 2000 ; depuis 2002, les législatives suivent la présidentielle de quelques semaines.",
-   "Les 577 députés sont élus aujourd'hui au scrutin majoritaire à deux tours, par circonscription.",
-   "Avec 100 sièges sur 500, la part à la proportionnelle serait de 20 %.",
-   "Ces changements demandent une révision de la Constitution (septennat) et une loi (mode de scrutin)."
-  ],
-  "eco": {
-   "chiffre": "Sans objet",
-   "cout": "Pas de coût notable ; la baisse à 500 députés réduit légèrement le coût de l'Assemblée.",
-   "financement": "Sans objet.",
-   "rapporte": "Non chiffré.",
-   "sources": [
-    {
-     "media": "Anticor (réponse du candidat)",
-     "url": "https://archives.anticor.org/wp-content/uploads/2022/02/REPONSE-N-DUPONT-AIGNAN-ANTICOR.pdf"
-    }
-   ]
-  },
-  "similaires": [
-   {
-    "camp": "Droite (Roger Karoutchi, sénateur LR, 2019)",
-    "prop": "Septennat non renouvelable."
-   },
-   {
-    "camp": "PCF (Eliane Assassi, 2019)",
-    "prop": "Septennat non renouvelable, déconnecté des législatives."
-   },
-   {
-    "camp": "RN, LFI, écologistes, MoDem (2025)",
-    "prop": "Proportionnelle aux législatives, intégrale ou régionale selon les partis."
-   }
-  ],
-  "critiques": [
-   {
-    "camp": "Gauche (PS)",
-    "qui": "Patrick Kanner, président du groupe PS au Sénat",
-    "texte": "Il craint qu'un président sur un long mandat, surtout non rééligible, n'ait plus de comptes à rendre. Pour lui, la vraie question est l'équilibre entre exécutif et Parlement.",
-    "media": "Public Sénat (2019)",
-    "url": "https://www.publicsenat.fr/actualites/politique/institutions-faut-il-elire-a-nouveau-le-president-pour-7-ans-et-une-seule-fois"
-   },
-   {
-    "camp": "Droite (LR)",
-    "qui": "Laurent Wauquiez, président du groupe LR à l'Assemblée",
-    "texte": "Selon lui, « La proportionnelle aboutira à ce qu'on institutionnalise le chaos politique ».",
-    "media": "LCP (avril 2025)",
-    "url": "https://lcp.fr/actualites/proportionnelle-aux-legislatives-francois-bayrou-consulte-les-avis-divergent-sur-le"
-   },
-   {
-    "camp": "Centre droit (Horizons)",
-    "qui": "Édouard Philippe et Paul Christophe",
-    "texte": "Ils défendent le scrutin majoritaire, qui lie un député à un territoire, et craignent une « métropolisation » au détriment des zones rurales.",
-    "media": "LCP (avril 2025)",
-    "url": "https://lcp.fr/actualites/proportionnelle-aux-legislatives-francois-bayrou-consulte-les-avis-divergent-sur-le"
-   }
-  ],
-  "reponses": [
-   {
-    "qui": "Roger Karoutchi, sénateur LR favorable au septennat",
-    "texte": "Avec sept ans, le président a « le temps des réformes » et n'est pas tenu par l'électoralisme ; les députés élus pour cinq ans gagnent en autonomie.",
-    "media": "Public Sénat (2019)",
-    "url": "https://www.publicsenat.fr/actualites/politique/institutions-faut-il-elire-a-nouveau-le-president-pour-7-ans-et-une-seule-fois"
-   },
-   {
-    "qui": "François Bayrou, alors Premier ministre",
-    "texte": "La proportionnelle doit permettre à chaque courant de trouver sa place selon ses voix.",
-    "media": "LCP (avril 2025)",
-    "url": "https://lcp.fr/actualites/proportionnelle-aux-legislatives-francois-bayrou-consulte-les-avis-divergent-sur-le"
-   }
-  ],
-  "tensions": [
-   "Un septennat face à des députés élus pour cinq ans rend les cohabitations plus probables, ce qui va contre la stabilité recherchée.",
-   "Le candidat ne précise pas si le septennat serait renouvelable.",
-   "Le chiffre de 100 députés à la proportionnelle vient d'une réponse de 2022 ; le programme 2027 n'est pas encore arrêté.",
-   "Une dose de 20 % changerait peu la composition de l'Assemblée selon ses opposants, mais compliquerait la formation de majorités selon d'autres."
   ],
   "monde": [],
   "maj": "13 nov. 2026",
@@ -8125,138 +7777,6 @@
   "maj": "13 nov. 2026",
   "genere": "cowork"
  },
- "retailleau-30-1": {
-  "statut": "documente",
-  "resume": "Bruno Retailleau refuse d'abroger la réforme de 2023, propose désormais un départ possible dès 63 ans avec décote et un taux plein à 65 ans, et une part de capitalisation pour les jeunes : sauver la répartition pour LR, pensions exposées aux marchés pour ses critiques.",
-  "logique": {
-   "texte": "Bruno Retailleau a soutenu la réforme de 2023 et refuse son abrogation. Pour lui, il faut travailler plus longtemps pour « sauver la retraite par répartition ». En septembre 2026, il a précisé son projet : un âge minimal de 63 ans avec une décote, un taux plein automatique à 65 ans, et un âge lié à l'espérance de vie. Il ajoute un pilier par capitalisation pour les jeunes actifs, censé améliorer leurs pensions et renforcer l'actionnariat français. Il dit tenir compte des carrières longues et des carrières hachées, notamment celles des femmes.",
-   "arguments": [
-    {
-     "texte": "Le taux plein à 65 ans au lieu de 67 ans aiderait les femmes aux carrières hachées, notamment les mères.",
-     "media": "Public Sénat",
-     "url": "https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites"
-    },
-    {
-     "texte": "LR annonce 40 Md€ d'économies cumulées sur cinq ans.",
-     "media": "LCP",
-     "url": "https://lcp.fr/index%2Ephp/actualites/retraites-bruno-retailleau-veut-un-age-minimal-de-depart-a-63-ans-et-un-taux-plein-a-65"
-    },
-    {
-     "texte": "La capitalisation viserait un rendement d'au moins 4 % et représenterait 25 à 30 % de la retraite des jeunes qui entrent sur le marché du travail.",
-     "media": "LCP",
-     "url": "https://lcp.fr/index%2Ephp/actualites/retraites-bruno-retailleau-veut-un-age-minimal-de-depart-a-63-ans-et-un-taux-plein-a-65"
-    },
-    {
-     "texte": "Selon Retailleau, des fonds de pension français éviteraient que des fonds étrangers rachètent les entreprises françaises.",
-     "media": "LCP",
-     "url": "https://lcp.fr/index%2Ephp/actualites/retraites-bruno-retailleau-veut-un-age-minimal-de-depart-a-63-ans-et-un-taux-plein-a-65"
-    },
-    {
-     "texte": "Lier l'âge à l'espérance de vie éviterait de rouvrir le débat sur les retraites tous les 10 à 15 ans.",
-     "media": "LCP",
-     "url": "https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751"
-    }
-   ],
-   "accompagnement": [
-    {
-     "id": "retailleau-29-3",
-     "texte": "Exonérer de cotisations retraite et chômage ceux qui ont tous leurs trimestres avant l'âge légal, pour les inciter à rester en emploi."
-    },
-    {
-     "id": "retailleau-29-1",
-     "texte": "Exonérer de cotisations et d'impôt les heures au-delà de 1 623 heures par an."
-    },
-    {
-     "id": "retailleau-31-1",
-     "texte": "Baisser l'impôt sur les sociétés et les impôts de production."
-    }
-   ]
-  },
-  "concret": [
-   "Aujourd'hui, l'âge légal monte vers 64 ans (réforme de 2023) et le taux plein automatique est à 67 ans.",
-   "Projet Retailleau (sept. 2026) : départ possible dès 63 ans avec une décote de 7 % par année manquante avant 65 ans, taux plein automatique à 65 ans.",
-   "Capitalisation : une cotisation d'environ 1 % du salaire brut, partagée entre salarié et employeur, sur un compte individuel géré par les partenaires sociaux.",
-   "Le pilier par capitalisation ne concernerait pas les retraités actuels : « ce n'est pas pour aujourd'hui », selon le candidat."
-  ],
-  "eco": {
-   "chiffre": "≈ 40 Md€ d'économies sur 5 ans (LR)",
-   "cout": "Le pilier par capitalisation mobiliserait environ 6 Md€ par an de cotisations.",
-   "financement": "Cotisation de 1 % du brut (0,5 % salarié, 0,5 % employeur), financée en partie par des baisses d'autres cotisations ; suppression du forfait social sur l'épargne salariale.",
-   "rapporte": "40 Md€ d'économies cumulées sur cinq ans, selon le candidat.",
-   "sources": [
-    {
-     "media": "LCP",
-     "url": "https://lcp.fr/index%2Ephp/actualites/retraites-bruno-retailleau-veut-un-age-minimal-de-depart-a-63-ans-et-un-taux-plein-a-65"
-    },
-    {
-     "media": "Public Sénat",
-     "url": "https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites"
-    },
-    {
-     "media": "24matins",
-     "url": "https://www.24matins.fr/retraites-le-pari-de-retailleau-entre-decote-et-taux-plein-1423746"
-    }
-   ]
-  },
-  "similaires": [
-   {
-    "camp": "Renaissance (Gabriel Attal)",
-    "prop": "Supprimer l'âge légal et ajouter une dose de capitalisation."
-   },
-   {
-    "camp": "PS (François Hollande)",
-    "prop": "Âge légal à 63 ans, durée de cotisation liée à l'espérance de vie et part de capitalisation."
-   },
-   {
-    "camp": "PS (Philippe Brun)",
-    "prop": "Forte dose de capitalisation publique, gérée par les syndicats."
-   },
-   {
-    "camp": "Horizons (Édouard Philippe)",
-    "prop": "Maintien d'un âge légal et réforme « responsable »."
-   }
-  ],
-  "critiques": [
-   {
-    "camp": "Analyse de presse",
-    "qui": "Parlons Politique",
-    "texte": "La capitalisation profiterait surtout aux actifs capables d'épargner et exposerait davantage les pensions aux performances des placements.",
-    "media": "Parlons Politique",
-    "url": "https://www.parlons-politique.fr/actualite-nationale/retraites-ce-que-les-choix-des-candidats-changeraient-concretement-pour-lage-de-depart-et-le-montant-des-pensions_28210/"
-   },
-   {
-    "camp": "Libéraux",
-    "qui": "Institut économique Molinari",
-    "texte": "Il juge le projet sérieux mais estime le volet capitalisation sous-dimensionné.",
-    "media": "24matins (citant Le Point)",
-    "url": "https://www.24matins.fr/retraites-le-pari-de-retailleau-entre-decote-et-taux-plein-1423746"
-   }
-  ],
-  "reponses": [
-   {
-    "qui": "Entourage de Bruno Retailleau",
-    "texte": "Il présente une réforme « exigeante, responsable », qui tient compte des carrières longues et des carrières hachées.",
-    "media": "LCP",
-    "url": "https://lcp.fr/index%2Ephp/actualites/retraites-bruno-retailleau-veut-un-age-minimal-de-depart-a-63-ans-et-un-taux-plein-a-65"
-   }
-  ],
-  "tensions": [
-   "Le projet ne « garde » pas exactement la réforme de 2023 : il abaisse l'âge minimal à 63 ans mais avec une décote, et avance le taux plein de 67 à 65 ans.",
-   "L'âge du taux plein suivrait l'espérance de vie, sans modalités précises.",
-   "Pendant la transition, les actifs devraient financer à la fois les pensions actuelles et leur propre épargne.",
-   "La pénibilité dépend de consultations futures avec les partenaires sociaux."
-  ],
-  "monde": [
-   {
-    "pays": "Suède et Danemark",
-    "texte": "L'épargne retraite y atteint 116 % et 206 % du PIB, contre 13 % en France, selon l'Institut Molinari.",
-    "media": "24matins",
-    "url": "https://www.24matins.fr/retraites-le-pari-de-retailleau-entre-decote-et-taux-plein-1423746"
-   }
-  ],
-  "maj": "13 nov. 2026",
-  "genere": "cowork"
- },
  "retailleau-27-3": {
   "statut": "documente",
   "resume": "Refuser la régularisation des travailleurs sans papiers : fermeté et refus de « l'appel d'air » pour Bruno Retailleau, pénurie de main-d'œuvre pour certains employeurs et la gauche.",
@@ -9656,117 +9176,6 @@
   "maj": "13 nov. 2026",
   "genere": "cowork"
  },
- "bertrand-72-1": {
-  "statut": "documente",
-  "resume": "Bertrand veut passer par le peuple pour changer la Constitution sur l'immigration, le terrorisme et la laïcité ; les juristes rappellent que la procédure est longue et exige l'accord du Sénat.",
-  "logique": {
-   "texte": "Xavier Bertrand estime que certaines règles sur l'immigration ne peuvent pas changer sans toucher à la Constitution. Il veut donc demander directement l'avis des Français par référendum. Le but principal est que le Parlement puisse voter chaque année des quotas d'immigration. Le référendum doit donner une légitimité forte à ces choix, face aux juges et au droit européen. Il l'inscrit dans le cadre de la Ve République, sans changer de régime.",
-   "arguments": [
-    {
-     "texte": "Réviser la Constitution par référendum pour que chaque année « le Parlement fixe des quotas d'immigration » (promesse de 2021).",
-     "media": "Europe 1",
-     "url": "https://www.europe1.fr/politique/xavier-bertrand-devoile-ses-propositions-pour-reprendre-le-controle-de-limmigration-4075260"
-    },
-    {
-     "texte": "La laïcité « à la française » ferait partie d'un examen de « passeport républicain » exigé pour le regroupement familial.",
-     "media": "Europe 1",
-     "url": "https://www.europe1.fr/politique/xavier-bertrand-devoile-ses-propositions-pour-reprendre-le-controle-de-limmigration-4075260"
-    },
-    {
-     "texte": "Sur le terrorisme, il veut que les auteurs d'attentats ne soient plus libérables avant 50 ans, au lieu de 30 ans aujourd'hui.",
-     "media": "Votons 2027 (d'après nousfrance.fr)",
-     "url": "https://votons-2027.fr/candidats/bertrand/programme"
-    }
-   ],
-   "accompagnement": [
-    {
-     "id": "bertrand-69-1",
-     "texte": "Fixer des quotas migratoires votés chaque année par le Parlement, après la révision constitutionnelle."
-    },
-    {
-     "id": "bertrand-69-2",
-     "texte": "Mettre fin aux régularisations et durcir le regroupement familial."
-    },
-    {
-     "id": "bertrand-70-1",
-     "texte": "Rétablir les peines planchers et supprimer l'excuse de minorité pour les récidivistes."
-    }
-   ]
-  },
-  "concret": [
-   "Une révision de la Constitution (article 89) doit d'abord être votée dans les mêmes termes par l'Assemblée et le Sénat, puis approuvée par référendum ou par le Congrès aux 3/5.",
-   "L'article 11 ne permet pas un référendum direct sur l'immigration ou la nationalité : il est limité aux pouvoirs publics, aux réformes économiques et sociales et aux traités.",
-   "Bertrand avait déjà porté l'idée en 2021 ; en 2023, une proposition LR proche a été retirée faute de majorité."
-  ],
-  "eco": {
-   "chiffre": "Non chiffré",
-   "cout": "Coût d'organisation d'un référendum, non chiffré par le candidat.",
-   "financement": "Non précisé.",
-   "rapporte": "Non applicable.",
-   "sources": [
-    {
-     "media": "France-Vote",
-     "url": "https://www.france-vote.fr/candidats/xavier-bertrand"
-    }
-   ]
-  },
-  "similaires": [
-   {
-    "camp": "LR (Bruno Retailleau)",
-    "prop": "Référendum sur l'immigration et primauté du droit national."
-   },
-   {
-    "camp": "RN (Marine Le Pen)",
-    "prop": "Référendum sur l'immigration (projet de 2021-2022)."
-   }
-  ],
-  "critiques": [
-   {
-    "camp": "Experts (droit constitutionnel)",
-    "qui": "Marie-Anne Cohendet, professeure de droit constitutionnel à Paris 1",
-    "texte": "Passer par l'article 11 pour réviser la Constitution serait selon elle « une violation de la Constitution », avec un risque pour les droits de l'homme.",
-    "media": "Public Sénat",
-    "url": "https://www.publicsenat.fr/actualites/politique/referendum-sur-limmigration-primaute-du-droit-national-le-projet-de-bruno-retailleau-est-il-faisable"
-   },
-   {
-    "camp": "Experts (droit public)",
-    "qui": "Benjamin Morel, maître de conférences à Paris-Panthéon-Assas",
-    "texte": "La voie de l'article 89 dépend des majorités : « chaque groupe politique risque de poser ses conditions et ses vétos ».",
-    "media": "Public Sénat",
-    "url": "https://www.publicsenat.fr/actualites/politique/referendum-sur-limmigration-primaute-du-droit-national-le-projet-de-bruno-retailleau-est-il-faisable"
-   },
-   {
-    "camp": "Experts (droit public)",
-    "qui": "Mathieu Carpentier, professeur de droit public à Toulouse Capitole",
-    "texte": "Une primauté générale du droit national poserait de sérieux problèmes avec les partenaires européens, jusqu'à la question d'une sortie de l'UE.",
-    "media": "Public Sénat",
-    "url": "https://www.publicsenat.fr/actualites/politique/referendum-sur-limmigration-primaute-du-droit-national-le-projet-de-bruno-retailleau-est-il-faisable"
-   },
-   {
-    "camp": "Experts (droit constitutionnel)",
-    "qui": "Dominique Rousseau, professeur à Paris 1",
-    "texte": "À propos d'un projet similaire du RN, il jugeait que l'immigration touche aux libertés et ne peut pas passer par l'article 11.",
-    "media": "Public Sénat (2021)",
-    "url": "https://www.publicsenat.fr/actualites/politique/immigration-le-referendum-voulu-par-marine-le-pen-est-il-constitutionnel-190598"
-   }
-  ],
-  "reponses": [
-   {
-    "qui": "Didier Maus, président de l'Association française de droit constitutionnel",
-    "texte": "Il rappelle que l'article 11 a été admis pour des réformes législatives, mais pas pour réviser la Constitution : la voie de l'article 89 reste ouverte.",
-    "media": "Public Sénat (2021)",
-    "url": "https://www.publicsenat.fr/actualites/politique/immigration-le-referendum-voulu-par-marine-le-pen-est-il-constitutionnel-190598"
-   }
-  ],
-  "tensions": [
-   "Le texte exact soumis au vote n'est pas connu, notamment sur le terrorisme et la laïcité.",
-   "Sans accord du Sénat et de l'Assemblée sur un même texte, le référendum de l'article 89 est impossible.",
-   "Le lien avec le droit européen et la CEDH n'est pas précisé."
-  ],
-  "monde": [],
-  "maj": "13 nov. 2026",
-  "genere": "cowork"
- },
  "bertrand-73-1": {
   "statut": "documente",
   "resume": "Bertrand veut une école plus autonome, libre d'imposer l'uniforme, et plus tournée vers l'apprentissage ; le coût de la tenue et le prix de l'apprentissage font débat.",
@@ -10811,124 +10220,6 @@
   "maj": "13 nov. 2026",
   "genere": "cowork"
  },
- "philippot-137-1": {
-  "statut": "documente",
-  "resume": "Philippot veut une forte hausse du Smic (+25 % selon une synthèse de son programme) : soutien au pouvoir d'achat pour lui, risque pour l'emploi et les petites entreprises selon ses critiques.",
-  "logique": {
-   "texte": "Pour Florian Philippot, l'État doit reprendre la main sur les salaires : il veut augmenter fortement le Smic et imposer des hausses de salaires. Cette mesure s'inscrit dans un projet souverainiste : sortir de l'UE et de l'euro, protéger l'industrie par des droits de douane et rompre avec les accords de libre-échange. Dans sa logique, une économie moins exposée à la concurrence mondiale peut payer de meilleurs salaires. Il compte sur les économies liées au Frexit et sur un financement public par la Banque de France pour retrouver des marges. Le montant précis et le calendrier ne sont pas encore fixés, son programme 2027 n'étant pas arrêté.",
-   "arguments": [
-    {
-     "texte": "Le programme affirme : « L'État doit augmenter fortement le SMIC et imposer des hausses de salaires. » Une synthèse thématique évoque une hausse de 25 %.",
-     "media": "France-Vote (fiche candidat)",
-     "url": "https://www.france-vote.fr/candidats/florian-philippot"
-    },
-    {
-     "texte": "Selon Les Patriotes, la sortie de l'UE permettrait d'économiser 20 milliards d'euros par an, des marges que le parti veut réutiliser en France.",
-     "media": "Votons-2027 (d'après le programme des Patriotes)",
-     "url": "https://votons-2027.fr/candidats/philippot/programme/economie"
-    },
-    {
-     "texte": "Le programme prévoit un « protectionnisme intelligent qui protège nos industries » et la fin des accords de libre-échange, pour limiter la concurrence jugée déloyale sur les salaires.",
-     "media": "Votons-2027 (d'après le programme des Patriotes)",
-     "url": "https://votons-2027.fr/candidats/philippot/programme/economie"
-    }
-   ],
-   "accompagnement": [
-    {
-     "id": "philippot-138-1",
-     "texte": "Protectionnisme : droits de douane et préférence nationale dans la commande publique, pour protéger l'emploi industriel."
-    },
-    {
-     "id": "philippot-135-1",
-     "texte": "Sortie de l'UE, de l'euro et de l'OTAN, présentée comme une source d'économies et de souveraineté économique."
-    },
-    {
-     "id": "philippot-136-1",
-     "texte": "Abrogation de la réforme des retraites de 2023, autre mesure de pouvoir d'achat pour les salariés."
-    }
-   ]
-  },
-  "concret": [
-   "Le Smic net passera à environ 1 502 € par mois au 1er décembre 2026, après un coup de pouce de 0,6 % accordé par le gouvernement Lecornu.",
-   "Une hausse de 25 % porterait le Smic net autour de 1 875 € par mois.",
-   "Aujourd'hui, le Smic est revalorisé chaque année selon l'inflation ; les coups de pouce gouvernementaux sont rares (le dernier avant 2026 date de 2012).",
-   "Le programme de Philippot ne précise ni le montant exact, ni le calendrier, ni l'éventuelle aide aux petites entreprises."
-  ],
-  "eco": {
-   "chiffre": "Non chiffré",
-   "cout": "Non chiffré par le candidat. Pour comparaison, l'iFRAP estimait qu'un Smic brut relevé de 15 % (version NFP 2024 à 1 600 € net) augmenterait le coût du travail de 36,5 Md€ et les allègements de cotisations de 78 à 110,5 Md€.",
-   "financement": "Supporté d'abord par les employeurs ; le candidat mise sur les économies du Frexit (20 Md€/an selon lui) et un financement par la Banque de France, sans lien direct établi avec le Smic.",
-   "rapporte": "Hausse de la consommation et des cotisations sociales selon les partisans d'une hausse du Smic ; l'iFRAP chiffre à environ 138 000 les emplois créés par la demande, contre 374 000 perdus par le coût du travail.",
-   "sources": [
-    {
-     "media": "iFRAP",
-     "url": "https://www.ifrap.org/emploi-et-politiques-sociales/laugmentation-du-smic-1-600-euros-detruirait-240-000-emplois"
-    },
-    {
-     "media": "Votons-2027",
-     "url": "https://votons-2027.fr/candidats/philippot/programme/economie"
-    },
-    {
-     "media": "France-Vote",
-     "url": "https://www.france-vote.fr/candidats/florian-philippot"
-    }
-   ]
-  },
-  "similaires": [
-   {
-    "camp": "LFI / NFP",
-    "prop": "Smic à 1 600 € net (2024), puis hausse de 200 € réclamée en 2026 avec le PS"
-   },
-   {
-    "camp": "Syndicats",
-    "prop": "CFDT +100 €, CGT environ +150 € en novembre 2026"
-   },
-   {
-    "camp": "Gouvernement Lecornu",
-    "prop": "Coup de pouce de 0,6 % au 1er décembre 2026"
-   }
-  ],
-  "critiques": [
-   {
-    "camp": "Think tank libéral",
-    "qui": "iFRAP",
-    "texte": "Sur une hausse comparable (Smic à 1 600 € net du NFP, +15 %), l'iFRAP estime qu'environ 240 000 emplois seraient détruits et que 9 500 à 70 000 entreprises pourraient disparaître en un an. Elle reconnaît qu'il s'agit d'ordres de grandeur à court terme.",
-    "media": "iFRAP",
-    "url": "https://www.ifrap.org/emploi-et-politiques-sociales/laugmentation-du-smic-1-600-euros-detruirait-240-000-emplois"
-   },
-   {
-    "camp": "Patronat",
-    "qui": "Medef",
-    "texte": "Pour le Medef, un Smic à 1 600 € gèlerait des millions de projets d'embauche et une hausse de 15 % pousserait des milliers de PME à la faillite (critique visant la version NFP).",
-    "media": "Politis",
-    "url": "https://www.politis.fr/articles/2024/07/la-hausse-du-smic-reduirait-les-couts-salariaux/"
-   },
-   {
-    "camp": "Droite (LR)",
-    "qui": "Bruno Retailleau, président de LR",
-    "texte": "Il met en garde contre une hausse du Smic qui pourrait mener des entreprises à la faillite.",
-    "media": "DH (dépêche AFP)",
-    "url": "https://www.dhnet.be/dernieres-depeches/2026/11/09/sans-latitude-lecornu-tente-de-repondre-a-la-colere-sociale-KWCY3XBQXBFR3JX7E55UFVXLVQ/"
-   }
-  ],
-  "reponses": [
-   {
-    "qui": "Thomas Coutrot, économiste (chronique), s'appuyant sur Pierre Concialdi (Ires)",
-    "texte": "À cause du mode de calcul des exonérations de cotisations, une hausse du Smic pèserait moins que prévu sur les entreprises : moins de 3 % de coût salarial en plus pour une PME type. Argument avancé pour la version NFP, pas par Philippot.",
-    "media": "Politis",
-    "url": "https://www.politis.fr/articles/2024/07/la-hausse-du-smic-reduirait-les-couts-salariaux/"
-   }
-  ],
-  "tensions": [
-   "Le montant exact n'est pas arrêté : « fortement » dans le programme, +25 % dans une synthèse.",
-   "Une hausse forte augmente aussi le coût des allègements de cotisations pour l'État, alors que le candidat promet de ne pas augmenter les impôts.",
-   "Le programme ne dit pas comment les TPE et PME seraient aidées pour absorber la hausse.",
-   "Les chiffrages disponibles portent sur la version NFP 2024 (+15 %), moins forte que +25 %."
-  ],
-  "monde": [],
-  "maj": "13 nov. 2026",
-  "genere": "cowork"
- },
  "philippot-139-1": {
   "statut": "documente",
   "resume": "Philippot veut des peines minimales automatiques pour les récidivistes, comme entre 2007 et 2014 : gage de crédibilité de la sanction pour lui, mesure sans effet prouvé sur la récidive et qui remplit les prisons pour ses critiques.",
@@ -11204,73 +10495,6 @@
     "url": "https://www.senat.fr/lc/lc110/lc1100.html"
    }
   ],
-  "maj": "13 nov. 2026",
-  "genere": "cowork"
- },
- "branco-154-1": {
-  "statut": "peu_documente",
-  "resume": "Mesure peu débattue publiquement à ce jour : Branco veut fondre mutuelles et complémentaires dans une Sécurité sociale unique et créer des médecins généralistes fonctionnaires.",
-  "logique": {
-   "texte": "Juan Branco veut sortir la santé de la logique marchande. Il propose d'absorber toutes les complémentaires santé dans un système unique de « sécurité sociale intégrale », avec un reste à charge plafonné selon le revenu et le patrimoine. Pour lutter contre les déserts médicaux, il veut créer un corps de médecins généralistes d'État, salariés et organisés autour de centres de santé départementaux. Le projet s'inscrit dans une refonte plus large : fin de la tarification à l'acte, industrie pharmaceutique publique et surtaxation des cliniques privées.",
-   "arguments": [
-    {
-     "texte": "Le programme prévoit l'« abolition des complémentaires santé et mutuelles publiques et privées » dans un système unique.",
-     "media": "Votons 2027 (reprise du programme des Ruches)",
-     "url": "https://votons-2027.fr/candidats/branco/programme/sante"
-    },
-    {
-     "texte": "Un reste à charge annuel plafonné selon le revenu et le patrimoine, en fusionnant CSS, ALD et 100 % Santé.",
-     "media": "Votons 2027 (reprise du programme des Ruches)",
-     "url": "https://votons-2027.fr/candidats/branco/programme/sante"
-    },
-    {
-     "texte": "Un plan d'urgence contre les déserts médicaux, piloté par des centres de santé départementaux, avec une régulation de l'installation.",
-     "media": "Votons 2027 (reprise du programme des Ruches)",
-     "url": "https://votons-2027.fr/candidats/branco/programme/sante"
-    }
-   ],
-   "accompagnement": [
-    {
-     "id": "branco-153-1",
-     "texte": "Rétablir l'ISF et taxer très lourdement les héritages au-delà de 100 millions d'euros."
-    },
-    {
-     "id": "branco-158-1",
-     "texte": "Rendre le RSA inconditionnel et départementaliser le Smic."
-    }
-   ]
-  },
-  "concret": [
-   "Aujourd'hui, l'Assurance maladie rembourse une partie des soins ; les mutuelles et assurances complémentaires couvrent une partie du reste.",
-   "La mesure supprimerait les complémentaires publiques et privées au profit d'une Sécurité sociale unique.",
-   "Elle créerait un corps de médecins généralistes et ambulatoires d'État, ainsi qu'un corps de médecine ambulatoire (infirmiers, aides à domicile) dans la fonction publique hospitalière.",
-   "Le programme prévoit aussi la fin de la tarification à l'acte et le remboursement intégral des consultations chez le psychologue."
-  ],
-  "eco": {
-   "chiffre": "Non chiffré",
-   "cout": "Aucun chiffrage publié par le candidat.",
-   "financement": "Non précisé ; le programme mentionne seulement une surtaxation des cliniques privées.",
-   "rapporte": "Non chiffré.",
-   "sources": [
-    {
-     "media": "Votons 2027",
-     "url": "https://votons-2027.fr/candidats/branco/programme/sante"
-    },
-    {
-     "media": "France Vote",
-     "url": "https://www.france-vote.fr/candidats/juan-branco"
-    }
-   ]
-  },
-  "similaires": [],
-  "critiques": [],
-  "reponses": [],
-  "tensions": [
-   "Le transfert des dépenses des complémentaires vers la Sécurité sociale n'est pas chiffré, ni son mode de financement.",
-   "Le devenir des salariés des mutuelles et assurances n'est pas précisé.",
-   "Le passage au salariat des médecins généralistes libéraux pose la question de leur adhésion et du calendrier."
-  ],
-  "monde": [],
   "maj": "13 nov. 2026",
   "genere": "cowork"
  },
@@ -11715,117 +10939,6 @@
   "maj": "13 nov. 2026",
   "genere": "cowork"
  },
- "tondelier-89-1": {
-  "statut": "documente",
-  "resume": "Marine Tondelier veut fermer progressivement les réacteurs en une vingtaine d'années au profit des renouvelables ; les analyses de la version Jadot 2022 pointent un surcoût de plusieurs milliards par an et des risques sur la sécurité d'approvisionnement.",
-  "logique": {
-   "texte": "Les Écologistes jugent le nouveau nucléaire trop cher et trop lent pour répondre à l'urgence climatique. Ils citent les retards des EPR en France, au Royaume-Uni et en Finlande. Ils contestent l'idée d'indépendance énergétique, car l'uranium est importé. Ils veulent donc miser sur des renouvelables plus rapides à installer, sur la sobriété et l'efficacité énergétique. La sortie serait progressive, avec reconversion des salariés.",
-   "arguments": [
-    {
-     "texte": "Flamanville : 12 ans de retard et 15,8 Md€ de surcoût ; « L'expérience EPR est un échec tant sur les coûts que les délais ».",
-     "media": "Les Écologistes (cahier d'acteur)",
-     "url": "https://energie.eelv.fr/files/2024/12/Les_Ecologistes_SNBC-PPE_cahier_dacteur-2.pdf"
-    },
-    {
-     "texte": "Le nucléaire ne peut pas jouer de rôle significatif dans la transition des 20 prochaines années ; le combustible dépend de puissances étrangères.",
-     "media": "Les Écologistes (cahier d'acteur)",
-     "url": "https://energie.eelv.fr/files/2024/12/Les_Ecologistes_SNBC-PPE_cahier_dacteur-2.pdf"
-    },
-    {
-     "texte": "Objectifs : +50 % de solaire installé d'ici 2030 et doublement de l'éolien, avec reconversion des salariés du nucléaire et tarifs sociaux.",
-     "media": "ÉlyséeScope",
-     "url": "https://www.elyseescope.com/le-radar/marine-tondelier-le-programme-de-sortie-progressive-du-nucleaire"
-    }
-   ],
-   "accompagnement": [
-    {
-     "id": "tondelier-85-1",
-     "texte": "Taxe Zucman et ISF « vert » pour financer la transition."
-    },
-    {
-     "id": "tondelier-92-1",
-     "texte": "Europe fédérale avec budget commun."
-    }
-   ]
-  },
-  "concret": [
-   "Le nucléaire fournit l'essentiel de l'électricité française (environ 400 TWh selon l'Institut Montaigne).",
-   "L'État prévoit aujourd'hui six nouveaux EPR2, estimés à 67,4 Md€ par EDF.",
-   "Le scénario RTE le plus proche est « M0 » : plus de nucléaire en 2050.",
-   "L'objectif de neutralité carbone en 2040 avance de dix ans l'objectif officiel de 2050."
-  ],
-  "eco": {
-   "chiffre": "≈ 2 à 4 Md€ / an puis ≈ 19 Md€ / an en 2050 (version 2022)",
-   "cout": "Pour la sortie proposée par Yannick Jadot en 2022 : surcoût de 2 à 4 Md€ par an sur un quinquennat, puis environ 19 Md€ par an vers 2050 (flexibilité et réseaux), plus des indemnités à EDF.",
-   "financement": "Non détaillé ; investissements massifs dans l'efficacité énergétique annoncés sans montant.",
-   "rapporte": "Économies sur les EPR2 non construits (67,4 Md€ estimés par EDF) et sur la prolongation des réacteurs.",
-   "sources": [
-    {
-     "media": "Institut Montaigne",
-     "url": "https://www.institutmontaigne.org/presidentielle-2022/yannick-jadot/sortir-de-lenergie-nucleaire-en-vingt-ans"
-    },
-    {
-     "media": "Les Écologistes",
-     "url": "https://energie.eelv.fr/files/2024/12/Les_Ecologistes_SNBC-PPE_cahier_dacteur-2.pdf"
-    }
-   ]
-  },
-  "similaires": [
-   {
-    "camp": "Les Verts (Jadot, 2022)",
-    "prop": "Sortir du nucléaire en vingt ans"
-   },
-   {
-    "camp": "LFI (Mélenchon)",
-    "prop": "Sortie du nucléaire, abandon des EPR"
-   }
-  ],
-  "critiques": [
-   {
-    "camp": "Think tank libéral",
-    "qui": "Institut Montaigne (analyse de la proposition Jadot 2022)",
-    "texte": "Rythme de sortie jugé peu pertinent économiquement : les centrales existantes restent compétitives (30 à 40 €/MWh). Un mix 100 % renouvelable suppose une rupture alors que les EnR sont déjà en retard ; sinon, plus d'importations ou de centrales thermiques.",
-    "media": "Institut Montaigne",
-    "url": "https://www.institutmontaigne.org/presidentielle-2022/yannick-jadot/sortir-de-lenergie-nucleaire-en-vingt-ans"
-   },
-   {
-    "camp": "Filière nucléaire",
-    "qui": "Gifen, cité par l'Institut Montaigne",
-    "texte": "220 000 emplois liés au nucléaire en France ; la fermeture de Fessenheim a touché environ 2 000 emplois.",
-    "media": "Institut Montaigne",
-    "url": "https://www.institutmontaigne.org/presidentielle-2022/yannick-jadot/sortir-de-lenergie-nucleaire-en-vingt-ans"
-   }
-  ],
-  "reponses": [
-   {
-    "qui": "Équipe de Yannick Jadot (2022)",
-    "texte": "Parlait de « non-prolongements » plutôt que de fermetures anticipées, contestant les indemnités à EDF.",
-    "media": "Institut Montaigne",
-    "url": "https://www.institutmontaigne.org/presidentielle-2022/yannick-jadot/sortir-de-lenergie-nucleaire-en-vingt-ans"
-   }
-  ],
-  "tensions": [
-   "Comment atteindre la neutralité carbone en 2040 tout en retirant une électricité déjà bas carbone ?",
-   "Le calendrier de fermeture réacteur par réacteur n'est pas publié.",
-   "La sécurité d'approvisionnement dépend du rythme des renouvelables, du stockage et des réseaux."
-  ],
-  "monde": [
-   {
-    "pays": "Allemagne",
-    "texte": "Fermeture de ses 17 réacteurs d'ici 2022 ; une étude de Berkeley associe les premières fermetures à +15 % de production thermique et +37 % d'importations.",
-    "media": "Institut Montaigne",
-    "url": "https://www.institutmontaigne.org/presidentielle-2022/yannick-jadot/sortir-de-lenergie-nucleaire-en-vingt-ans"
-   },
-   {
-    "pays": "Belgique, Suède, Pays-Bas",
-    "texte": "Ont revu, à des degrés divers, leur sortie du nucléaire.",
-    "media": "Institut Montaigne",
-    "url": "https://www.institutmontaigne.org/presidentielle-2022/yannick-jadot/sortir-de-lenergie-nucleaire-en-vingt-ans"
-   }
-  ],
-  "maj": "13 nov. 2026",
-  "genere": "cowork"
- },
  "tondelier-88-1": {
   "statut": "documente",
   "resume": "Les Écologistes veulent les 32 heures payées 35 dans les métiers pénibles ou de nuit ; les libéraux craignent un coût élevé pour les entreprises et l'État.",
@@ -12074,105 +11187,6 @@
     "url": "https://www.ifrap.org/etat-et-collectivites/regularisation-des-travailleurs-illegaux-dans-les-metiers-en-tension-faut-il-sinspirer-de-la-methode-allemande"
    }
   ],
-  "maj": "13 nov. 2026",
-  "genere": "cowork"
- },
- "tondelier-91-1": {
-  "statut": "documente",
-  "resume": "Les Écologistes veulent remplacer la Ve République par une nouvelle Constitution écrite par une constituante, avec une Assemblée élue à la proportionnelle intégrale ; des juristes et une partie de la gauche craignent l'instabilité.",
-  "logique": {
-   "texte": "Pour Les Écologistes, la Ve République concentre trop de pouvoir dans les mains du président. Ils veulent mettre fin au « présidentialisme » et rendre le pouvoir au Parlement et aux citoyens. Une assemblée constituante écrirait une nouvelle Constitution, la « Première République écologique et citoyenne ». La proportionnelle intégrale ferait que chaque voix compte et que l'Assemblée ressemble au pays. Le projet prévoit aussi la fin du 49.3, plus de référendums d'initiative citoyenne et l'indépendance de la justice gravée dans la Constitution.",
-   "arguments": [
-    {
-     "texte": "Le parti veut « sacraliser l'indépendance de la justice » face à un État de droit jugé « attaqué de toute part ».",
-     "media": "La Gazette France (AFP)",
-     "url": "https://www.lagazettefrance.fr/article/2027-les-ecologistes-veulent-instaurer-la-premiere-republique-ecologique-et-citoyenne"
-    },
-    {
-     "texte": "Le programme 2027 est présenté comme issu de dix mois de travail et de « 50.000 propositions individuelles ».",
-     "media": "La Gazette France (AFP)",
-     "url": "https://www.lagazettefrance.fr/article/2027-les-ecologistes-veulent-instaurer-la-premiere-republique-ecologique-et-citoyenne"
-    },
-    {
-     "texte": "Dans un sondage Odoxa de décembre 2024, 56 % des Français se disent favorables à une VIe République et 74 % à la proportionnelle aux législatives.",
-     "media": "Public Sénat",
-     "url": "https://www.publicsenat.fr/actualites/politique/sondage-56-des-francais-veulent-mettre-fin-a-la-ve-republique"
-    },
-    {
-     "texte": "Le programme prévoit la suppression du 49.3 et un soutien au référendum d'initiative citoyenne.",
-     "media": "France Vote",
-     "url": "https://www.france-vote.fr/candidats/marine-tondelier"
-    }
-   ],
-   "accompagnement": [
-    {
-     "id": "tondelier-92-1",
-     "texte": "Aller vers une Europe fédérale avec budget et défense communs."
-    },
-    {
-     "id": "tondelier-94-1",
-     "texte": "Supprimer le LBD, dissoudre la Brav-M et créer une autorité indépendante de contrôle de la police."
-    }
-   ]
-  },
-  "concret": [
-   "Aujourd'hui, les députés sont élus au scrutin majoritaire à deux tours dans 577 circonscriptions.",
-   "La France a déjà voté à la proportionnelle intégrale une fois, aux législatives de 1986, avant de revenir au scrutin majoritaire.",
-   "Une assemblée constituante élue écrirait une nouvelle Constitution, qui serait ensuite soumise aux Français.",
-   "Le projet est proche de la VIe République défendue par La France insoumise."
-  ],
-  "eco": {
-   "chiffre": "Non chiffré",
-   "cout": "Pas de coût budgétaire significatif identifié, hors organisation de l'élection d'une constituante.",
-   "financement": "Sans objet.",
-   "rapporte": "Sans objet.",
-   "sources": [
-    {
-     "media": "France Vote",
-     "url": "https://www.france-vote.fr/candidats/marine-tondelier"
-    }
-   ]
-  },
-  "similaires": [
-   {
-    "camp": "La France insoumise",
-    "prop": "VIe République par une assemblée constituante"
-   },
-   {
-    "camp": "MoDem (François Bayrou)",
-    "prop": "Introduction de la proportionnelle aux législatives"
-   }
-  ],
-  "critiques": [
-   {
-    "camp": "Expert (juriste)",
-    "qui": "Anne-Charlène Bezzina, constitutionnaliste, maîtresse de conférences à l'université de Rouen et à Sciences Po",
-    "texte": "La proportionnelle intégrale tend à « sur-représenter les plus petites formations politiques », complique la formation de majorités stables et peut ralentir le vote des lois et des budgets.",
-    "media": "Le Club des Juristes",
-    "url": "https://www.leclubdesjuristes.com/politique/proportionnelle-oser-la-dose-5962/"
-   },
-   {
-    "camp": "Gauche",
-    "qui": "Pierre Jacquemain, éditorialiste à Politis",
-    "texte": "Seule, la proportionnelle risque de fragmenter le pouvoir, de donner un poids inédit au RN et de produire une démocratie paralysée ; elle doit aller avec un nouveau pacte démocratique plus large.",
-    "media": "Politis",
-    "url": "https://www.politis.fr/articles/2025/10/parti-pris-la-solution-proportionnelle/"
-   }
-  ],
-  "reponses": [
-   {
-    "qui": "Anne-Charlène Bezzina, constitutionnaliste",
-    "texte": "Elle note aussi que la proportionnelle représente plus fidèlement chaque voix et que de grandes lois ont été votées par des majorités fragmentées.",
-    "media": "Le Club des Juristes",
-    "url": "https://www.leclubdesjuristes.com/politique/proportionnelle-oser-la-dose-5962/"
-   }
-  ],
-  "tensions": [
-   "Changer de Constitution suppose de passer par la procédure de révision actuelle (article 89) ou par un référendum, ce qui demande des majorités larges.",
-   "Le mode de calcul de la proportionnelle (national ou régional, seuil) n'est pas précisé.",
-   "En 2025, le plan des Écologistes évoquait plutôt une convention citoyenne sur la VIe République que l'élection d'une constituante."
-  ],
-  "monde": [],
   "maj": "13 nov. 2026",
   "genere": "cowork"
  },
@@ -12555,101 +11569,6 @@
    "LO juge que l'État actuel ne peut pas mener cette expropriation, car il a été bâti pour protéger la grande bourgeoisie : le programme ne précise pas le cadre juridique de la mesure.",
    "LO dit elle-même que ce programme doit s'imposer par les luttes sociales, pas seulement par l'élection.",
    "Les effets sur l'épargne, les petits actionnaires et les investisseurs étrangers ne sont pas abordés."
-  ],
-  "monde": [],
-  "maj": "13 nov. 2026",
-  "genere": "cowork"
- },
- "arthaud-127-1": {
-  "statut": "documente",
-  "resume": "Lutte ouvrière veut des embauches massives à l'hôpital et une Sécurité sociale qui rembourse tout ; l'idée d'un 100 % Sécu divise sur son coût et la place des mutuelles.",
-  "logique": {
-   "texte": "Pour Lutte ouvrière, l'hôpital public souffre d'un manque chronique de personnel. Le parti juge qu'il faut créer tout de suite des centaines de milliers d'emplois dans les services publics. Il veut aussi que la Sécurité sociale rembourse intégralement les soins, alors que les gouvernements cherchent à rembourser moins. L'argent doit venir des profits des grandes entreprises et du budget militaire, et non des salariés.",
-   "arguments": [
-    {
-     "texte": "LO dénonce des « travailleurs des hôpitaux ou de l’Éducation nationale en sous-effectif ».",
-     "media": "Lutte ouvrière (brochure du parti, été 2026)",
-     "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf"
-    },
-    {
-     "texte": "Selon LO, les 10 milliards prévus pour le nouveau porte-avions manqueront aux hôpitaux.",
-     "media": "Lutte ouvrière (brochure du parti, été 2026)",
-     "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf"
-    },
-    {
-     "texte": "LO estime qu'il faudrait « des centaines de milliers d’emplois à créer tout de suite ».",
-     "media": "Lutte ouvrière (brochure du parti, été 2026)",
-     "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf"
-    },
-    {
-     "texte": "Le programme prévoit un remboursement intégral par la Sécurité sociale et des médecins salariés dans les zones sous-dotées.",
-     "media": "France-Vote (fiche candidate)",
-     "url": "https://www.france-vote.fr/candidats/nathalie-arthaud"
-    }
-   ],
-   "accompagnement": [
-    {
-     "id": "arthaud-125-1",
-     "texte": "Exproprier les grandes fortunes pour financer les services publics."
-    },
-    {
-     "id": "arthaud-124-1",
-     "texte": "Réduire le temps de travail sans perte de salaire, pour embaucher davantage."
-    },
-    {
-     "id": "arthaud-123-1",
-     "texte": "Aucun salaire sous 2 200 € net, y compris pour les soignants."
-    }
-   ]
-  },
-  "concret": [
-   "Aujourd'hui, une partie des soins reste à la charge des patients ou des complémentaires santé (ticket modérateur, forfait hospitalier).",
-   "En 2022, le Haut Conseil pour l'avenir de l'assurance maladie (HCAAM) a étudié un scénario de « Grande Sécu » qui rembourserait tous les soins.",
-   "Ce scénario ajouterait environ 19 milliards de dépenses publiques, compensés par la fin des cotisations aux complémentaires."
-  ],
-  "eco": {
-   "chiffre": "≈ 19 Md€ / an (remboursement intégral, hors embauches)",
-   "cout": "Environ 19 Md€ de dépenses publiques en plus pour un remboursement intégral, selon le HCAAM. Le coût des embauches à l'hôpital n'est pas chiffré.",
-   "financement": "Profits des grandes entreprises et budget militaire, selon LO.",
-   "rapporte": "Le HCAAM juge l'opération à coût constant pour les ménages, avec des économies de gestion possibles.",
-   "sources": [
-    {
-     "media": "Que Choisir",
-     "url": "https://www.quechoisir.org/actualite-couverture-des-soins-la-grande-secu-une-option-parmi-d-autres-n98431/"
-    },
-    {
-     "media": "Lutte ouvrière (brochure du parti)",
-     "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf"
-    }
-   ]
-  },
-  "similaires": [
-   {
-    "camp": "Les Écologistes (Marine Tondelier)",
-    "prop": "Rembourser 100 % des soins en remplaçant les complémentaires."
-   }
-  ],
-  "critiques": [
-   {
-    "camp": "Médecin, se disant de gauche",
-    "qui": "Dr Claude Pigement, gastroentérologue (tribune, 2021)",
-    "texte": "Il estime qu'il y a « plus à perdre qu'à gagner » avec le 100 % Sécu, qui demanderait une hausse de CSG mal acceptée et marginaliserait les complémentaires.",
-    "media": "Le Quotidien du médecin",
-    "url": "https://www.lequotidiendumedecin.fr/liberal/assurance-maladie/la-grande-secu-une-fausse-bonne-idee"
-   }
-  ],
-  "reponses": [
-   {
-    "qui": "HCAAM (rapport de 2022)",
-    "texte": "Le scénario serait à coût constant pour les ménages, car les cotisations aux complémentaires disparaîtraient, et des économies de gestion sont envisageables.",
-    "media": "Que Choisir",
-    "url": "https://www.quechoisir.org/actualite-couverture-des-soins-la-grande-secu-une-option-parmi-d-autres-n98431/"
-   }
-  ],
-  "tensions": [
-   "Les retraités perdraient la participation de leur ancien employeur à leur complémentaire.",
-   "La question des dépassements d'honoraires des médecins reste ouverte.",
-   "Le nombre d'embauches à l'hôpital n'est pas précisé."
   ],
   "monde": [],
   "maj": "13 nov. 2026",
@@ -13244,113 +12163,6 @@
   "maj": "13 nov. 2026",
   "genere": "cowork"
  },
- "lisnard-80-1": {
-  "statut": "documente",
-  "resume": "Ouvrir l'assurance maladie à la concurrence comme aux Pays-Bas : plus d'efficacité pour ses partisans, un risque de sélection des malades selon les économistes.",
-  "logique": {
-   "texte": "David Lisnard veut sortir du système mixte français, où la Sécurité sociale et les complémentaires se superposent. Sur le modèle néerlandais, chaque Français choisirait son assureur dès le premier euro, avec un panier de soins obligatoire. Les partisans de ce modèle jugent qu'il réduit les frais de gestion et améliore l'accès aux soins. La mesure va avec ses projets de baisse des dépenses publiques et de suppression des ARS.",
-   "arguments": [
-    {
-     "texte": "Selon l'iFRAP, les coûts de gestion de la santé en France atteignent 15,3 Md€ par an, soit 5 à 6 Md€ de plus que la moyenne de la zone euro et que les Pays-Bas.",
-     "media": "Fondation iFRAP",
-     "url": "https://www.ifrap.org/emploi-et-politiques-sociales/retraites-securite-sociale-allez-voir-ce-qui-se-passe-ailleurs"
-    },
-    {
-     "texte": "Toujours selon l'iFRAP, 90 % des Néerlandais sont satisfaits de leur système, classé 2e en Europe (EHCI).",
-     "media": "Fondation iFRAP",
-     "url": "https://www.ifrap.org/emploi-et-politiques-sociales/retraites-securite-sociale-allez-voir-ce-qui-se-passe-ailleurs"
-    },
-    {
-     "texte": "Lisnard propose aussi de supprimer les ARS et de confier la répartition des moyens aux préfets, aux collectivités et aux soignants.",
-     "media": "Votons 2027 (synthèse du programme)",
-     "url": "https://votons-2027.fr/candidats/lisnard/programme"
-    }
-   ],
-   "accompagnement": [
-    {
-     "id": "lisnard-75-1",
-     "texte": "Réduire les dépenses publiques de 200 milliards d'euros."
-    },
-    {
-     "id": "lisnard-77-1",
-     "texte": "Hausser le salaire net en baissant les cotisations sociales."
-    }
-   ]
-  },
-  "concret": [
-   "Aujourd'hui, l'Assurance maladie publique rembourse une partie des soins, et les complémentaires (mutuelles, assureurs) le reste.",
-   "Aux Pays-Bas, des assureurs privés en concurrence proposent un contrat de base standard et obligatoire.",
-   "Le contenu exact du panier de soins et le mode de cotisation (selon le revenu ou forfaitaire) ne sont pas précisés."
-  ],
-  "eco": {
-   "chiffre": "Non chiffré",
-   "cout": "Non chiffré.",
-   "financement": "Non précisé.",
-   "rapporte": "Les partisans attendent des économies sur les frais de gestion (5 à 6 Md€ d'écart avec les Pays-Bas selon l'iFRAP).",
-   "sources": [
-    {
-     "media": "Fondation iFRAP",
-     "url": "https://www.ifrap.org/emploi-et-politiques-sociales/retraites-securite-sociale-allez-voir-ce-qui-se-passe-ailleurs"
-    }
-   ]
-  },
-  "similaires": [
-   {
-    "camp": "Fondation iFRAP (think tank libéral)",
-    "prop": "Donner aux Français la liberté de choisir leur assureur dès le premier euro, comme aux Pays-Bas."
-   }
-  ],
-  "critiques": [
-   {
-    "camp": "Économistes",
-    "qui": "Brigitte Dormont, Pierre-Yves Geoffard et Jean Tirole, Conseil d'analyse économique (2014)",
-    "texte": "Ils notent que « la concurrence entre caisses crée une incitation très puissante à sélectionner les risques ». Il faut donc une péréquation entre assureurs, qui reste imparfaite.",
-    "media": "Conseil d'analyse économique",
-    "url": "https://cae-eco.fr/static/pdf/cae-note012.pdf"
-   },
-   {
-    "camp": "Économistes",
-    "qui": "Conseil d'analyse économique",
-    "texte": "En Suisse, les dérives de dépenses pèsent surtout sur les assurés via les franchises. La note juge que le choix public ou privé n'est pas l'enjeu principal.",
-    "media": "Conseil d'analyse économique",
-    "url": "https://cae-eco.fr/static/pdf/cae-note012.pdf"
-   }
-  ],
-  "reponses": [
-   {
-    "qui": "Agnès Verdier-Molinié, directrice de la Fondation iFRAP",
-    "texte": "Elle met en avant les résultats néerlandais : moins de dépenses, accès plus facile aux médecins et forte satisfaction des patients.",
-    "media": "Fondation iFRAP",
-    "url": "https://www.ifrap.org/emploi-et-politiques-sociales/retraites-securite-sociale-allez-voir-ce-qui-se-passe-ailleurs"
-   }
-  ],
-  "tensions": [
-   "Le CAE juge que l'option concurrentielle présente un risque de sélection plus aigu que l'option publique.",
-   "Aux Pays-Bas, la hausse des dépenses depuis 2007 vient surtout de décisions centrales, selon le CAE."
-  ],
-  "monde": [
-   {
-    "pays": "Pays-Bas",
-    "texte": "Depuis 2006, assureurs en concurrence, contrat standard obligatoire et réseaux de soins autorisés.",
-    "media": "Conseil d'analyse économique",
-    "url": "https://cae-eco.fr/static/pdf/cae-note012.pdf"
-   },
-   {
-    "pays": "Suisse",
-    "texte": "Assurance obligatoire, interdiction de tarifer selon le risque et obligation d'accepter tout assuré.",
-    "media": "Conseil d'analyse économique",
-    "url": "https://cae-eco.fr/static/pdf/cae-note012.pdf"
-   },
-   {
-    "pays": "Allemagne",
-    "texte": "Caisses en concurrence, mais cotisations proportionnelles aux revenus.",
-    "media": "Conseil d'analyse économique",
-    "url": "https://cae-eco.fr/static/pdf/cae-note012.pdf"
-   }
-  ],
-  "maj": "13 nov. 2026",
-  "genere": "cowork"
- },
  "lisnard-76-1": {
   "statut": "documente",
   "resume": "Lisnard veut baisser de 40 Md€ les impôts sur la production pour relancer l'industrie. Ses opposants doutent de l'effet sur l'emploi et du financement.",
@@ -13593,74 +12405,6 @@
    "On ne sait pas si les heures entre 35 et 37 resteraient majorées comme heures supplémentaires.",
    "Le volontariat individuel peut se heurter au rapport de force dans l'entreprise, selon les syndicats.",
    "Les salariés travaillent déjà 36,2 heures en moyenne : le gain réel en volume de travail est incertain."
-  ],
-  "monde": [],
-  "maj": "13 nov. 2026",
-  "genere": "cowork"
- },
- "lisnard-81-1": {
-  "statut": "documente",
-  "resume": "Chèque éducation et fin de la carte scolaire : liberté des familles pour Lisnard, risque de moindre mixité sociale selon les chercheurs.",
-  "logique": {
-   "texte": "David Lisnard veut donner aux familles un droit au libre choix de l'école. Le chèque éducation assurerait un financement public équivalent, que la famille choisisse le public ou le privé. Il serait instauré progressivement, avec une publication des résultats des établissements. Les chefs d'établissement pourraient recruter leurs équipes et refuser les élèves qui nuisent au collectif. Il prévoit aussi 20 % de hausse des salaires des enseignants en cinq ans, en échange d'une réorganisation.",
-   "arguments": [
-    {
-     "texte": "Un « financement public équivalent » que la famille choisisse le public ou le privé.",
-     "media": "Votons 2027 (synthèse du programme)",
-     "url": "https://votons-2027.fr/candidats/lisnard/programme"
-    },
-    {
-     "texte": "Hausse de 20 % des rémunérations des enseignants en cinq ans, liée à plus d'autonomie, de présence et d'évaluation.",
-     "media": "Votons 2027 (synthèse du programme)",
-     "url": "https://votons-2027.fr/candidats/lisnard/programme"
-    }
-   ],
-   "accompagnement": []
-  },
-  "concret": [
-   "Aujourd'hui, la carte scolaire affecte les élèves du public selon leur adresse, avec des dérogations possibles.",
-   "Les enseignants du public sont affectés par l'Éducation nationale, pas recrutés par les chefs d'établissement.",
-   "La carte scolaire a déjà été assouplie en 2007 sous Nicolas Sarkozy, sans être supprimée."
-  ],
-  "eco": {
-   "chiffre": "Non chiffré",
-   "cout": "Non chiffré par le candidat.",
-   "financement": "Non précisé.",
-   "rapporte": "Non précisé.",
-   "sources": [
-    {
-     "media": "Votons 2027",
-     "url": "https://votons-2027.fr/candidats/lisnard/programme"
-    }
-   ]
-  },
-  "similaires": [
-   {
-    "camp": "Nicolas Sarkozy (2007)",
-    "prop": "Assouplir la carte scolaire, jugée en 2006 « l'instrument de la ségrégation »."
-   }
-  ],
-  "critiques": [
-   {
-    "camp": "Chercheurs",
-    "qui": "Étude de Gabrielle Fack et Julien Grenet (2013), citée par la Fondation Jean-Jaurès",
-    "texte": "Après l'assouplissement de 2007, « les élèves boursiers ont nettement moins bénéficié de dérogations ». Les familles favorisées profitent davantage du libre choix.",
-    "media": "Fondation Jean-Jaurès",
-    "url": "https://www.jean-jaures.org/publication/mixite-sociale-a-lecole-quarante-ans-de-debat-empeche/"
-   },
-   {
-    "camp": "Institutions",
-    "qui": "Cour des comptes, citée par la Fondation Jean-Jaurès",
-    "texte": "Elle constate un « fort recul » de la mixité sociale dans le privé sous contrat.",
-    "media": "Fondation Jean-Jaurès",
-    "url": "https://www.jean-jaures.org/publication/mixite-sociale-a-lecole-quarante-ans-de-debat-empeche/"
-   }
-  ],
-  "reponses": [],
-  "tensions": [
-   "Financer le privé à égalité avec le public pose la question de la mixité sociale.",
-   "La liberté de refuser des élèves risque de reporter les élèves difficiles sur certains établissements.",
-   "Le coût du chèque éducation n'est pas chiffré."
   ],
   "monde": [],
   "maj": "13 nov. 2026",
@@ -15057,67 +13801,6 @@
   "maj": "13 nov. 2026",
   "genere": "cowork"
  },
- "bouamrane-106-1": {
-  "statut": "peu_documente",
-  "resume": "Mesure peu débattue publiquement à ce jour : Karim Bouamrane défend l'hôpital public, mais n'a publié ni montant ni nombre de soignants.",
-  "logique": {
-   "texte": "Karim Bouamrane, maire PS de Saint-Ouen, se réclame d'une gauche républicaine et populaire attachée aux services publics. Son manifeste promet une France où chacun accède à des soins de qualité, quel que soit son lieu de vie. Il veut préparer le système de santé au vieillissement et aux maladies chroniques. Il cite les soignants parmi les métiers dont le salaire ne reconnaît pas assez le travail. La hausse du budget hospitalier et des effectifs découle de cette logique, selon le classement de France-Vote.",
-   "arguments": [
-    {
-     "texte": "Il veut « une France qui lutte contre les déserts médicaux ».",
-     "media": "Manifeste de campagne (site du candidat)",
-     "url": "https://www.karimbouamrane2027.org/manifeste.html"
-    },
-    {
-     "texte": "Il veut préparer le système de santé au vieillissement et aux maladies chroniques.",
-     "media": "Manifeste de campagne (site du candidat)",
-     "url": "https://www.karimbouamrane2027.org/manifeste.html"
-    },
-    {
-     "texte": "France-Vote classe son soutien à la hausse du budget de l'hôpital et des soignants comme « soutien net », et note sa critique de la réforme de l'AP-HP.",
-     "media": "France-Vote",
-     "url": "https://www.france-vote.fr/candidats/karim-bouamrane"
-    }
-   ],
-   "accompagnement": [
-    {
-     "id": "bouamrane-103-1",
-     "texte": "Rétablir un impôt sur la fortune ou taxer les très grands patrimoines, une source possible de recettes."
-    }
-   ]
-  },
-  "concret": [
-   "Le manifeste du candidat ne cite pas le mot « hôpital » et ne donne aucun chiffre.",
-   "Fin janvier 2025, la Fédération hospitalière de France (FHF) évoquait un déficit record de 3,5 Md€ pour l'hôpital public.",
-   "La FHF réclame à l'État un protocole de financement pluriannuel."
-  ],
-  "eco": {
-   "chiffre": "Non chiffré",
-   "cout": "Non chiffré par le candidat.",
-   "financement": "Non précisé. Le candidat promet aussi de bien gérer l'argent public et de réduire les doublons administratifs.",
-   "rapporte": "Non précisé.",
-   "sources": [
-    {
-     "media": "Manifeste de campagne (site du candidat)",
-     "url": "https://www.karimbouamrane2027.org/manifeste.html"
-    },
-    {
-     "media": "Le Quotidien du médecin",
-     "url": "https://www.lequotidiendumedecin.fr/hopital/politique-hospitaliere/hopital-face-un-deficit-record-de-35-milliards-la-fhf-met-le-gouvernement-devant-ses-responsabilites"
-    }
-   ]
-  },
-  "similaires": [],
-  "critiques": [],
-  "reponses": [],
-  "tensions": [
-   "Le manifeste insiste aussi sur la bonne gestion de l'argent public : l'équilibre avec une forte hausse de dépenses n'est pas expliqué.",
-   "Ni montant, ni calendrier, ni nombre de soignants ne sont publiés à ce jour."
-  ],
-  "monde": [],
-  "maj": "13 nov. 2026",
-  "genere": "cowork"
- },
  "bouamrane-105-1": {
   "statut": "peu_documente",
   "resume": "Mesure peu débattue publiquement à ce jour : Karim Bouamrane veut que le travail paie, sans avoir chiffré de hausse du Smic.",
@@ -15301,147 +13984,6 @@
   "maj": "13 nov. 2026",
   "genere": "cowork"
  },
- "glucksmann-21-1": {
-  "statut": "documente",
-  "resume": "Un service civique obligatoire de dix mois doit recréer du lien entre jeunes, mais son coût, son encadrement et sa base juridique font débat.",
-  "logique": {
-   "texte": "Raphaël Glucksmann veut « retisser le lien civique » dans une société qu'il juge fragmentée. Selon lui, les jeunes de milieux différents ne se croisent plus, alors que l'ancien service militaire assurait la cohésion de la Nation. Il propose dix mois obligatoires au service des autres : Ehpad, écoles, services publics, missions d'intérêt général. La dimension militaire reste volontaire, mais il estime que la défense du pays concerne tout le monde. Il soutient le service militaire volontaire voulu par Emmanuel Macron, tout en voulant aller plus loin avec un service universel.",
-   "arguments": [
-    {
-     "texte": "Le service militaire assurait la « cohésion de la Nation », selon lui ; aujourd'hui les jeunes de milieux différents ne se croisent plus.",
-     "media": "Brut (avec AFP)",
-     "url": "https://www.brut.media/fr/articles/raphael-glucksmann-est-pour-un-service-obligatoire-militaire-ou-civique"
-    },
-    {
-     "texte": "« la défense de la France n'est pas que l'affaire des militaires » : il veut développer les réservistes.",
-     "media": "Brut (avec AFP)",
-     "url": "https://www.brut.media/fr/articles/raphael-glucksmann-est-pour-un-service-obligatoire-militaire-ou-civique"
-    },
-    {
-     "texte": "Le service pourrait porter sur la transition écologique ou la solidarité sociale, pas seulement la défense.",
-     "media": "Brut (avec AFP)",
-     "url": "https://www.brut.media/fr/articles/raphael-glucksmann-est-pour-un-service-obligatoire-militaire-ou-civique"
-    },
-    {
-     "texte": "Les jeunes seraient mobilisés dans les Ehpad, les écoles et les services publics, pour « retisser le lien civique ».",
-     "media": "LCP",
-     "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme"
-    }
-   ],
-   "accompagnement": [
-    {
-     "id": "glucksmann-21-2",
-     "texte": "Garantir à chaque enfant un séjour collectif (« passeport pour l'émancipation »), autre outil de mixité."
-    },
-    {
-     "id": "glucksmann-23-1",
-     "texte": "Mettre plus d'adultes au contact des élèves et revaloriser les enseignants."
-    },
-    {
-     "id": "glucksmann-22-1",
-     "texte": "Organiser une convention citoyenne sur l'immigration, autre mesure de participation civique."
-    }
-   ]
-  },
-  "concret": [
-   "Dix mois obligatoires pour les jeunes, dans les Ehpad, les écoles ou les services publics ; le volet militaire reste volontaire.",
-   "Aujourd'hui, le service civique est volontaire. Le SNU, lancé en 2019, n'a jamais été généralisé.",
-   "Emmanuel Macron devait annoncer à l'automne 2026 un service militaire volontaire de 10 mois, rémunéré, pour 10 000 à 50 000 jeunes par an.",
-   "Une classe d'âge compte environ 820 000 jeunes."
-  ],
-  "eco": {
-   "chiffre": "≈ 1,7 à 3,5 Md€ / an (estimation pour un dispositif proche)",
-   "cout": "Non chiffré par le candidat. France Stratégie estime un service civil universel à 1,7-3,5 Md€ par an pour environ 600 000 jeunes, hors construction de bâtiments. Le haut de la fourchette repose sur le coût d'un service civique (5 900 € par jeune).",
-   "financement": "Non précisé dans l'annonce.",
-   "rapporte": "Non chiffré. Les jeunes renforceraient Ehpad, écoles et services publics.",
-   "sources": [
-    {
-     "media": "France Stratégie (Haut-commissariat au Plan)",
-     "url": "https://www.strategie-plan.gouv.fr/files/2025-05/FS-2025-NF01-Service%20national-2mai13h.pdf"
-    },
-    {
-     "media": "Public Sénat",
-     "url": "https://www.publicsenat.fr/actualites/politique/serie-dete-emmanuel-macron-10-ans-apres-quel-bilan-le-service-national-universel-snu-enterre-avant-davoir-ete-generalise"
-    },
-    {
-     "media": "LCP",
-     "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme"
-    }
-   ]
-  },
-  "similaires": [
-   {
-    "camp": "Emmanuel Macron (exécutif)",
-    "prop": "Service militaire volontaire de 10 mois, rémunéré, pour quelques dizaines de milliers de jeunes par an."
-   }
-  ],
-  "critiques": [
-   {
-    "camp": "Institution de contrôle",
-    "qui": "Cour des comptes (rapport de septembre 2024 sur le SNU)",
-    "texte": "Pour le SNU, dispositif voisin, la Cour jugeait le coût « largement sous-estimé » : une généralisation approcherait 5 Md€ par an, au lieu de 2.",
-    "media": "Public Sénat",
-    "url": "https://www.publicsenat.fr/actualites/politique/serie-dete-emmanuel-macron-10-ans-apres-quel-bilan-le-service-national-universel-snu-enterre-avant-davoir-ete-generalise"
-   },
-   {
-    "camp": "Parlement",
-    "qui": "Sénat",
-    "texte": "Le Sénat s'est opposé à la révision constitutionnelle nécessaire pour rendre le SNU obligatoire.",
-    "media": "Public Sénat",
-    "url": "https://www.publicsenat.fr/actualites/politique/serie-dete-emmanuel-macron-10-ans-apres-quel-bilan-le-service-national-universel-snu-enterre-avant-davoir-ete-generalise"
-   },
-   {
-    "camp": "Organisations de jeunesse et syndicats",
-    "qui": "FAGE, UNEF et une quinzaine d'organisations ; Union syndicale Solidaires",
-    "texte": "Elles dénonçaient en 2018 un service obligatoire « démagogique » fondé sur la défiance envers les jeunes. Solidaires réclame l'abrogation du SNU et signale des violences dans des centres.",
-    "media": "Public Sénat",
-    "url": "https://www.publicsenat.fr/actualites/politique/serie-dete-emmanuel-macron-10-ans-apres-quel-bilan-le-service-national-universel-snu-enterre-avant-davoir-ete-generalise"
-   },
-   {
-    "camp": "Expertise publique",
-    "qui": "France Stratégie",
-    "texte": "Imposer un service à des jeunes hors motif de défense est juridiquement incertain. Trouver assez d'encadrants et de lieux d'accueil est difficile.",
-    "media": "France Stratégie",
-    "url": "https://www.strategie-plan.gouv.fr/files/2025-05/FS-2025-NF01-Service%20national-2mai13h.pdf"
-   }
-  ],
-  "reponses": [
-   {
-    "qui": "Raphaël Glucksmann",
-    "texte": "Il répond que la fragmentation de la société justifie une obligation : sans elle, les jeunes de milieux différents ne se rencontrent plus.",
-    "media": "Brut (avec AFP)",
-    "url": "https://www.brut.media/fr/articles/raphael-glucksmann-est-pour-un-service-obligatoire-militaire-ou-civique"
-   }
-  ],
-  "tensions": [
-   "Ces critiques visent le SNU (séjour de quelques jours) ; un service de dix mois serait bien plus lourd à organiser.",
-   "Une obligation civile pourrait nécessiter une révision de la Constitution.",
-   "Le statut des jeunes (rémunération, encadrement) et le financement ne sont pas précisés.",
-   "Risque de concurrence avec des emplois dans les Ehpad et les écoles, non tranché."
-  ],
-  "monde": [
-   {
-    "pays": "Finlande",
-    "texte": "Service militaire obligatoire pour les hommes, de 6 à 12 mois, avec une alternative civile.",
-    "media": "France Stratégie",
-    "url": "https://www.strategie-plan.gouv.fr/files/2025-05/FS-2025-NF01-Service%20national-2mai13h.pdf"
-   },
-   {
-    "pays": "Suède",
-    "texte": "Conscription très sélective, de 4 à 11 mois, pour environ 8 % d'une classe d'âge.",
-    "media": "France Stratégie",
-    "url": "https://www.strategie-plan.gouv.fr/files/2025-05/FS-2025-NF01-Service%20national-2mai13h.pdf"
-   },
-   {
-    "pays": "Pays-Bas",
-    "texte": "Service civique volontaire d'au moins 80 heures sur six mois, avec un objectif de 110 000 jeunes par an.",
-    "media": "France Stratégie",
-    "url": "https://www.strategie-plan.gouv.fr/files/2025-05/FS-2025-NF01-Service%20national-2mai13h.pdf"
-   }
-  ],
-  "maj": "13 nov. 2026",
-  "genere": "cowork"
- },
  "glucksmann-22-1": {
   "statut": "peu_documente",
   "resume": "Mesure peu débattue publiquement à ce jour : Glucksmann veut confier à des citoyens tirés au sort des propositions sur l'immigration, ensuite votées au Parlement.",
@@ -15620,68 +14162,6 @@
     "url": "https://www.economiematin.fr/melenchon-glucksmann-grand-bazar-fiscal-menace-france"
    }
   ],
-  "maj": "13 nov. 2026",
-  "genere": "cowork"
- },
- "glucksmann-25-1": {
-  "statut": "peu_documente",
-  "resume": "Mesure peu débattue publiquement à ce jour : Glucksmann veut moduler l'âge de départ selon l'espérance de vie en bonne santé, sans revenir à 60 ans.",
-  "logique": {
-   "texte": "Raphaël Glucksmann veut une retraite « juste », qui tienne compte des inégalités face à la santé. Les personnes aux carrières hachées et aux métiers pénibles, qui vivent moins longtemps en bonne santé, pourraient partir plus tôt. Les cadres, qui vivent plus longtemps en bonne santé, partiraient plus tard. Il se distingue ainsi de LFI : pas de retour général à la retraite à 60 ans.",
-   "arguments": [
-    {
-     "texte": "Les cadres « devront en revanche partir plus tard », car leur espérance de vie en bonne santé est plus longue.",
-     "media": "LCP",
-     "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme"
-    },
-    {
-     "texte": "Il promet une réforme « juste et ambitieuse » sans retour à 60 ans, contrairement à LFI.",
-     "media": "Public Sénat",
-     "url": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann"
-    },
-    {
-     "texte": "À 35 ans, les hommes cadres vivent environ 6 ans de plus que les ouvriers (3 ans chez les femmes), et l'écart est encore plus marqué sans incapacité.",
-     "media": "DREES (Dossier n°125, 2024)",
-     "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2024-11/DD125.pdf"
-    }
-   ],
-   "accompagnement": [
-    {
-     "id": "glucksmann-24-1",
-     "texte": "Rééquilibrer la taxation entre travail, capital, retraite et héritage pour financer la protection sociale."
-    }
-   ]
-  },
-  "concret": [
-   "Aujourd'hui, l'âge légal ne dépend pas de l'espérance de vie de chaque catégorie, hors dispositifs pénibilité et carrières longues.",
-   "Le candidat n'a pas donné d'âges précis ni de méthode de calcul.",
-   "Selon la DREES, l'écart d'espérance de vie à 35 ans entre cadres et ouvriers est d'environ 6 ans chez les hommes."
-  ],
-  "eco": {
-   "chiffre": "Non chiffré",
-   "cout": "Non précisé.",
-   "financement": "Non précisé ; le candidat lie la mesure au financement de la protection sociale.",
-   "rapporte": "Non précisé.",
-   "sources": [
-    {
-     "media": "LCP",
-     "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme"
-    },
-    {
-     "media": "Public Sénat",
-     "url": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann"
-    }
-   ]
-  },
-  "similaires": [],
-  "critiques": [],
-  "reponses": [],
-  "tensions": [
-   "Comment mesurer l'espérance de vie en bonne santé par profession ou par individu reste à définir.",
-   "Faire partir les cadres plus tard pourrait être contesté par les intéressés ; aucune réaction précise n'est encore documentée.",
-   "La question devait être au cœur de la primaire socialiste d'octobre."
-  ],
-  "monde": [],
   "maj": "13 nov. 2026",
   "genere": "cowork"
  },
@@ -16135,58 +14615,6 @@
   "tensions": [
    "Le coût global des mesures d'électrification n'est pas détaillé, à part le leasing.",
    "Plus d'électrification veut dire plus de besoins en électricité, donc dépend du rythme du nucléaire et des renouvelables."
-  ],
-  "monde": [],
-  "maj": "13 nov. 2026",
-  "genere": "cowork"
- },
- "glucksmann-21-2": {
-  "statut": "peu_documente",
-  "resume": "Mesure peu débattue publiquement à ce jour ; elle vise à relancer les colonies de vacances, dont la fréquentation a fortement baissé.",
-  "logique": {
-   "texte": "Raphaël Glucksmann veut garantir à chaque enfant au moins un séjour collectif, appelé « passeport pour l'émancipation ». Son constat : les colonies de vacances accueillent beaucoup moins d'enfants qu'avant. Il y voit un outil de mixité et de lien civique. La mesure va de pair avec son service civique obligatoire pour les jeunes.",
-   "arguments": [
-    {
-     "texte": "Les colonies de vacances accueillent « trois fois moins » de jeunes qu'au début des années 1980.",
-     "media": "LCP",
-     "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme"
-    }
-   ],
-   "accompagnement": [
-    {
-     "id": "glucksmann-21-1",
-     "texte": "Un service civique obligatoire de dix mois pour les jeunes, pour « retisser le lien civique »."
-    }
-   ]
-  },
-  "concret": [
-   "Aujourd'hui existe le Pass colo : une aide de l'État de 200 à 350 € pour un séjour d'au moins quatre nuits, réservée aux familles modestes et à certaines classes d'âge.",
-   "En 2024, seuls 2,9 % des enfants éligibles l'ont utilisé (15 983 sur 554 278), loin de l'objectif de 38 000.",
-   "En 2025, 28 342 enfants en ont bénéficié, mais le taux de recours est tombé à 2,6 % car le public éligible a été élargi.",
-   "Le coût reste un frein pour 35 % des parents, avec le manque d'information et la « culture du départ »."
-  ],
-  "eco": {
-   "chiffre": "Non chiffré",
-   "cout": "Non chiffré par le candidat.",
-   "financement": "Non précisé.",
-   "rapporte": "Non chiffré.",
-   "sources": [
-    {
-     "media": "LCP",
-     "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme"
-    },
-    {
-     "media": "Banque des Territoires (Localtis)",
-     "url": "https://www.banquedesterritoires.fr/bilan-en-demi-teinte-pour-la-premiere-annee-du-pass-colo"
-    }
-   ]
-  },
-  "similaires": [],
-  "critiques": [],
-  "reponses": [],
-  "tensions": [
-   "Le bilan du Pass colo montre qu'une aide financière ne suffit pas : l'information et l'envie de partir comptent aussi.",
-   "Les modalités (âge, durée, gratuité) ne sont pas précisées."
   ],
   "monde": [],
   "maj": "13 nov. 2026",
@@ -30551,129 +28979,6 @@
   ],
   "maj": "26 nov. 2026"
  },
- "asselineau-144-1": {
-  "statut": "documente",
-  "resume": "Hausser le Smic brut de 24 % en cinq ans : une hausse de pouvoir d'achat liée par l'UPR à la sortie de l'euro, dont le coût n'est pas chiffré et les effets sur l'emploi sont débattus.",
-  "logique": {
-   "texte": "François Asselineau veut augmenter le Smic brut de 24 % sur le quinquennat, soit environ 4,4 % par an en moyenne. Pour l'UPR, cette hausse est rendue possible par le Frexit et la sortie de l'euro : le « choc de compétitivité » attendu doit créer des emplois et redonner des marges aux entreprises. La hausse est compensée pour les PME par une forte baisse des charges patronales, et étendue au secteur public par une revalorisation des grilles. Le parti prend comme modèle le marché du travail britannique après le Brexit.",
-   "arguments": [
-    {
-     "texte": "Le programme promet un million d'emplois en trois ans grâce au « choc de compétitivité consécutif à la sortie de l'euro ».",
-     "media": "Votons 2027 (reprise du programme UPR)",
-     "url": "https://votons-2027.fr/candidats/asselineau/programme/economie"
-    },
-    {
-     "texte": "L'UPR cite en exemple un marché du travail dynamique « tel qu'il l'est actuellement au Royaume-Uni depuis le Brexit ».",
-     "media": "Votons 2027 (reprise du programme UPR)",
-     "url": "https://votons-2027.fr/candidats/asselineau/programme/economie"
-    }
-   ],
-   "accompagnement": [
-    {
-     "id": "asselineau-144-2",
-     "texte": "Diminuer de moitié les charges patronales des PME."
-    },
-    {
-     "id": "asselineau-144-24",
-     "texte": "Revaloriser les grilles de la fonction publique, en priorité pour les agents de terrain."
-    },
-    {
-     "id": "asselineau-144-10",
-     "texte": "Créer un million d'emplois en trois ans grâce à la sortie de l'euro."
-    },
-    {
-     "id": "asselineau-141-1",
-     "texte": "Sortir de l'UE, de l'euro et de l'OTAN (Frexit)."
-    },
-    {
-     "id": "asselineau-144-8",
-     "texte": "Supprimer le CICE pour les très grandes entreprises."
-    }
-   ]
-  },
-  "concret": [
-   "La mesure porte sur le Smic brut : +24 % en cumulé sur cinq ans, selon le programme.",
-   "Selon le portail DetteDeLaFrance, le programme 2027 de l'UPR est encore en élaboration ; les mesures reprennent largement le programme de 2022.",
-   "Le coût budgétaire net de la hausse « n'est pas établi » selon ce même portail."
-  ],
-  "eco": {
-   "chiffre": "Non chiffré",
-   "cout": "Non chiffré par l'UPR. Pour comparaison, l'Institut Montaigne estimait à 19 Md€ par an le coût public du Smic à 1 600 € net proposé par le NFP en 2024, surtout via les allègements de cotisations.",
-   "financement": "Choc de compétitivité attendu de la sortie de l'euro ; baisse des charges des PME financée notamment par la suppression du CICE des grandes entreprises.",
-   "rapporte": "Hausse du pouvoir d'achat des salariés au Smic ; recettes sociales supplémentaires non chiffrées.",
-   "sources": [
-    {
-     "media": "DetteDeLaFrance.fr",
-     "url": "https://dettedelafrance.fr/presidentielle-2027/upr"
-    },
-    {
-     "media": "Institut Montaigne",
-     "url": "https://www.institutmontaigne.org/legislatives-2024/nouveau-front-populaire/augmenter-le-smic-a-1600-e-net"
-    }
-   ]
-  },
-  "similaires": [
-   {
-    "camp": "NFP (2024)",
-    "prop": "Porter le Smic à 1 600 € net."
-   },
-   {
-    "camp": "Syndicats (2026)",
-    "prop": "Réclament 100 à 150 € de plus par mois."
-   }
-  ],
-  "critiques": [
-   {
-    "camp": "Think tank libéral",
-    "qui": "Institut Montaigne (analyse de la version NFP 2024)",
-    "texte": "Une forte hausse du Smic augmenterait le coût des allègements de cotisations et pourrait détruire des emplois : environ 300 000 en estimation centrale pour une hausse de 14,4 %. L'ampleur de ces effets ne fait pas consensus.",
-    "media": "Institut Montaigne",
-    "url": "https://www.institutmontaigne.org/legislatives-2024/nouveau-front-populaire/augmenter-le-smic-a-1600-e-net"
-   },
-   {
-    "camp": "Think tank libéral",
-    "qui": "Institut Montaigne",
-    "texte": "Il conteste l'effet de relance car « la France ne se trouve pas dans une situation de déficit de demande » ; les gains iraient surtout vers l'inflation et les importations.",
-    "media": "Institut Montaigne",
-    "url": "https://www.institutmontaigne.org/legislatives-2024/nouveau-front-populaire/augmenter-le-smic-a-1600-e-net"
-   },
-   {
-    "camp": "RN",
-    "qui": "Marine Le Pen, candidate à la présidentielle",
-    "texte": "Elle n'a jamais défendu de hausse du Smic, en raison de son poids pour les entreprises.",
-    "media": "Public Sénat",
-    "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires"
-   },
-   {
-    "camp": "Observateurs budgétaires",
-    "qui": "DetteDeLaFrance.fr",
-    "texte": "Le portail relève l'absence de chiffrage consolidé vérifié de la mesure.",
-    "media": "DetteDeLaFrance.fr",
-    "url": "https://dettedelafrance.fr/presidentielle-2027/upr"
-   }
-  ],
-  "reponses": [
-   {
-    "qui": "UPR (programme)",
-    "texte": "Le parti compte sur la sortie de l'euro et la baisse de 50 % des charges des PME pour absorber la hausse du coût du travail.",
-    "media": "Votons 2027 (reprise du programme UPR)",
-    "url": "https://votons-2027.fr/candidats/asselineau/programme/economie"
-   },
-   {
-    "qui": "Institut Montaigne",
-    "texte": "L'institut reconnaît un effet favorable à court terme sur le pouvoir d'achat des ménages modestes.",
-    "media": "Institut Montaigne",
-    "url": "https://www.institutmontaigne.org/legislatives-2024/nouveau-front-populaire/augmenter-le-smic-a-1600-e-net"
-   }
-  ],
-  "tensions": [
-   "L'effet de la hausse dépend de l'inflation sur la période : +24 % nominal ne dit pas le gain réel.",
-   "La mesure repose sur un choc de compétitivité lié à une sortie de l'euro, dont les effets sont eux-mêmes débattus.",
-   "La baisse des charges des PME pourrait réduire les recettes sociales au moment où le Smic augmente."
-  ],
-  "monde": [],
-  "maj": "26 nov. 2026"
- },
  "asselineau-144-2": {
   "statut": "documente",
   "resume": "Diviser par deux les charges patronales des PME et rétablir la balance commerciale en trois ans : un pari sur la sortie de l'euro, au financement non chiffré.",
@@ -31031,137 +29336,6 @@
     "texte": "Les taux de TVA sont encadrés au niveau européen. La plupart des pays appliquent un taux normal entre 19 % et 21 %. La Hongrie est à 27 %, la Suède à 25 % et le Luxembourg à 17 %.",
     "media": "Institut Montaigne",
     "url": "https://www.institutmontaigne.org/presidentielle-2022/marine-le-pen/baisser-la-tva-de-20-a-55-pour-les-carburants-lelectricite-le-gaz-et-le-fioul-domestique"
-   }
-  ],
-  "maj": "26 nov. 2026"
- },
- "kazib-150-1": {
-  "statut": "documente",
-  "resume": "Anasse Kazib veut régulariser tous les sans-papiers et instaurer la liberté de circulation et d'installation, bien au-delà des régularisations ciblées proposées ailleurs à gauche.",
-  "logique": {
-   "texte": "Pour Révolution permanente, les sans-papiers sont des travailleurs privés de droits, ce qui les rend plus faciles à exploiter. La régularisation de tous leur donnerait les mêmes droits que les autres salariés. Le candidat présente cette demande comme une réponse à une « dérive réactionnaire » des politiques migratoires. Elle va avec la fermeture des centres de rétention, l'arrêt des expulsions, la défense du regroupement familial et le droit de vote des immigrés. La liberté de circulation et d'installation remet en cause le principe même du contrôle des entrées.",
-   "arguments": [
-    {
-     "texte": "Le programme demande la régularisation immédiate de tous les sans-papiers, la fermeture des centres de rétention, le droit de vote des immigrés et « l'arrêt immédiat des expulsions ».",
-     "media": "votons-2027.fr (reprise du programme)",
-     "url": "https://votons-2027.fr/candidats/kazib/programme/immigration"
-    },
-    {
-     "texte": "Le candidat présente la régularisation comme un moyen de garantir des droits fondamentaux et de faciliter l'intégration économique et sociale.",
-     "media": "ÉlyséeScope",
-     "url": "https://www.elyseescope.com/questions/anasse-kazib-immigration-2027"
-    },
-    {
-     "texte": "Argument partagé par d'autres partisans de régularisations : l'État « fabrique » lui-même des sans-papiers à cause des blocages dans les préfectures, selon Olivier Faure et le chercheur Matthieu Tardis.",
-     "media": "Public Sénat",
-     "url": "https://www.publicsenat.fr/actualites/politique/immigration-a-quoi-correspond-la-proposition-dolivier-faure-de-regulariser-400-000-travailleurs-sans-papiers"
-    }
-   ],
-   "accompagnement": [
-    {
-     "id": "kazib-150-2",
-     "texte": "Régularisation immédiate, fermeture des centres de rétention, droit de vote des immigrés et arrêt des expulsions."
-    },
-    {
-     "id": "kazib-380-2",
-     "texte": "Abrogation des lois jugées sécuritaires, racistes et islamophobes."
-    },
-    {
-     "id": "kazib-149-11",
-     "texte": "Fin de la sous-traitance et CDI pour tous, avec le principe « même travail, même salaire »."
-    },
-    {
-     "id": "kazib-381-3",
-     "texte": "Retrait des troupes françaises à l'étranger et fin de la politique jugée impérialiste."
-    }
-   ]
-  },
-  "concret": [
-   "Il n'existe pas de chiffre officiel. Le ministère de l'Intérieur estime à environ 700 000 le nombre de sans-papiers en France.",
-   "Depuis 2012, les régularisations se font « au fil de l'eau », entre 20 000 et 30 000 par an. Une circulaire de 2025 exige désormais sept ans de présence au lieu de cinq.",
-   "Des régularisations collectives ont déjà eu lieu en France : environ 80 000 en 1981 et un peu plus de 70 000 en 1997.",
-   "La mesure de Kazib ne fixe ni critère ni plafond, contrairement aux régularisations passées."
-  ],
-  "eco": {
-   "chiffre": "Non chiffré",
-   "cout": "Non chiffré par le candidat.",
-   "financement": "Non précisé.",
-   "rapporte": "Non chiffré.",
-   "sources": [
-    {
-     "media": "Programme d'Anasse Kazib",
-     "url": "https://anasse2027.fr/programme"
-    }
-   ]
-  },
-  "similaires": [
-   {
-    "camp": "PS (Olivier Faure)",
-    "prop": "Régulariser 400 000 travailleurs sans-papiers, sans viser tous les sans-papiers."
-   },
-   {
-    "camp": "La France insoumise",
-    "prop": "Régularisation des travailleurs sans-papiers, selon Public Sénat."
-   },
-   {
-    "camp": "PCF (Fabien Roussel, 2022)",
-    "prop": "Régularisation de « tous les sans-papiers qui travaillent »."
-   }
-  ],
-  "critiques": [
-   {
-    "camp": "Experts du droit des étrangers",
-    "qui": "Serge Slama, professeur de droit public (Grenoble-Alpes)",
-    "texte": "Une régularisation massive suppose des critères et un délai de dépôt limité pour éviter les « appels d'air ». La proposition de Kazib ne prévoit ni l'un ni l'autre.",
-    "media": "Public Sénat",
-    "url": "https://www.publicsenat.fr/actualites/politique/immigration-a-quoi-correspond-la-proposition-dolivier-faure-de-regulariser-400-000-travailleurs-sans-papiers"
-   },
-   {
-    "camp": "Rassemblement national",
-    "qui": "Jordan Bardella, président du RN",
-    "texte": "À propos de la régularisation espagnole, il affirme que les régularisés « pourront demain circuler librement en France et même s'y installer ».",
-    "media": "Euronews",
-    "url": "https://fr.euronews.com/2026/04/27/les-sans-papiers-legalises-par-lespagne-peuvent-ils-se-rendre-dans-dautres-pays-de-lue"
-   },
-   {
-    "camp": "Les Républicains",
-    "qui": "Bruno Retailleau",
-    "texte": "En réaction au plan espagnol, il demande la fermeture des frontières dans l'espace Schengen. En 2025, comme ministre de l'Intérieur, il a durci les conditions de régularisation.",
-    "media": "Euronews",
-    "url": "https://fr.euronews.com/2026/04/27/les-sans-papiers-legalises-par-lespagne-peuvent-ils-se-rendre-dans-dautres-pays-de-lue"
-   }
-  ],
-  "reponses": [
-   {
-    "qui": "Monique Pariat, Institut Jacques Delors",
-    "texte": "Elle répond à Jordan Bardella que les régularisés espagnols seront couverts par la sécurité sociale espagnole et ne peuvent s'installer ailleurs sans autorisation.",
-    "media": "Euronews",
-    "url": "https://fr.euronews.com/2026/04/27/les-sans-papiers-legalises-par-lespagne-peuvent-ils-se-rendre-dans-dautres-pays-de-lue"
-   },
-   {
-    "qui": "Serge Slama, professeur de droit public",
-    "texte": "Il juge qu'un gouvernement de gauche pourrait vider le stock de sans-papiers avant de revenir à des régularisations au cas par cas.",
-    "media": "Public Sénat",
-    "url": "https://www.publicsenat.fr/actualites/politique/immigration-a-quoi-correspond-la-proposition-dolivier-faure-de-regulariser-400-000-travailleurs-sans-papiers"
-   }
-  ],
-  "tensions": [
-   "La liberté d'installation pour tous entrerait en conflit avec les règles européennes de Schengen, où seuls les États autorisent l'installation des ressortissants de pays tiers.",
-   "Le nombre réel de personnes concernées est inconnu, faute de chiffre officiel.",
-   "Le programme ne précise ni le coût, ni les effets sur les flux d'arrivées futurs."
-  ],
-  "monde": [
-   {
-    "pays": "Espagne",
-    "texte": "En 2026, l'Espagne a lancé une régularisation d'environ 500 000 sans-papiers, avec cinq mois de présence minimum et un casier judiciaire vierge. Environ un million de demandes ont été déposées.",
-    "media": "Public Sénat",
-    "url": "https://www.publicsenat.fr/actualites/politique/immigration-a-quoi-correspond-la-proposition-dolivier-faure-de-regulariser-400-000-travailleurs-sans-papiers"
-   },
-   {
-    "pays": "Italie",
-    "texte": "Un décret fixe à 500 000 le nombre de travailleurs étrangers admis entre 2026 et 2028. Ce sont des quotas d'entrée, pas une régularisation.",
-    "media": "Public Sénat",
-    "url": "https://www.publicsenat.fr/actualites/politique/immigration-a-quoi-correspond-la-proposition-dolivier-faure-de-regulariser-400-000-travailleurs-sans-papiers"
    }
   ],
   "maj": "26 nov. 2026"
@@ -35156,6 +33330,465 @@
    "Les critiques citées visent les réformes de 2016-2017 ; aucune réaction syndicale à la proposition de Bruno Retailleau n'a été trouvée."
   ],
   "monde": [],
+  "maj": "26 nov. 2026"
+ },
+ "branco-341-3": {
+  "statut": "peu_documente",
+  "resume": "Mesure peu débattue publiquement à ce jour : Branco veut fondre mutuelles et complémentaires dans une Sécurité sociale unique et créer des médecins généralistes fonctionnaires.",
+  "logique": {
+   "texte": "Juan Branco veut sortir la santé de la logique marchande. Il propose d'absorber toutes les complémentaires santé dans un système unique de « sécurité sociale intégrale », avec un reste à charge plafonné selon le revenu et le patrimoine. Pour lutter contre les déserts médicaux, il veut créer un corps de médecins généralistes d'État, salariés et organisés autour de centres de santé départementaux. Le projet s'inscrit dans une refonte plus large : fin de la tarification à l'acte, industrie pharmaceutique publique et surtaxation des cliniques privées.",
+   "arguments": [
+    {
+     "texte": "Le programme prévoit l'« abolition des complémentaires santé et mutuelles publiques et privées » dans un système unique.",
+     "media": "Votons 2027 (reprise du programme des Ruches)",
+     "url": "https://votons-2027.fr/candidats/branco/programme/sante"
+    },
+    {
+     "texte": "Un reste à charge annuel plafonné selon le revenu et le patrimoine, en fusionnant CSS, ALD et 100 % Santé.",
+     "media": "Votons 2027 (reprise du programme des Ruches)",
+     "url": "https://votons-2027.fr/candidats/branco/programme/sante"
+    },
+    {
+     "texte": "Un plan d'urgence contre les déserts médicaux, piloté par des centres de santé départementaux, avec une régulation de l'installation.",
+     "media": "Votons 2027 (reprise du programme des Ruches)",
+     "url": "https://votons-2027.fr/candidats/branco/programme/sante"
+    }
+   ],
+   "accompagnement": [
+    {
+     "id": "branco-153-1",
+     "texte": "Rétablir l'ISF et taxer très lourdement les héritages au-delà de 100 millions d'euros."
+    },
+    {
+     "id": "branco-158-1",
+     "texte": "Rendre le RSA inconditionnel et départementaliser le Smic."
+    }
+   ]
+  },
+  "concret": [
+   "Aujourd'hui, l'Assurance maladie rembourse une partie des soins ; les mutuelles et assurances complémentaires couvrent une partie du reste.",
+   "La mesure supprimerait les complémentaires publiques et privées au profit d'une Sécurité sociale unique.",
+   "Elle créerait un corps de médecins généralistes et ambulatoires d'État, ainsi qu'un corps de médecine ambulatoire (infirmiers, aides à domicile) dans la fonction publique hospitalière.",
+   "Le programme prévoit aussi la fin de la tarification à l'acte et le remboursement intégral des consultations chez le psychologue."
+  ],
+  "eco": {
+   "chiffre": "Non chiffré",
+   "cout": "Aucun chiffrage publié par le candidat.",
+   "financement": "Non précisé ; le programme mentionne seulement une surtaxation des cliniques privées.",
+   "rapporte": "Non chiffré.",
+   "sources": [
+    {
+     "media": "Votons 2027",
+     "url": "https://votons-2027.fr/candidats/branco/programme/sante"
+    },
+    {
+     "media": "France Vote",
+     "url": "https://www.france-vote.fr/candidats/juan-branco"
+    }
+   ]
+  },
+  "similaires": [],
+  "critiques": [],
+  "reponses": [],
+  "tensions": [
+   "Le transfert des dépenses des complémentaires vers la Sécurité sociale n'est pas chiffré, ni son mode de financement.",
+   "Le devenir des salariés des mutuelles et assurances n'est pas précisé.",
+   "Le passage au salariat des médecins généralistes libéraux pose la question de leur adhésion et du calendrier."
+  ],
+  "monde": [],
+  "maj": "13 nov. 2026",
+  "genere": "cowork"
+ },
+ "glucksmann-300-14": {
+  "statut": "peu_documente",
+  "resume": "Mesure peu débattue publiquement à ce jour ; elle vise à relancer les colonies de vacances, dont la fréquentation a fortement baissé.",
+  "logique": {
+   "texte": "Raphaël Glucksmann veut garantir à chaque enfant au moins un séjour collectif, appelé « passeport pour l'émancipation ». Son constat : les colonies de vacances accueillent beaucoup moins d'enfants qu'avant. Il y voit un outil de mixité et de lien civique. La mesure va de pair avec son service civique obligatoire pour les jeunes.",
+   "arguments": [
+    {
+     "texte": "Les colonies de vacances accueillent « trois fois moins » de jeunes qu'au début des années 1980.",
+     "media": "LCP",
+     "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme"
+    }
+   ],
+   "accompagnement": [
+    {
+     "id": "glucksmann-21-1",
+     "texte": "Un service civique obligatoire de dix mois pour les jeunes, pour « retisser le lien civique »."
+    }
+   ]
+  },
+  "concret": [
+   "Aujourd'hui existe le Pass colo : une aide de l'État de 200 à 350 € pour un séjour d'au moins quatre nuits, réservée aux familles modestes et à certaines classes d'âge.",
+   "En 2024, seuls 2,9 % des enfants éligibles l'ont utilisé (15 983 sur 554 278), loin de l'objectif de 38 000.",
+   "En 2025, 28 342 enfants en ont bénéficié, mais le taux de recours est tombé à 2,6 % car le public éligible a été élargi.",
+   "Le coût reste un frein pour 35 % des parents, avec le manque d'information et la « culture du départ »."
+  ],
+  "eco": {
+   "chiffre": "Non chiffré",
+   "cout": "Non chiffré par le candidat.",
+   "financement": "Non précisé.",
+   "rapporte": "Non chiffré.",
+   "sources": [
+    {
+     "media": "LCP",
+     "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme"
+    },
+    {
+     "media": "Banque des Territoires (Localtis)",
+     "url": "https://www.banquedesterritoires.fr/bilan-en-demi-teinte-pour-la-premiere-annee-du-pass-colo"
+    }
+   ]
+  },
+  "similaires": [],
+  "critiques": [],
+  "reponses": [],
+  "tensions": [
+   "Le bilan du Pass colo montre qu'une aide financière ne suffit pas : l'information et l'envie de partir comptent aussi.",
+   "Les modalités (âge, durée, gratuité) ne sont pas précisées."
+  ],
+  "monde": [],
+  "maj": "13 nov. 2026",
+  "genere": "cowork"
+ },
+ "glucksmann-300-13": {
+  "statut": "documente",
+  "resume": "Un service civique obligatoire de dix mois doit recréer du lien entre jeunes, mais son coût, son encadrement et sa base juridique font débat.",
+  "logique": {
+   "texte": "Raphaël Glucksmann veut « retisser le lien civique » dans une société qu'il juge fragmentée. Selon lui, les jeunes de milieux différents ne se croisent plus, alors que l'ancien service militaire assurait la cohésion de la Nation. Il propose dix mois obligatoires au service des autres : Ehpad, écoles, services publics, missions d'intérêt général. La dimension militaire reste volontaire, mais il estime que la défense du pays concerne tout le monde. Il soutient le service militaire volontaire voulu par Emmanuel Macron, tout en voulant aller plus loin avec un service universel.",
+   "arguments": [
+    {
+     "texte": "Le service militaire assurait la « cohésion de la Nation », selon lui ; aujourd'hui les jeunes de milieux différents ne se croisent plus.",
+     "media": "Brut (avec AFP)",
+     "url": "https://www.brut.media/fr/articles/raphael-glucksmann-est-pour-un-service-obligatoire-militaire-ou-civique"
+    },
+    {
+     "texte": "« la défense de la France n'est pas que l'affaire des militaires » : il veut développer les réservistes.",
+     "media": "Brut (avec AFP)",
+     "url": "https://www.brut.media/fr/articles/raphael-glucksmann-est-pour-un-service-obligatoire-militaire-ou-civique"
+    },
+    {
+     "texte": "Le service pourrait porter sur la transition écologique ou la solidarité sociale, pas seulement la défense.",
+     "media": "Brut (avec AFP)",
+     "url": "https://www.brut.media/fr/articles/raphael-glucksmann-est-pour-un-service-obligatoire-militaire-ou-civique"
+    },
+    {
+     "texte": "Les jeunes seraient mobilisés dans les Ehpad, les écoles et les services publics, pour « retisser le lien civique ».",
+     "media": "LCP",
+     "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme"
+    }
+   ],
+   "accompagnement": [
+    {
+     "id": "glucksmann-21-2",
+     "texte": "Garantir à chaque enfant un séjour collectif (« passeport pour l'émancipation »), autre outil de mixité."
+    },
+    {
+     "id": "glucksmann-23-1",
+     "texte": "Mettre plus d'adultes au contact des élèves et revaloriser les enseignants."
+    },
+    {
+     "id": "glucksmann-22-1",
+     "texte": "Organiser une convention citoyenne sur l'immigration, autre mesure de participation civique."
+    }
+   ]
+  },
+  "concret": [
+   "Dix mois obligatoires pour les jeunes, dans les Ehpad, les écoles ou les services publics ; le volet militaire reste volontaire.",
+   "Aujourd'hui, le service civique est volontaire. Le SNU, lancé en 2019, n'a jamais été généralisé.",
+   "Emmanuel Macron devait annoncer à l'automne 2026 un service militaire volontaire de 10 mois, rémunéré, pour 10 000 à 50 000 jeunes par an.",
+   "Une classe d'âge compte environ 820 000 jeunes."
+  ],
+  "eco": {
+   "chiffre": "≈ 1,7 à 3,5 Md€ / an (estimation pour un dispositif proche)",
+   "cout": "Non chiffré par le candidat. France Stratégie estime un service civil universel à 1,7-3,5 Md€ par an pour environ 600 000 jeunes, hors construction de bâtiments. Le haut de la fourchette repose sur le coût d'un service civique (5 900 € par jeune).",
+   "financement": "Non précisé dans l'annonce.",
+   "rapporte": "Non chiffré. Les jeunes renforceraient Ehpad, écoles et services publics.",
+   "sources": [
+    {
+     "media": "France Stratégie (Haut-commissariat au Plan)",
+     "url": "https://www.strategie-plan.gouv.fr/files/2025-05/FS-2025-NF01-Service%20national-2mai13h.pdf"
+    },
+    {
+     "media": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/serie-dete-emmanuel-macron-10-ans-apres-quel-bilan-le-service-national-universel-snu-enterre-avant-davoir-ete-generalise"
+    },
+    {
+     "media": "LCP",
+     "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme"
+    }
+   ]
+  },
+  "similaires": [
+   {
+    "camp": "Emmanuel Macron (exécutif)",
+    "prop": "Service militaire volontaire de 10 mois, rémunéré, pour quelques dizaines de milliers de jeunes par an."
+   }
+  ],
+  "critiques": [
+   {
+    "camp": "Institution de contrôle",
+    "qui": "Cour des comptes (rapport de septembre 2024 sur le SNU)",
+    "texte": "Pour le SNU, dispositif voisin, la Cour jugeait le coût « largement sous-estimé » : une généralisation approcherait 5 Md€ par an, au lieu de 2.",
+    "media": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/serie-dete-emmanuel-macron-10-ans-apres-quel-bilan-le-service-national-universel-snu-enterre-avant-davoir-ete-generalise"
+   },
+   {
+    "camp": "Parlement",
+    "qui": "Sénat",
+    "texte": "Le Sénat s'est opposé à la révision constitutionnelle nécessaire pour rendre le SNU obligatoire.",
+    "media": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/serie-dete-emmanuel-macron-10-ans-apres-quel-bilan-le-service-national-universel-snu-enterre-avant-davoir-ete-generalise"
+   },
+   {
+    "camp": "Organisations de jeunesse et syndicats",
+    "qui": "FAGE, UNEF et une quinzaine d'organisations ; Union syndicale Solidaires",
+    "texte": "Elles dénonçaient en 2018 un service obligatoire « démagogique » fondé sur la défiance envers les jeunes. Solidaires réclame l'abrogation du SNU et signale des violences dans des centres.",
+    "media": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/serie-dete-emmanuel-macron-10-ans-apres-quel-bilan-le-service-national-universel-snu-enterre-avant-davoir-ete-generalise"
+   },
+   {
+    "camp": "Expertise publique",
+    "qui": "France Stratégie",
+    "texte": "Imposer un service à des jeunes hors motif de défense est juridiquement incertain. Trouver assez d'encadrants et de lieux d'accueil est difficile.",
+    "media": "France Stratégie",
+    "url": "https://www.strategie-plan.gouv.fr/files/2025-05/FS-2025-NF01-Service%20national-2mai13h.pdf"
+   }
+  ],
+  "reponses": [
+   {
+    "qui": "Raphaël Glucksmann",
+    "texte": "Il répond que la fragmentation de la société justifie une obligation : sans elle, les jeunes de milieux différents ne se rencontrent plus.",
+    "media": "Brut (avec AFP)",
+    "url": "https://www.brut.media/fr/articles/raphael-glucksmann-est-pour-un-service-obligatoire-militaire-ou-civique"
+   }
+  ],
+  "tensions": [
+   "Ces critiques visent le SNU (séjour de quelques jours) ; un service de dix mois serait bien plus lourd à organiser.",
+   "Une obligation civile pourrait nécessiter une révision de la Constitution.",
+   "Le statut des jeunes (rémunération, encadrement) et le financement ne sont pas précisés.",
+   "Risque de concurrence avec des emplois dans les Ehpad et les écoles, non tranché."
+  ],
+  "monde": [
+   {
+    "pays": "Finlande",
+    "texte": "Service militaire obligatoire pour les hommes, de 6 à 12 mois, avec une alternative civile.",
+    "media": "France Stratégie",
+    "url": "https://www.strategie-plan.gouv.fr/files/2025-05/FS-2025-NF01-Service%20national-2mai13h.pdf"
+   },
+   {
+    "pays": "Suède",
+    "texte": "Conscription très sélective, de 4 à 11 mois, pour environ 8 % d'une classe d'âge.",
+    "media": "France Stratégie",
+    "url": "https://www.strategie-plan.gouv.fr/files/2025-05/FS-2025-NF01-Service%20national-2mai13h.pdf"
+   },
+   {
+    "pays": "Pays-Bas",
+    "texte": "Service civique volontaire d'au moins 80 heures sur six mois, avec un objectif de 110 000 jeunes par an.",
+    "media": "France Stratégie",
+    "url": "https://www.strategie-plan.gouv.fr/files/2025-05/FS-2025-NF01-Service%20national-2mai13h.pdf"
+   }
+  ],
+  "maj": "13 nov. 2026",
+  "genere": "cowork"
+ },
+ "lisnard-80-1": {
+  "statut": "documente",
+  "resume": "Chèque éducation et fin de la carte scolaire : liberté des familles pour Lisnard, risque de moindre mixité sociale selon les chercheurs.",
+  "logique": {
+   "texte": "David Lisnard veut donner aux familles un droit au libre choix de l'école. Le chèque éducation assurerait un financement public équivalent, que la famille choisisse le public ou le privé. Il serait instauré progressivement, avec une publication des résultats des établissements. Les chefs d'établissement pourraient recruter leurs équipes et refuser les élèves qui nuisent au collectif. Il prévoit aussi 20 % de hausse des salaires des enseignants en cinq ans, en échange d'une réorganisation.",
+   "arguments": [
+    {
+     "texte": "Un « financement public équivalent » que la famille choisisse le public ou le privé.",
+     "media": "Votons 2027 (synthèse du programme)",
+     "url": "https://votons-2027.fr/candidats/lisnard/programme"
+    },
+    {
+     "texte": "Hausse de 20 % des rémunérations des enseignants en cinq ans, liée à plus d'autonomie, de présence et d'évaluation.",
+     "media": "Votons 2027 (synthèse du programme)",
+     "url": "https://votons-2027.fr/candidats/lisnard/programme"
+    }
+   ],
+   "accompagnement": []
+  },
+  "concret": [
+   "Aujourd'hui, la carte scolaire affecte les élèves du public selon leur adresse, avec des dérogations possibles.",
+   "Les enseignants du public sont affectés par l'Éducation nationale, pas recrutés par les chefs d'établissement.",
+   "La carte scolaire a déjà été assouplie en 2007 sous Nicolas Sarkozy, sans être supprimée."
+  ],
+  "eco": {
+   "chiffre": "Non chiffré",
+   "cout": "Non chiffré par le candidat.",
+   "financement": "Non précisé.",
+   "rapporte": "Non précisé.",
+   "sources": [
+    {
+     "media": "Votons 2027",
+     "url": "https://votons-2027.fr/candidats/lisnard/programme"
+    }
+   ]
+  },
+  "similaires": [
+   {
+    "camp": "Nicolas Sarkozy (2007)",
+    "prop": "Assouplir la carte scolaire, jugée en 2006 « l'instrument de la ségrégation »."
+   }
+  ],
+  "critiques": [
+   {
+    "camp": "Chercheurs",
+    "qui": "Étude de Gabrielle Fack et Julien Grenet (2013), citée par la Fondation Jean-Jaurès",
+    "texte": "Après l'assouplissement de 2007, « les élèves boursiers ont nettement moins bénéficié de dérogations ». Les familles favorisées profitent davantage du libre choix.",
+    "media": "Fondation Jean-Jaurès",
+    "url": "https://www.jean-jaures.org/publication/mixite-sociale-a-lecole-quarante-ans-de-debat-empeche/"
+   },
+   {
+    "camp": "Institutions",
+    "qui": "Cour des comptes, citée par la Fondation Jean-Jaurès",
+    "texte": "Elle constate un « fort recul » de la mixité sociale dans le privé sous contrat.",
+    "media": "Fondation Jean-Jaurès",
+    "url": "https://www.jean-jaures.org/publication/mixite-sociale-a-lecole-quarante-ans-de-debat-empeche/"
+   }
+  ],
+  "reponses": [],
+  "tensions": [
+   "Financer le privé à égalité avec le public pose la question de la mixité sociale.",
+   "La liberté de refuser des élèves risque de reporter les élèves difficiles sur certains établissements.",
+   "Le coût du chèque éducation n'est pas chiffré."
+  ],
+  "monde": [],
+  "maj": "13 nov. 2026",
+  "genere": "cowork"
+ },
+ "kazib-149-10": {
+  "statut": "documente",
+  "resume": "Anasse Kazib veut régulariser tous les sans-papiers et instaurer la liberté de circulation et d'installation, bien au-delà des régularisations ciblées proposées ailleurs à gauche.",
+  "logique": {
+   "texte": "Pour Révolution permanente, les sans-papiers sont des travailleurs privés de droits, ce qui les rend plus faciles à exploiter. La régularisation de tous leur donnerait les mêmes droits que les autres salariés. Le candidat présente cette demande comme une réponse à une « dérive réactionnaire » des politiques migratoires. Elle va avec la fermeture des centres de rétention, l'arrêt des expulsions, la défense du regroupement familial et le droit de vote des immigrés. La liberté de circulation et d'installation remet en cause le principe même du contrôle des entrées.",
+   "arguments": [
+    {
+     "texte": "Le programme demande la régularisation immédiate de tous les sans-papiers, la fermeture des centres de rétention, le droit de vote des immigrés et « l'arrêt immédiat des expulsions ».",
+     "media": "votons-2027.fr (reprise du programme)",
+     "url": "https://votons-2027.fr/candidats/kazib/programme/immigration"
+    },
+    {
+     "texte": "Le candidat présente la régularisation comme un moyen de garantir des droits fondamentaux et de faciliter l'intégration économique et sociale.",
+     "media": "ÉlyséeScope",
+     "url": "https://www.elyseescope.com/questions/anasse-kazib-immigration-2027"
+    },
+    {
+     "texte": "Argument partagé par d'autres partisans de régularisations : l'État « fabrique » lui-même des sans-papiers à cause des blocages dans les préfectures, selon Olivier Faure et le chercheur Matthieu Tardis.",
+     "media": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/immigration-a-quoi-correspond-la-proposition-dolivier-faure-de-regulariser-400-000-travailleurs-sans-papiers"
+    }
+   ],
+   "accompagnement": [
+    {
+     "id": "kazib-150-2",
+     "texte": "Régularisation immédiate, fermeture des centres de rétention, droit de vote des immigrés et arrêt des expulsions."
+    },
+    {
+     "id": "kazib-380-2",
+     "texte": "Abrogation des lois jugées sécuritaires, racistes et islamophobes."
+    },
+    {
+     "id": "kazib-149-11",
+     "texte": "Fin de la sous-traitance et CDI pour tous, avec le principe « même travail, même salaire »."
+    },
+    {
+     "id": "kazib-381-3",
+     "texte": "Retrait des troupes françaises à l'étranger et fin de la politique jugée impérialiste."
+    }
+   ]
+  },
+  "concret": [
+   "Il n'existe pas de chiffre officiel. Le ministère de l'Intérieur estime à environ 700 000 le nombre de sans-papiers en France.",
+   "Depuis 2012, les régularisations se font « au fil de l'eau », entre 20 000 et 30 000 par an. Une circulaire de 2025 exige désormais sept ans de présence au lieu de cinq.",
+   "Des régularisations collectives ont déjà eu lieu en France : environ 80 000 en 1981 et un peu plus de 70 000 en 1997.",
+   "La mesure de Kazib ne fixe ni critère ni plafond, contrairement aux régularisations passées."
+  ],
+  "eco": {
+   "chiffre": "Non chiffré",
+   "cout": "Non chiffré par le candidat.",
+   "financement": "Non précisé.",
+   "rapporte": "Non chiffré.",
+   "sources": [
+    {
+     "media": "Programme d'Anasse Kazib",
+     "url": "https://anasse2027.fr/programme"
+    }
+   ]
+  },
+  "similaires": [
+   {
+    "camp": "PS (Olivier Faure)",
+    "prop": "Régulariser 400 000 travailleurs sans-papiers, sans viser tous les sans-papiers."
+   },
+   {
+    "camp": "La France insoumise",
+    "prop": "Régularisation des travailleurs sans-papiers, selon Public Sénat."
+   },
+   {
+    "camp": "PCF (Fabien Roussel, 2022)",
+    "prop": "Régularisation de « tous les sans-papiers qui travaillent »."
+   }
+  ],
+  "critiques": [
+   {
+    "camp": "Experts du droit des étrangers",
+    "qui": "Serge Slama, professeur de droit public (Grenoble-Alpes)",
+    "texte": "Une régularisation massive suppose des critères et un délai de dépôt limité pour éviter les « appels d'air ». La proposition de Kazib ne prévoit ni l'un ni l'autre.",
+    "media": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/immigration-a-quoi-correspond-la-proposition-dolivier-faure-de-regulariser-400-000-travailleurs-sans-papiers"
+   },
+   {
+    "camp": "Rassemblement national",
+    "qui": "Jordan Bardella, président du RN",
+    "texte": "À propos de la régularisation espagnole, il affirme que les régularisés « pourront demain circuler librement en France et même s'y installer ».",
+    "media": "Euronews",
+    "url": "https://fr.euronews.com/2026/04/27/les-sans-papiers-legalises-par-lespagne-peuvent-ils-se-rendre-dans-dautres-pays-de-lue"
+   },
+   {
+    "camp": "Les Républicains",
+    "qui": "Bruno Retailleau",
+    "texte": "En réaction au plan espagnol, il demande la fermeture des frontières dans l'espace Schengen. En 2025, comme ministre de l'Intérieur, il a durci les conditions de régularisation.",
+    "media": "Euronews",
+    "url": "https://fr.euronews.com/2026/04/27/les-sans-papiers-legalises-par-lespagne-peuvent-ils-se-rendre-dans-dautres-pays-de-lue"
+   }
+  ],
+  "reponses": [
+   {
+    "qui": "Monique Pariat, Institut Jacques Delors",
+    "texte": "Elle répond à Jordan Bardella que les régularisés espagnols seront couverts par la sécurité sociale espagnole et ne peuvent s'installer ailleurs sans autorisation.",
+    "media": "Euronews",
+    "url": "https://fr.euronews.com/2026/04/27/les-sans-papiers-legalises-par-lespagne-peuvent-ils-se-rendre-dans-dautres-pays-de-lue"
+   },
+   {
+    "qui": "Serge Slama, professeur de droit public",
+    "texte": "Il juge qu'un gouvernement de gauche pourrait vider le stock de sans-papiers avant de revenir à des régularisations au cas par cas.",
+    "media": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/immigration-a-quoi-correspond-la-proposition-dolivier-faure-de-regulariser-400-000-travailleurs-sans-papiers"
+   }
+  ],
+  "tensions": [
+   "La liberté d'installation pour tous entrerait en conflit avec les règles européennes de Schengen, où seuls les États autorisent l'installation des ressortissants de pays tiers.",
+   "Le nombre réel de personnes concernées est inconnu, faute de chiffre officiel.",
+   "Le programme ne précise ni le coût, ni les effets sur les flux d'arrivées futurs."
+  ],
+  "monde": [
+   {
+    "pays": "Espagne",
+    "texte": "En 2026, l'Espagne a lancé une régularisation d'environ 500 000 sans-papiers, avec cinq mois de présence minimum et un casier judiciaire vierge. Environ un million de demandes ont été déposées.",
+    "media": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/immigration-a-quoi-correspond-la-proposition-dolivier-faure-de-regulariser-400-000-travailleurs-sans-papiers"
+   },
+   {
+    "pays": "Italie",
+    "texte": "Un décret fixe à 500 000 le nombre de travailleurs étrangers admis entre 2026 et 2028. Ce sont des quotas d'entrée, pas une régularisation.",
+    "media": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/immigration-a-quoi-correspond-la-proposition-dolivier-faure-de-regulariser-400-000-travailleurs-sans-papiers"
+   }
+  ],
   "maj": "26 nov. 2026"
  }
 }
