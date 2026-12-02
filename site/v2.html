@@ -2475,7 +2475,7 @@ function coachPlace(){ const c=COACH; if(!c) return; const s=c.steps[c.i], t=s.s
   ar.style.display=""; ar.className="cm-ar "+(below?"up":"down"); ar.style.left=Math.min(tw-22,Math.max(14,cx-left-8))+"px"; }
 // La visite : au premier lancement, sur l'accueil.
 function coachTour(force){
-  if(!force&&(LS.get("tip:visite")||Object.keys(ANS).length)) { LS.set("tip:visite",1); return; }
+  if(!force&&LS.get("tip:visite")) return;   // une fois pour tout le monde, même ceux qui ont déjà swipé
   const d=DESK.matches;
   coach([
     {t:"Bienvenue sur Swipe 2027 👋",x:"Les programmes de la présidentielle, une proposition à la fois. Neutre, sourcé, gratuit. On te montre l'essentiel en 30 secondes ?",ok:"C'est parti",no:"Plus tard"},
