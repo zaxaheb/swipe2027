@@ -387,7 +387,7 @@ body.story-on .top{display:none}
 .crow{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;padding:11px 14px;border-top:1px solid var(--line)}
 .crow:first-child{border-top:0}.crow:active{background:var(--soft)}
 .crow b{font-size:15px;font-weight:600;display:flex;align-items:center;gap:7px}
-.crow .nb{font-weight:700;font-variant-numeric:tabular-nums}
+.crow .nb{font-weight:700;font-variant-numeric:tabular-nums}.crow .nb small{font-weight:500;font-size:12.5px;color:var(--muted);margin-left:3px}
 .crow .tr{grid-column:1/-1;height:7px;border-radius:4px;background:var(--soft);overflow:hidden}.crow .tr i{display:block;height:100%;border-radius:4px}
 .crow small{grid-column:1/-1;font-size:12.5px;color:var(--muted)}
 /* condamnations */
@@ -1262,7 +1262,8 @@ function vExplorer(tab){
   let body="";
   if(tab==="candidats"){
     const L=CK.slice().sort((a,b)=>C[b].n-C[a].n||lastName(C[a].cand).localeCompare(lastName(C[b].cand),"fr")), max=C[L[0]].n;
-    body=`<div class="list" style="margin-top:12px">${L.map(P=>`<a class="crow" href="#/c/${P}"><b><i class="dot" style="background:${C[P].color}"></i>${esc(C[P].cand)}</b><span class="nb">${C[P].n}</span><span class="tr"><i style="width:${Math.max(1.5,100*C[P].n/max)}%;background:${C[P].color}"></i></span><small>${esc(C[P].nom)} · ${C[P].complet?"programme complet publié":"propositions annoncées"}</small></a>`).join("")}</div>`;
+    body=`<p class="lead" style="margin-top:12px">Le <b>nombre de mesures</b> recensées pour chaque candidat. La barre compare au plus fourni (${max}). Ce n'est pas un classement : juste le niveau de détail publié à ce jour.</p>
+    <div class="list" style="margin-top:12px">${L.map(P=>`<a class="crow" href="#/c/${P}"><b><i class="dot" style="background:${C[P].color}"></i>${esc(C[P].cand)}</b><span class="nb">${C[P].n}<small> mesure${C[P].n>1?"s":""}</small></span><span class="tr"><i style="width:${Math.max(1.5,100*C[P].n/max)}%;background:${C[P].color}"></i></span><small>${esc(C[P].nom)} · ${C[P].complet?"programme complet publié":"propositions annoncées"}</small></a>`).join("")}</div>`;
   } else if(tab==="condamnations"){ $("#app").innerHTML=seg; v1Frame("cond",condTidy,$("#app .seg").getBoundingClientRect().bottom+4); return; }
   else if(tab==="forum") body=dbList();
   else body=`<div class="sqs" style="margin-top:12px">${TH.map(t=>tile(t,true)).join("")}</div>`;
