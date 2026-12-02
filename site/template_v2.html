@@ -1648,17 +1648,29 @@ function v1Frame(view,after,top,panel){
   const go=()=>{ try{ const w=f.contentWindow, d=w.document; if(!/\/app$/.test(w.location.pathname)) return;   // pas encore chargée
       if(!d.getElementById("v1-embed")){ const st=d.createElement("style"); st.id="v1-embed"; st.textContent=V1CSS; d.head.appendChild(st); }
       ["convo","info"].forEach(k=>{ const e=d.getElementById(k); if(e) e.classList.remove("on"); });   // on repart d'un écran propre
+      { const ob=d.getElementById("v1-blind"); if(ob) ob.remove(); }   // le cache « noms masqués » n'est remis que par deskPanel
       if(view&&w.location.hash!=="#"+view) w.location.replace(w.location.pathname+"#"+view);   // replace : pas d'entrée d'historique dans l'iframe
       if(after) setTimeout(()=>after(w,d),60); }catch(e){} };
   if(!f.dataset.on){ f.dataset.on=1; f.onload=go; f.src="/app#"+(view||"chat"); } else go();
 }
 function v1Hide(){ const f=$("#v1"); if(f){ f.hidden=true; f.classList.remove("panel"); f.style.visibility=""; try{ const i=f.contentDocument.getElementById("info"); if(i) i.classList.remove("on"); }catch(e){} } document.body.classList.remove("frame-on","panel-on"); }
 // Sur ordi, à droite : une ouverture de discussion sur la proposition affichée (comme l'onglet Découvrir de l'app d'origine).
-function deskPanel(m){ if(!DESK.matches) return; v1Frame("chat",w=>{ try{ w.openConvo("m:"+m.id,{fresh:true}); }catch(e){} },0,true); }
+// Noms masqués : le panneau ne doit pas dire qui propose (en-tête de la discussion, réponses). On le couvre tant que la carte n'est pas révélée.
+var DESK_REVEAL=null;
+function deskPanel(m,reveal){ if(!DESK.matches) return; DESK_REVEAL=reveal||null;
+  v1Frame("chat",(w,d)=>{ try{ w.openConvo("m:"+m.id,{fresh:true}); }catch(e){} deskBlind(d||w.document,!!reveal); },0,true);
+  try{ const d=$("#v1").contentDocument; if(d&&d.body) deskBlind(d,!!reveal); }catch(e){} }
+function deskBlind(d,on){ try{ const o=d.getElementById("v1-blind"); if(o) o.remove(); if(!on) return;
+  const c=d.createElement("div"); c.id="v1-blind";
+  c.style.cssText="position:fixed;inset:0;z-index:99999;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px;gap:12px;font:15px/1.5 'DM Sans',system-ui,sans-serif;color:#1f1c27";
+  c.innerHTML=`<div style="font-size:34px">🙈</div><b style="font-size:17px">Noms masqués</b><p style="margin:0;color:#6b6b6b;max-width:300px">Les questions sur cette proposition révéleraient qui la propose. Réponds d'abord, ou révèle le nom pour en discuter.</p><button id="v1-rev" style="margin-top:6px;font:600 15px 'DM Sans',system-ui,sans-serif;padding:11px 20px;border-radius:999px;border:0;background:#1f1c27;color:#fff;cursor:pointer">Révéler et poser une question</button>`;
+  d.body.appendChild(c); d.getElementById("v1-rev").onclick=()=>{ const r=DESK_REVEAL; if(r) r(); };
+}catch(e){} }
 // Sur ordi, les questions prêtes d'une carte partent dans ce panneau au lieu d'ouvrir la page du chat.
 document.addEventListener("click",e=>{ const a=e.target.closest('a[href^="#/chat?m="]'); if(!a||!DESK.matches||!document.body.classList.contains("panel-on")) return;
   e.preventDefault(); const sp=new URLSearchParams(a.getAttribute("href").split("?")[1]), id=sp.get("m"), q=sp.get("q"); const w=$("#v1").contentWindow;
-  try{ w.openConvo("m:"+id); v1Ask(w.document,q); if(!q) w.document.getElementById("cv-in").focus(); }catch(err){} });
+  const ask=()=>{ try{ w.openConvo("m:"+id); v1Ask(w.document,q); if(!q) w.document.getElementById("cv-in").focus(); }catch(err){} };
+  if(DESK_REVEAL){ DESK_REVEAL(); setTimeout(ask,250); } else ask(); });   // noms masqués : poser une question révèle la carte
 DESK.addEventListener("change",()=>route());
 function v1Ask(d,q){ if(!q) return; const i=d.getElementById("cv-in"); if(!i) return; i.value=q; d.getElementById("cv-form").requestSubmit(); }
 function vChat(arg,qs){
@@ -1744,7 +1756,7 @@ function renderSwipe(dir){
     <div style="display:flex;justify-content:space-between;gap:10px;margin-top:14px"><a class="src" href="#/m/${encodeURIComponent(m.id)}">Page de la mesure →</a><button class="src" id="sw-flag">Signaler une erreur</button></div>
     <div class="sw-btns"><button class="sm" id="sw-prev" aria-label="Mesure précédente"${SW.i?"":" disabled style=\"opacity:.4\""}>↶</button><button class="big" id="sw-no" aria-label="Contre">✕</button><button class="big yes" id="sw-yes" aria-label="Pour">${HEART(true)}</button><button class="sm" id="sw-pass" aria-label="Passer">→</button></div>
     <a class="bubble" href="#/chat?m=${encodeURIComponent(m.id)}" aria-label="Poser une question sur cette proposition"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg></a>`;
-  window.scrollTo(0,0); deskPanel(m);
+  window.scrollTo(0,0); deskPanel(m,hidden?()=>{ SW.shown.add(m.id); renderSwipe(0); }:null);
   const answer=v=>{ setAns(m.id,v); if(hidden&&v!==0) toast((v===1?"♥ ":"✕ ")+"C'était "+C[m.P].cand+" ("+C[m.P].nom+")"); else flash(v); if(v===0) track("swipe:passe"); SW.i++; renderSwipe(1); };
   $("#sw-yes").onclick=()=>answer(1); $("#sw-no").onclick=()=>answer(-1); $("#sw-pass").onclick=()=>answer(0);
   $("#sw-prev").onclick=()=>{ if(SW.i>0){ SW.i--; renderSwipe(-1); } };
