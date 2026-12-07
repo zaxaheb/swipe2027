@@ -123,7 +123,17 @@
    ],
    "eco": "Pas de chiffrage 2027 publié. Le financement repose sur le rétablissement de l'ISF et la remise à plat des exonérations de cotisations patronales.",
    "ecoUrl": "https://www.france-vote.fr/candidats/fabien-roussel",
-   "note": "Programme 2027 pas encore publié : positions recensées par France-Vote à partir de déclarations, votes et documents de campagne."
+   "note": "Programme 2027 pas encore publié : positions recensées par France-Vote à partir de déclarations, votes et documents de campagne, complétées par ses annonces de campagne. Candidature maintenue lors de son meeting d'Avion (6 décembre 2026).",
+   "sources": [
+    {
+     "t": "Meeting d'Avion, 6 déc. 2026 (ICI Hauts-de-France)",
+     "url": "https://www.ici.fr/hauts-de-france/pas-de-calais-62/avion/fabien-roussel-a-avion-dans-le-pas-de-calais-pour-son-premier-grand-meeting-de-campagne-5237076"
+    },
+    {
+     "t": "Meeting d'Avion, 6 déc. 2026 (Horizon Actu)",
+     "url": "https://www.horizonactu.fr/actualite-50779-presidentielle-2027-a-avion-fabien-roussel-veut-relancer-sa-campagne-en-promettant-un-nouvel-espoir-pour-la-gauche"
+    }
+   ]
   },
   "RUFFIN": {
    "nom": "Debout !",
@@ -262,7 +272,12 @@
      "t": "Relevé mot pour mot des mesures : Votons",
      "url": "https://votons-2027.fr/candidats/bouamrane/programme"
     }
-   ]
+   ],
+   "retrait": {
+    "date": "2026-12-03",
+    "texte": "Ne se présente plus : retrait annoncé le 3 décembre 2026 sur BFMTV-RMC. Il soutient Raphaël Glucksmann : « le meilleur candidat pour incarner la social-démocratie ».",
+    "url": "https://citoyens.com/2026/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rallie-raphael-glucksmann,03-12-2026.html"
+   }
   },
   "BECHT": {
    "nom": "Sans étiquette (ex-Renaissance)",
@@ -31744,6 +31759,24 @@
    "sous": [],
    "page": null,
    "src": "https://natachapolony2027.fr/natacha-polony/ma-vision"
+  },
+  {
+   "id": "roussel-45-3",
+   "s": 19,
+   "cle": true,
+   "t": "Augmenter le Smic à 2 200 € brut (meeting d'Avion, 6 décembre 2026)",
+   "sous": [],
+   "page": null,
+   "src": "https://www.ici.fr/hauts-de-france/pas-de-calais-62/avion/fabien-roussel-a-avion-dans-le-pas-de-calais-pour-son-premier-grand-meeting-de-campagne-5237076"
+  },
+  {
+   "id": "roussel-46-2",
+   "s": 20,
+   "cle": false,
+   "t": "Aucune pension inférieure au Smic revalorisé (meeting d'Avion, 6 décembre 2026)",
+   "sous": [],
+   "page": null,
+   "src": "https://www.horizonactu.fr/actualite-50779-presidentielle-2027-a-avion-fabien-roussel-veut-relancer-sa-campagne-en-promettant-un-nouvel-espoir-pour-la-gauche"
   }
  ]
 }

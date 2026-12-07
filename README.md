@@ -19,6 +19,7 @@ Statuts : 🔴 à faire · 🟡 en cours / à vérifier · 🟢 fait.
 
 | Date | Quoi | Statut |
 |---|---|---|
+| 2026-12-07 | Les Écologistes votent du 10 au 13 décembre sur l'accord avec LFI : mettre à jour la candidature de Marine Tondelier selon le résultat. | 🔴 |
 | 2026-12-02 | Vercel ne semble plus déployer : le site en ligne n'affiche pas les commits depuis le 1er décembre (sondage Cluster17, forum, liste des candidats). Regarder l'onglet *Deployments* (blocage « Git author » du plan gratuit ? sinon *Promote to Production*). | 🔴 |
 | 2026-12-01 | Lancer `site/supabase/migration-006.sql` dans Supabase : sans ça, le forum et les notes de lecteurs restent vides et publier échoue. | 🔴 |
 | 2026-12-01 | Optionnel : variable `LLM_MODERATION` sur Vercel (modèle de la relecture automatique du forum). | 🔴 |
@@ -36,5 +37,6 @@ Statuts : 🔴 à faire · 🟡 en cours / à vérifier · 🟢 fait.
 | 2026-12-02 | Remarque : « Villepin est jamais masqué » (noms masqués) | Le masquage ne cachait que « de Villepin » : « Villepin » seul l'est aussi maintenant (idem pour les autres noms à particule) | 1a44d00 | 🟢 |
 | 2026-12-02 | Remarque : « Titre incohérent » sur Lisnard, « Revenir sur l'accord franco-algérien de 1968 » | Cause : le 26 nov., la reprise des programmes mot pour mot a renuméroté des mesures ; 22 anciens identifiants pointaient vers un autre texte que leur fiche et leur classement. Fiches déplacées vers la bonne mesure (5) ou mises de côté (15, dans `data/fiches_brouillons/orphelines_2026-12-02.json`), 22 mesures reclassées. Script : `data/programme/correctif_ids_2026_12_02.py` | 1a44d00 | 🟢 |
 | 2026-12-02 | Remarque : « Incohérence du texte descriptif et du reste de la page (immigration ou énergie ?) » sur Tondelier, « Garantir les droits fondamentaux des personnes exilées » | Même cause : la fiche était celle de la sortie du nucléaire. Fiche retirée, mesure reclassée en Immigration | 1a44d00 | 🟢 |
+| 2026-12-07 | Mise à jour de la campagne (« y a des news ») | Karim Bouamrane retiré (3 déc., soutient Glucksmann) ; Fabien Roussel : 2 nouvelles mesures annoncées à Avion le 6 déc. (Smic à 2 200 € brut, aucune pension sous le Smic) ; sondages Ipsos bva / Cevipof (6 déc., devient le « dernier sondage complet ») et Ifop (1er déc.). Pas d'autre nouvelle mesure vérifiable : les annonces de Glucksmann (proportionnelle), Villepin (vote à 16 ans) et Mélenchon (loi anti-concentration des médias) étaient déjà dans leurs programmes. Script : `data/programme/maj_2026_12_07.py` | voir commit du 7 déc. | 🟢 |
 
 Pour ajouter un retour : une ligne dans « Retours et corrections » avec la date, le retour tel qu'il a été dit, puis ce qui a été fait et le commit une fois corrigé.

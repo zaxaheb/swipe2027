@@ -2,6 +2,50 @@
  "_note": "Sondages d'intentions de vote au 1er tour. Un sondage n'est pas une prévision : chaque institut teste une hypothèse (liste de candidats) à une date donnée. « complet » = tous les scores publiés ; sinon seuls les premiers sont repris. Mettre à jour à la main, en gardant le lien vers la source.",
  "sondages": [
   {
+   "institut": "Ipsos bva",
+   "pour": "le Cevipof, la Fondation Jean-Jaurès, l'Institut Montaigne et Le Monde",
+   "date": "2026-12-06",
+   "terrain": "26 novembre au 3 décembre 2026",
+   "echantillon": "12 490 personnes inscrites sur les listes électorales",
+   "hypothese": "la plus large (1 sur 5), avec Gabriel Attal, Édouard Philippe, Bruno Retailleau et David Lisnard ; scores parmi les personnes certaines d'aller voter",
+   "complet": true,
+   "scores": {
+    "RN": 29.5,
+    "LFI": 17.5,
+    "LISNARD": 13.5,
+    "GLUCKSMANN": 11,
+    "PHILIPPE": 7.5,
+    "ATTAL": 3,
+    "RETAILLEAU": 3,
+    "ZEMMOUR": 3,
+    "VILLEPIN": 2.5,
+    "TONDELIER": 2.5,
+    "ROUSSEL": 2,
+    "DUPONTAIGNAN": 2,
+    "RINER": 1.5,
+    "POLONY": 1,
+    "ARTHAUD": 0.5
+   },
+   "url": "https://www.ipsos.com/fr-fr/presidentielle-2027-intentions-de-vote-enquete-electorale-decembre-2026"
+  },
+  {
+   "institut": "Ifop",
+   "pour": "LCI, Le Figaro et Sud Radio",
+   "date": "2026-12-01",
+   "terrain": "27 au 30 novembre 2026",
+   "echantillon": "1 694 personnes",
+   "complet": false,
+   "scores": {
+    "RN": 34,
+    "LFI": 17,
+    "LISNARD": 15,
+    "GLUCKSMANN": 8,
+    "PHILIPPE": 8,
+    "ATTAL": 3
+   },
+   "url": "https://votons-2027.fr/sondages"
+  },
+  {
    "institut": "Cluster17",
    "pour": "Politico",
    "date": "2026-11-26",
