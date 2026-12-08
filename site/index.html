@@ -412,6 +412,7 @@ body.sw-on{padding-bottom:calc(var(--nav) + 120px)}
 .sw-btns .big{width:66px;height:66px;font-size:28px}
 .sw-btns .yes{background:var(--like);color:#fff;border-color:var(--like)}
 .sw-btns .sm{width:44px;height:44px;font-size:17px;color:var(--muted)}
+.sw-btns .pass{width:auto;padding:0 15px;border-radius:999px;font:600 14.5px var(--sans);color:var(--ink2);white-space:nowrap}   /* « Passer » écrit en toutes lettres */
 .bubble{position:fixed;right:16px;bottom:calc(var(--nav) + 108px + env(safe-area-inset-bottom));z-index:29;width:50px;height:50px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.2)}
 .sw-res{font:500 18px/1.45 var(--serif);margin:14px 2px 0;color:var(--ink)}
 /* chat : mini-cours, conversations, quiz */
@@ -1765,7 +1766,7 @@ function renderSwipe(dir){
     ${aide?`<div class="warn" style="margin:4px 0 8px;justify-content:space-between;align-items:center"><span>♥ ou glisse à droite si tu es <b>pour</b>, ✕ ou à gauche si tu es <b>contre</b>. Tes réponses restent sur ce téléphone et construisent ton profil.</span><button class="st-ico" id="sw-ok">OK</button></div>`:""}
     ${propCard(m,{hidden,id:"swc"})}
     <div style="display:flex;justify-content:space-between;gap:10px;margin-top:14px"><a class="src" href="#/m/${encodeURIComponent(m.id)}">Page de la mesure →</a><button class="src" id="sw-flag">Signaler une erreur</button></div>
-    <div class="sw-btns"><button class="sm" id="sw-prev" aria-label="Mesure précédente"${SW.i?"":" disabled style=\"opacity:.4\""}>↶</button><button class="big" id="sw-no" aria-label="Contre">✕</button><button class="big yes" id="sw-yes" aria-label="Pour">${HEART(true)}</button><button class="sm" id="sw-pass" aria-label="Passer">→</button></div>
+    <div class="sw-btns"><button class="sm" id="sw-prev" aria-label="Mesure précédente"${SW.i?"":" disabled style=\"opacity:.4\""}>↶</button><button class="big" id="sw-no" aria-label="Contre">✕</button><button class="big yes" id="sw-yes" aria-label="Pour">${HEART(true)}</button><button class="sm pass" id="sw-pass" aria-label="Passer cette proposition">Passer →</button></div>
     <a class="bubble" href="#/chat?m=${encodeURIComponent(m.id)}" aria-label="Poser une question sur cette proposition"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg></a>`;
   window.scrollTo(0,0); deskPanel(m,hidden?()=>{ SW.shown.add(m.id); renderSwipe(0); }:null);
   const answer=v=>{ setAns(m.id,v); if(hidden&&v!==0) toast((v===1?"♥ ":"✕ ")+"C'était "+C[m.P].cand+" ("+C[m.P].nom+")"); else flash(v); if(v===0) track("swipe:passe"); SW.i++; renderSwipe(1); };
