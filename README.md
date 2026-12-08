@@ -20,8 +20,8 @@ Statuts : 🔴 à faire · 🟡 en cours / à vérifier · 🟢 fait.
 | Date | Quoi | Statut |
 |---|---|---|
 | 2026-12-07 | Les Écologistes votent du 10 au 13 décembre sur l'accord avec LFI : mettre à jour la candidature de Marine Tondelier selon le résultat. | 🔴 |
-| 2026-12-02 | Vercel ne semble plus déployer : le site en ligne n'affiche pas les commits depuis le 1er décembre (sondage Cluster17, forum, liste des candidats). Regarder l'onglet *Deployments* (blocage « Git author » du plan gratuit ? sinon *Promote to Production*). | 🔴 |
-| 2026-12-01 | Lancer `site/supabase/migration-006.sql` dans Supabase : sans ça, le forum et les notes de lecteurs restent vides et publier échoue. | 🔴 |
+| 2026-12-02 | Vercel ne semble plus déployer : GitHub est à jour (4212de9 le 8 déc.) mais le site en ligne n'a rien reçu depuis le 2 déc. (`/onboarding` y répond encore « introuvable »). Regarder l'onglet *Deployments* (blocage « Git author » du plan gratuit ? sinon *Promote to Production*). | 🔴 |
+| 2026-12-01 | Lancer `site/supabase/migration-006.sql` dans Supabase. Vérifié le 8 déc. : l'API du forum en ligne répond (`/api/notes?forum=1`), la migration est passée. | 🟢 |
 | 2026-12-01 | Optionnel : variable `LLM_MODERATION` sur Vercel (modèle de la relecture automatique du forum). | 🔴 |
 | fin nov. 2026 | 42 fiches de mesures restent à refaire (recherche interrompue par le quota). | 🔴 |
 | 2026-12-02 | Refaire les 15 fiches mises de côté (`orphelines_2026-12-02.json`) pour les mesures qui portent maintenant ces identifiants, ou les rattacher si la mesure revient. Les réponses déjà données par des utilisateurs à ces 22 identifiants restent rattachées au nouveau texte. | 🔴 |
