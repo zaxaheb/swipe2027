@@ -20,7 +20,7 @@ Statuts : 🔴 à faire · 🟡 en cours / à vérifier · 🟢 fait.
 | Date | Quoi | Statut |
 |---|---|---|
 | 2026-12-07 | Les Écologistes votent du 10 au 13 décembre sur l'accord avec LFI : mettre à jour la candidature de Marine Tondelier selon le résultat. | 🔴 |
-| 2026-12-02 | Vercel ne semble plus déployer : GitHub est à jour (4212de9 le 8 déc.) mais le site en ligne n'a rien reçu depuis le 2 déc. (`/onboarding` y répond encore « introuvable »). Regarder l'onglet *Deployments* (blocage « Git author » du plan gratuit ? sinon *Promote to Production*). | 🔴 |
+| 2026-12-02 | Vérifier que Vercel déploie bien. Vérifié le 8 déc. dans l'onglet Deployments : chaque commit de `main` passe en production (4212de9 « Ready », Production). Fausse alerte de ma part. | 🟢 |
 | 2026-12-01 | Lancer `site/supabase/migration-006.sql` dans Supabase. Vérifié le 8 déc. : l'API du forum en ligne répond (`/api/notes?forum=1`), la migration est passée. | 🟢 |
 | 2026-12-01 | Optionnel : variable `LLM_MODERATION` sur Vercel (modèle de la relecture automatique du forum). | 🔴 |
 | fin nov. 2026 | 42 fiches de mesures restent à refaire (recherche interrompue par le quota). | 🔴 |
