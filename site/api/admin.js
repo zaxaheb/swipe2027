@@ -84,17 +84,30 @@ export default async function handler(req, res) {
       return res.status(200).json({ mesure: { ...mm, cand: B.candidats[m.P]?.cand, nom: B.candidats[m.P]?.nom }, fiche, origine, remarques: rq });
     }
     const info = (id) => { if (id === "_contact") return { t: "Message via « Nous contacter »", cand: "Contact" }; const m = B.byId[id]; return m ? { t: m.t, cand: B.candidats[m.P]?.cand || m.P } : { t: id, cand: "?" }; };
-    const [stats, chats, fiches, remarques, visites] = await Promise.all([
+    const d30 = new Date(Date.now() - 31 * 864e5).toISOString().slice(0, 10);
+    const toutes = async (table, q) => {             // PostgREST renvoie 1000 lignes max : on pagine
+      let out = [];
+      for (let off = 0; off < 30000; off += 1000) { const r = await select(table, `${q}&limit=1000&offset=${off}`); out = out.concat(r); if (r.length < 1000) break; }
+      return out;
+    };
+    const [stats, chats, fiches, remarques, visites, flux, fnotes, ffils] = await Promise.all([
       rpc("admin_stats", {}),
       select("chats", "select=created_at,mode,mesure_id,question,reponse&order=created_at.desc&limit=150"),
       select("fiches", "select=id,created_at,data&order=created_at.desc&limit=200"),
       select("remarques", "select=id,created_at,mesure_id,type,texte,source_url,statut,user_id&order=created_at.desc&limit=300").catch(() => []),
-      rpc("admin_visites", {}).catch(() => null)          // null tant que migration-004.sql n'a pas été lancée
+      rpc("admin_visites", {}).catch(() => null),         // null tant que migration-004.sql n'a pas été lancée
+      toutes("flux", `select=jour,cle,n&jour=gte.${d30}&order=jour.asc,cle.asc`).catch(() => null),   // parcours dans l'app (migration-005)
+      toutes("forum_notes", `select=created_at,statut&created_at=gte.${d30}&order=created_at.asc`).catch(() => []),
+      toutes("forum_fils", `select=created_at,statut&created_at=gte.${d30}&order=created_at.asc`).catch(() => [])
     ]);
+    const parJour = (L) => { const o = {}; L.forEach((x) => { const k = x.created_at.slice(0, 10) + "|" + x.statut; o[k] = (o[k] || 0) + 1; });
+      return Object.entries(o).map(([k, n]) => { const [jour, statut] = k.split("|"); return { jour, statut, n }; }); };
     stats.top = (stats.top || []).map((x) => ({ ...x, ...info(x.id) }));
     res.status(200).json({
       stats,
       visites,
+      flux,
+      forum: { notes: parJour(fnotes), fils: parJour(ffils) },
       chats: chats.map((c) => ({ ...c, mesure: c.mesure_id ? info(c.mesure_id) : null })),
       remarques: remarques.map((r) => ({ ...r, compte: !!r.user_id, user_id: undefined, ...info(r.mesure_id) })),
       fiches: fiches.map((f) => ({ id: f.id, created_at: f.created_at, resume: f.data?.resume, ...info(f.id) })),

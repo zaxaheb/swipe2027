@@ -36,6 +36,21 @@ select{font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:
 #det h3{font-size:14px;margin:16px 0 6px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 #det ul{margin:0;padding-left:18px}#det li{margin:4px 0}#det p{margin:4px 0}
 .kv{font-size:13px}.kv b{font-weight:600}
+.us-h{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.us-k{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-bottom:16px}
+.us-k div{border:1px solid var(--line);border-radius:10px;padding:10px 12px}.us-k b{display:block;font-size:22px;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.ch h3,#us .rk h3,#us .fn h3{font-size:13.5px;margin:0 0 6px;font-weight:600}
+.us-s{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:22px 0 10px;font-weight:600}
+.cw{position:relative}.cw svg{display:block;width:100%;overflow:visible}.cw text{font:11px var(--sans);fill:var(--muted)}
+.lg{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink);margin-bottom:4px}.lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.tip{position:absolute;pointer-events:none;background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 9px;font-size:12px;box-shadow:0 4px 14px rgba(0,0,0,.08);white-space:nowrap;z-index:2;display:none}
+.tip b{font-variant-numeric:tabular-nums}.tip i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px}
+.cw details{font-size:12px;margin-top:2px}.cw details summary{color:var(--muted);cursor:pointer}
+.hb{display:grid;grid-template-columns:minmax(0,1fr) 120px 48px;gap:8px;align-items:center;font-size:13px;padding:3px 0}
+.hb span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.hb em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.hb .t{height:10px;background:#f0efec;border-radius:0 4px 4px 0}.hb .t i{display:block;height:100%;background:var(--brand);border-radius:0 4px 4px 0;min-width:2px}
+.fn .hb{grid-template-columns:minmax(0,1fr) 120px 92px}@media(max-width:600px){.hb{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 44px}.fn .hb{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 84px}}.fn .hb small{color:var(--muted)}
+.empty{color:var(--muted);font-size:13px;padding:8px 0}
 #login{max-width:380px;margin:80px auto;background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
 </style>
 </head>
@@ -52,6 +67,22 @@ select{font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:
     <div><button id="reset-q" title="Remet à zéro les limites du jour (questions à l'IA, fiches, profil) pour tous les visiteurs">Remettre les limites à zéro</button> <button id="reload">Actualiser</button> <button id="out">Se déconnecter</button></div>
   </div>
   <div class="kpis" id="kpis"></div>
+  <div class="card" style="margin-bottom:14px" id="us"><div class="us-h"><h2 style="margin:0">Usage de l'app</h2>
+    <div class="tabs" id="us-r" style="margin:0"><button aria-pressed="true" data-d="7">7 jours</button><button aria-pressed="false" data-d="14">14 jours</button><button aria-pressed="false" data-d="30">30 jours</button></div></div>
+    <div class="us-k" id="us-k"></div>
+    <div class="grid">
+      <div class="ch"><h3>Visiteurs par jour</h3><div id="c-vis"></div></div>
+      <div class="ch"><h3>Avis donnés par jour <span class="muted small">(swipe + parcours)</span></h3><div id="c-avis"></div></div>
+      <div class="ch"><h3>Utilisation de l'IA par jour</h3><div id="c-ia"></div></div>
+      <div class="ch"><h3>Forum : messages envoyés par jour</h3><div id="c-fo"></div></div>
+    </div>
+    <h3 class="us-s">Entonnoirs</h3>
+    <div class="grid"><div id="f-parc"></div><div id="f-swipe"></div><div id="f-forum"></div><div id="f-notes"></div></div>
+    <h3 class="us-s">Navigation</h3>
+    <div class="grid"><div id="r-entree"></div><div id="r-ecrans"></div><div id="r-trans"></div><div id="r-fonc"></div></div>
+    <div class="grid" style="margin-top:14px"><div id="r-sujets"></div><div id="r-vide"></div></div>
+    <p class="muted small" style="margin-bottom:0">Visiteurs : un appareil par jour (empreinte anonyme). Le reste vient des compteurs agrégés de l'app (aucun identifiant) : ils sont envoyés quand l'onglet se ferme, donc la journée en cours est incomplète.</p>
+  </div>
   <div class="card" style="margin-bottom:14px"><h2>Remarques des utilisateurs</h2>
     <div class="tabs" id="rt"><button aria-pressed="true" data-s="nouveau">À traiter</button><button aria-pressed="false" data-s="traite">Traitées</button><button aria-pressed="false" data-s="rejete">Rejetées</button></div>
     <div class="scroll" id="remarques"></div></div>
@@ -110,7 +141,7 @@ function render(){
   const PV={}; ((V&&V.vues)||[]).forEach(x=>{ (PV[x.jour]=PV[x.jour]||0); PV[x.jour]+=x.n; });
   const k=[["Visiteurs aujourd'hui",auj.visiteurs],["dont sans compte",auj.visiteurs-auj.connectes],["Visites (7 j)",j7.reduce((a,d)=>a+d.visiteurs,0)],["Remarques à traiter",(D.remarques||[]).filter(r=>r.statut==="nouveau").length],["Inscrits",s.inscrits],["Nouveaux (7 j)",s.inscrits_7j],["Profils actifs",s.profils_actifs],["Réponses (swipes)",s.reponses],["Questions à l'IA",s.chats_total],["Questions (7 j)",s.chats_7j],["Fiches générées",s.fiches]];
   $("#kpis").innerHTML=k.map(([l,v])=>`<div class="kpi"><span class="muted small">${l}</span><b>${(v||0).toLocaleString("fr-FR")}</b></div>`).join("");
-  renderTop(); renderRq();
+  renderTop(); renderRq(); try{ renderUsage(); }catch(e){ console.error(e); }
   const fd=d=>new Date(d).toLocaleDateString("fr-FR",{weekday:"short",day:"numeric",month:"short"});
   $("#visites").innerHTML=!V?'<tr><td class="muted">Lance <b>supabase/migration-004.sql</b> dans Supabase pour activer le suivi des visiteurs.</td></tr>':
     `<tr><th>Jour</th><th class="n">Visiteurs</th><th class="n">Sans compte</th><th class="n">Connectés</th><th class="n">Pages vues</th></tr>`+(J.map(d=>`<tr><td>${fd(d.jour)}</td><td class="n"><b>${d.visiteurs}</b></td><td class="n">${d.visiteurs-d.connectes}</td><td class="n">${d.connectes}</td><td class="n">${PV[d.jour]||0}</td></tr>`).join("")||'<tr><td colspan="5" class="muted">Pas encore de visite.</td></tr>');
@@ -249,6 +280,101 @@ if(KEY) load();
   // la file se charge avec le reste du tableau de bord
   if(typeof render==="function"){ const r0=render; render=function(){ window.fqLoad(); return r0.apply(this,arguments); }; }
 })();
+</script>
+
+<script>
+/* ---------- Usage : graphiques en SVG maison (pas de librairie) ----------
+   Couleurs : 1 = violet de la marque, 2 = orange, 3 = turquoise (ordre fixe, vérifié pour le daltonisme). */
+const UC=["#7a3cff","#f47230","#00b894"];
+let URANGE=7;
+document.querySelectorAll("#us-r button").forEach(b=>b.onclick=()=>{ URANGE=+b.dataset.d; document.querySelectorAll("#us-r button").forEach(x=>x.setAttribute("aria-pressed",x===b)); renderUsage(); });
+const nf=n=>(n||0).toLocaleString("fr-FR");
+const jours=n=>{ const o=[]; for(let i=n-1;i>=0;i--) o.push(new Date(Date.now()-i*864e5).toISOString().slice(0,10)); return o; };
+const jc=d=>new Date(d+"T12:00:00Z").toLocaleDateString("fr-FR",{day:"numeric",month:"short"});
+const jl=d=>new Date(d+"T12:00:00Z").toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"});
+function nice(m){ if(m<=4) return 4; const p=Math.pow(10,Math.floor(Math.log10(m))), f=m/p; return (f<=1?1:f<=2?2:f<=2.5?2.5:f<=5?5:10)*p; }
+
+/* courbes (type "line") ou barres (type "bar", une série) par jour, avec réticule + infobulle et tableau des chiffres */
+function chart(el,days,series,type){
+  el.innerHTML=""; const W=Math.max(260,el.clientWidth||480), H=170, L=34, R=8, T=8, B=22, w=W-L-R, h=H-T-B, n=days.length;
+  const tot=series.reduce((a,s)=>a+s.v.reduce((x,y)=>x+y,0),0);
+  const wrap=document.createElement("div"); wrap.className="cw"; el.append(wrap);
+  if(series.length>1) wrap.insertAdjacentHTML("beforeend",`<div class="lg">${series.map((s,i)=>`<span><i style="background:${UC[i]}"></i>${esc(s.name)}</span>`).join("")}</div>`);
+  if(!tot){ wrap.insertAdjacentHTML("beforeend",'<div class="empty">Pas encore de données sur cette période.</div>'); return; }
+  const max=nice(Math.max(...series.flatMap(s=>s.v))), y=v=>T+h-v/max*h, step=w/n, xc=i=>L+step*(i+.5);
+  let g=""; for(let k=0;k<=2;k++){ const v=max*k/2, yy=y(v); g+=`<line x1="${L}" x2="${W-R}" y1="${yy}" y2="${yy}" stroke="${k?"#efeeeb":"#d9d7d2"}"/><text x="${L-6}" y="${yy+4}" text-anchor="end">${nf(v)}</text>`; }
+  const lab=[0,Math.floor((n-1)/2),n-1].filter((v,i,a)=>a.indexOf(v)===i).map(i=>`<text x="${xc(i)}" y="${H-5}" text-anchor="${i===0?"start":i===n-1?"end":"middle"}">${jc(days[i])}</text>`).join("");
+  let m="";
+  if(type==="bar"){ const bw=Math.max(2,Math.min(28,step-2)), r=Math.min(4,bw/2);
+    series[0].v.forEach((v,i)=>{ if(!v) return; const x=xc(i)-bw/2, yt=y(v), yb=T+h, rr=Math.min(r,yb-yt);
+      m+=`<path d="M${x},${yb}V${yt+rr}Q${x},${yt} ${x+rr},${yt}H${x+bw-rr}Q${x+bw},${yt} ${x+bw},${yt+rr}V${yb}Z" fill="${UC[0]}" data-i="${i}"/>`; }); }
+  else series.forEach((s,k)=>{ m+=`<polyline fill="none" stroke="${UC[k]}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="${s.v.map((v,i)=>xc(i)+","+y(v)).join(" ")}"/>`;
+    if(n<=14) s.v.forEach((v,i)=>m+=`<circle cx="${xc(i)}" cy="${y(v)}" r="2.5" fill="${UC[k]}"/>`); });
+  wrap.insertAdjacentHTML("beforeend",`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="${esc(series.map(s=>s.name).join(", "))}, ${n} derniers jours">${g}<g>${m}</g><line class="xh" y1="${T}" y2="${T+h}" stroke="#bdbab4" stroke-dasharray="3 3" visibility="hidden"/><g class="hd"></g>${lab}<rect x="${L}" y="${T}" width="${w}" height="${h}" fill="transparent"/></svg><div class="tip"></div>`);
+  const svg=wrap.querySelector("svg"), tip=wrap.querySelector(".tip"), xh=svg.querySelector(".xh"), hd=svg.querySelector(".hd");
+  const show=i=>{ const x=xc(i); xh.setAttribute("x1",x); xh.setAttribute("x2",x); xh.setAttribute("visibility",type==="bar"?"hidden":"visible");
+    hd.innerHTML=type==="bar"?"":series.map((s,k)=>`<circle cx="${x}" cy="${y(s.v[i])}" r="4.5" fill="${UC[k]}" stroke="#fff" stroke-width="2"/>`).join("");
+    svg.querySelectorAll("path[data-i]").forEach(p=>p.setAttribute("opacity",p.dataset.i==i?1:.45));
+    tip.innerHTML=`<div class="muted" style="margin-bottom:2px">${jl(days[i])}</div>`+series.map((s,k)=>`<div>${series.length>1?`<i style="background:${UC[k]}"></i>`:""}${esc(s.name)} : <b>${nf(s.v[i])}</b></div>`).join("");
+    tip.style.display="block"; const sc=svg.getBoundingClientRect().width/W, px=x*sc, tw=tip.offsetWidth;
+    tip.style.left=Math.max(0,px+12+tw>wrap.clientWidth?px-12-tw:px+12)+"px"; tip.style.top=(series.length>1?22:0)+4+"px"; };
+  const hide=()=>{ tip.style.display="none"; xh.setAttribute("visibility","hidden"); hd.innerHTML=""; svg.querySelectorAll("path[data-i]").forEach(p=>p.setAttribute("opacity",1)); };
+  svg.addEventListener("pointermove",e=>{ const r=svg.getBoundingClientRect(), x=(e.clientX-r.left)*W/r.width, i=Math.floor((x-L)/step); if(i<0||i>=n) return hide(); show(i); });
+  svg.addEventListener("pointerleave",hide);
+  wrap.insertAdjacentHTML("beforeend",`<details><summary>Voir les chiffres</summary><table><tr><th>Jour</th>${series.map(s=>`<th class="n">${esc(s.name)}</th>`).join("")}</tr>${days.map((d,i)=>`<tr><td>${jc(d)}</td>${series.map(s=>`<td class="n">${nf(s.v[i])}</td>`).join("")}</tr>`).reverse().join("")}</table></details>`);
+}
+/* classement en barres horizontales */
+function ranking(el,title,rows,max=10,note="",tri=true){
+  rows=rows.filter(r=>r[1]>0); if(tri) rows.sort((a,b)=>b[1]-a[1]); rows=rows.slice(0,max); const top=Math.max(1,...rows.map(r=>r[1]));
+  el.innerHTML=`<div class="rk"><h3>${title}</h3>${rows.length?rows.map(([l,n])=>`<div class="hb" title="${esc(l)} : ${nf(n)}"><span>${esc(l)}</span><span class="t"><i style="width:${n/top*100}%"></i></span><em>${nf(n)}</em></div>`).join(""):'<div class="empty">Rien sur cette période.</div>'}${note?`<p class="muted small" style="margin:4px 0 0">${note}</p>`:""}</div>`;
+}
+/* entonnoir : chaque étape en % de la première */
+function funnel(el,title,steps){
+  const a=steps[0]?steps[0][1]:0;
+  el.innerHTML=`<div class="fn"><h3>${title}</h3>${a?steps.map(([l,n],i)=>`<div class="hb" title="${esc(l)} : ${nf(n)}"><span>${esc(l)}</span><span class="t"><i style="width:${Math.min(100,n/a*100)}%"></i></span><em>${nf(n)} <small>${i?Math.round(n/a*100)+" %":""}</small></em></div>`).join(""):'<div class="empty">Pas encore de données sur cette période.</div>'}</div>`;
+}
+const ECR={accueil:"Accueil",explorer:"Explorer",swipe:"Swipe",profil:"Profil",sujets:"Sujets",sujet:"Un sujet",candidats:"Candidats",candidat:"Fiche candidat",mesure:"Fiche mesure",chercher:"Recherche",parcours:"Parcours découverte",chat:"Chat IA",hasard:"Au hasard",autre:"Autre"};
+const EVT={"hasard":"Bouton « au hasard »","candidat:filtre":"Filtre sur un candidat","profil:portrait":"Portrait politique ouvert","compte:cree":"Compte créé","notes:tout":"Toutes les notes ouvertes","swipe:passe":"Mesure passée (swipe)","parcours:fiche":"Fiche ouverte depuis le parcours","parcours:recommence":"Parcours recommencé","forum:vue":"Forum ouvert","notes:ouvrir":"Notes de lecteurs ouvertes","notes:ecrire":"Note écrite","forum:envoi":"Message forum envoyé","forum:discussion":"Discussion ouverte","swipe:debut":"Swipe commencé"};
+function renderUsage(){
+  if(!document.getElementById("us")) return;
+  const N=URANGE, days=jours(N), d0=days[0], idx=Object.fromEntries(days.map((d,i)=>[d,i])), z=()=>days.map(()=>0);
+  const F=(D.flux||[]).filter(r=>r.jour>=d0), E={}, byDay={};
+  F.forEach(r=>{ E[r.cle]=(E[r.cle]||0)+r.n; });
+  const sumDay=test=>{ const v=z(); F.forEach(r=>{ if(idx[r.jour]!=null&&test(r.cle)) v[idx[r.jour]]+=r.n; }); return v; };
+  const S=p=>Object.entries(E).filter(([k])=>typeof p==="string"?k===p:p(k)).reduce((a,[,n])=>a+n,0);
+  // séries par jour
+  const J=(D.visites&&D.visites.jours)||[], vis=z(), con=z(); J.forEach(d=>{ if(idx[d.jour]!=null){ vis[idx[d.jour]]=d.visiteurs; con[idx[d.jour]]=d.connectes; } });
+  const avis=sumDay(k=>/^e:avis:(pour|contre|sans)$/.test(k));
+  const ia={chat:z(),fiche:z(),profil:z()}; ((D.stats&&D.stats.usage)||[]).forEach(r=>{ if(ia[r.kind]&&idx[r.jour]!=null) ia[r.kind][idx[r.jour]]+=r.n; });
+  const fo={notes:z(),fils:z()}; ["notes","fils"].forEach(k=>((D.forum&&D.forum[k])||[]).forEach(r=>{ if(idx[r.jour]!=null) fo[k][idx[r.jour]]+=r.n; }));
+  const sessions=S(k=>k.startsWith("e:entree:")), parcD=S(k=>/^e:parcours:debut/.test(k)), parcF=S(k=>/^e:parcours:fin/.test(k));
+  const s7=a=>a.reduce((x,y)=>x+y,0);
+  $("#us-k").innerHTML=[["Visiteurs",s7(vis)],["Ouvertures de l'app",sessions],["Avis donnés",s7(avis)],["Parcours terminés",parcF,parcD?Math.round(parcF/parcD*100)+" % des commencés":""],["Questions à l'IA",s7(ia.chat)],["Messages forum",s7(fo.notes)+s7(fo.fils)],["Comptes créés",S("e:compte:cree")]]
+    .map(([l,v,x])=>`<div><span class="muted small">${l}</span><b>${nf(v)}</b>${x?`<span class="muted small">${x}</span>`:""}</div>`).join("");
+  chart($("#c-vis"),days,[{name:"Visiteurs",v:vis},{name:"dont connectés",v:con}],"line");
+  chart($("#c-avis"),days,[{name:"Avis",v:avis}],"bar");
+  chart($("#c-ia"),days,[{name:"Questions au chat",v:ia.chat},{name:"Fiches générées",v:ia.fiche},{name:"Portraits",v:ia.profil}],"line");
+  chart($("#c-fo"),days,[{name:"Notes de lecteurs",v:fo.notes},{name:"Discussions",v:fo.fils}],"line");
+  // entonnoirs
+  const et=Object.keys(E).map(k=>(k.match(/^e:parcours:etape:(\d+)$/)||[])[1]).filter(Boolean).map(Number), me=et.length?Math.max(...et):0;
+  const pst=[["Parcours commencé",parcD]]; for(let i=1;i<=me;i++) if(i===1||i===me||i%3===0) pst.push(["Question "+i,S("e:parcours:etape:"+i)]); pst.push(["Parcours terminé",parcF]);
+  funnel($("#f-parc"),"Parcours découverte",pst);
+  ranking($("#f-swipe"),"Swipe : ce que font les gens",[["Swipe commencé",S("e:swipe:debut")],["Avis « pour »",S("e:avis:pour")],["Avis « contre »",S("e:avis:contre")],["Sans avis",S("e:avis:sans")],["Mesures passées",S("e:swipe:passe")],["Mode « à l'aveugle » activé",S("e:swipe:aveugle:on")]],10,"Les avis comptent aussi ceux donnés dans le parcours et sur les fiches.",false);
+  funnel($("#f-forum"),"Forum",[["Forum ouvert",S("e:forum:vue")],["Discussion ouverte",S("e:forum:discussion")],["Message envoyé",S("e:forum:envoi")]]);
+  funnel($("#f-notes"),"Notes de lecteurs",[["Notes ouvertes",S("e:notes:ouvrir")+S(k=>k.startsWith("e:notes:volet"))],["Toutes les notes",S("e:notes:tout")],["Note écrite",S(k=>k.startsWith("e:notes:ecrire"))]]);
+  // navigation
+  ranking($("#r-entree"),"Écran d'arrivée",Object.entries(E).filter(([k])=>k.startsWith("e:entree:")).map(([k,n])=>[ECR[k.slice(9)]||k.slice(9),n]));
+  const EC={}; Object.entries(E).forEach(([k,n])=>{ let v=null; if(k.startsWith("t:")) v=k.split(">")[1]; else if(k.startsWith("e:entree:")) v=k.slice(9); if(v) EC[v]=(EC[v]||0)+n; });
+  ranking($("#r-ecrans"),"Écrans les plus ouverts",Object.entries(EC).map(([k,n])=>[ECR[k]||k,n]));
+  ranking($("#r-trans"),"Passages d'un écran à l'autre",Object.entries(E).filter(([k])=>k.startsWith("t:")).map(([k,n])=>{ const [a,b]=k.slice(2).split(">"); return [(ECR[a]||a)+" → "+(ECR[b]||b),n]; }));
+  const FO=Object.entries(E).filter(([k])=>k.startsWith("e:")&&!/^e:(entree|recherche-vide|parcours:etape|parcours:quitte|parcours:debut|parcours:fin|avis|vue:sujet|onglet):/.test(k)&&!/^e:(parcours:(debut|fin)|notes:(ouvrir|tout|ecrire))/.test(k)).map(([k,n])=>[EVT[k.slice(2)]||k.slice(2).replace(/:/g," · "),n]);
+  const SU={}; Object.entries(E).forEach(([k,n])=>{ const m=k.match(/^e:vue:sujet:(.+)$/); if(m) SU[m[1]]=(SU[m[1]]||0)+n; });
+  ranking($("#r-sujets"),"Sujets les plus explorés",Object.entries(SU).map(([k,n])=>[k.replace(/[-_]/g," ").replace(/^./,c=>c.toUpperCase()),n]));
+  ranking($("#r-fonc"),"Fonctions utilisées",FO);
+  ranking($("#r-vide"),"Recherches sans résultat",Object.entries(E).filter(([k])=>k.startsWith("e:recherche-vide:")).map(([k,n])=>[k.slice(17).replace(/-/g," "),n]),15,"À ajouter aux synonymes de la recherche si elles reviennent souvent.");
+  if(D.flux===null) $("#f-parc").insertAdjacentHTML("afterbegin",'<p class="small" style="color:var(--contre)">Lance <b>supabase/migration-005.sql</b> pour activer la mesure des parcours.</p>');
+}
+addEventListener("resize",()=>{ clearTimeout(window._ur); window._ur=setTimeout(()=>{ if(D) renderUsage(); },200); });
 </script>
 
 </body>

@@ -1147,7 +1147,9 @@ function comparables(m){
    Aucun identifiant, aucun cookie, rien d'enregistré sur le téléphone. Envoyé à /api/flux quand la page se ferme. */
 const FX={t:{},e:{},vide:""}; let LASTV=null;
 const track=e=>{ FX.e[e]=(FX.e[e]||0)+1; };
-function trackView(v){ if(LASTV===v) return; if(LASTV){ const k=LASTV+">"+v; FX.t[k]=(FX.t[k]||0)+1; } else track("entree:"+v); LASTV=v; }
+function trackView(v){ if(LASTV===v) return; if(LASTV){ const k=LASTV+">"+v; FX.t[k]=(FX.t[k]||0)+1; } else { track("entree:"+v); visite(v); } LASTV=v; }
+/* une visite par chargement (même compteur anonyme que l'app v1 : empreinte hachée côté serveur, rien sur le téléphone) */
+function visite(v){ setTimeout(()=>{ try{ fetch(API+"/visite",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({vue:v,connecte:!!USER}),keepalive:true}).catch(()=>{}); }catch(e){} },1500); }
 function flush(){ if(FX.vide){ track("recherche-vide:"+FX.vide); FX.vide=""; }
   if(!Object.keys(FX.t).length&&!Object.keys(FX.e).length) return;
   const body=JSON.stringify({t:FX.t,e:FX.e}); FX.t={}; FX.e={};

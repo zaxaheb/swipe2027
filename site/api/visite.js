@@ -3,7 +3,8 @@
 import { createHash } from "node:crypto";
 import { rpc } from "../lib/supa.js";
 
-const VUES = new Set(["swipe", "votes", "cond", "chat", "profil"]);
+const VUES = new Set(["swipe", "votes", "cond", "chat", "profil",   // app v1 (iframe)
+  "accueil", "explorer", "sujets", "sujet", "candidats", "candidat", "mesure", "chercher", "parcours", "hasard"]);   // app v2 : écran d'arrivée
 const BOT = /bot|crawl|spider|preview|slurp|facebookexternalhit|headless|lighthouse/i;
 
 export default async function handler(req, res) {
