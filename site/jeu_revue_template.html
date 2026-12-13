@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Relecture des questions · Swipe 2027, le jeu</title>
+<style>
+:root{--bg:#f7f6f3;--card:#fff;--soft:#f1efeb;--ink:#111;--ink2:#3a3a3a;--muted:#6b6b6b;--line:#e4e1dc;--ok:#1e8f55;--ok-soft:#e4f4ea;--ko:#d63d36;--ko-soft:#fbe7e6;--accent:#7a3cff;
+  --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media (prefers-color-scheme: dark){:root{--bg:#111113;--card:#1b1b1f;--soft:#25252b;--ink:#f3f2f0;--ink2:#d2d0cb;--muted:#9a978f;--line:#2e2e35;--ok:#3fbf7f;--ok-soft:#16301f;--ko:#ff6b63;--ko-soft:#3a1a19;--accent:#a47dff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 var(--sans)}
+a{color:var(--accent)}
+button,textarea{font:inherit;color:inherit}
+.wrap{max-width:820px;margin:0 auto;padding:0 14px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+h1{font-size:18px;margin:0 0 8px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+h1 small{font-size:13px;font-weight:500;color:var(--muted)}
+.fl{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.fl::-webkit-scrollbar{display:none}
+.fl button{flex:none;white-space:nowrap}
+.fl button{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 11px;font-size:13.5px;font-weight:600;cursor:pointer}
+.fl button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.fl button small{font-weight:500;opacity:.7}
+.exp{border:0;background:var(--accent);color:#fff;border-radius:999px;padding:7px 14px;font-weight:700;cursor:pointer;font-size:14px}
+.q{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0}
+.q.ok{border-left-color:var(--ok)}.q.ko{border-left-color:var(--ko)}
+.hd{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12.5px;color:var(--muted);margin-bottom:6px}
+.hd b{color:var(--ink);font-size:13px}
+.tag{background:var(--soft);border-radius:999px;padding:2px 8px;font-weight:600}
+.q h3{margin:0 0 4px;font-size:14px;color:var(--muted);font-weight:600}
+.tx{font-size:16.5px;line-height:1.4;margin:0 0 4px;font-weight:500}
+.ctx{font-size:13.5px;color:var(--ink2);margin:0 0 6px}
+ol,ul{margin:4px 0 6px;padding-left:22px}
+li.good{font-weight:700;color:var(--ok)}
+li.good::after{content:"  ✓"}
+.c{font-size:12.5px;color:var(--muted)}
+.rv{border-top:1px dashed var(--line);margin-top:8px;padding-top:8px;font-size:14px}
+.rv p{margin:0 0 6px}
+.blk{border-radius:8px;padding:7px 9px;margin:6px 0}
+.blk.c1{background:var(--ko-soft)}.blk.r1{background:var(--ok-soft)}
+.blk b{font-size:12.5px}
+.act{display:flex;gap:8px;align-items:flex-start;margin-top:10px}
+.act button{border:1.5px solid var(--line);background:var(--card);border-radius:10px;width:44px;height:40px;font-size:18px;cursor:pointer;flex:none}
+.act button.on.y{background:var(--ok);border-color:var(--ok);color:#fff}
+.act button.on.n{background:var(--ko);border-color:var(--ko);color:#fff}
+.act textarea{flex:1;min-height:40px;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--bg);resize:vertical;font-size:14px}
+.empty{text-align:center;color:var(--muted);padding:40px 0}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 15px;border-radius:999px;font-weight:600;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1><span>Relecture des questions <small id="cnt"></small></span><button class="exp" id="exp">Exporter</button></h1>
+  <div class="fl" id="fm"></div>
+  <div class="fl" id="fs" style="margin-top:6px"></div>
+</div></header>
+<main class="wrap" id="list"></main>
+<div class="toast" id="toast"></div>
+<script>
+"use strict";
+const QS=/*__QUESTIONS__*/null||[];
+const CANDS=/*__CANDIDATS__*/null||{};
+const K="jeu:revue";
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=s=>document.querySelector(s);
+let A={}; try{ A=JSON.parse(localStorage.getItem(K)||"{}"); }catch(e){}
+const save=()=>{ try{ localStorage.setItem(K,JSON.stringify(A)); }catch(e){} };
+const NOMS={qui:"Qui a dit ça ?",tir:"D'où vient le tir ?",defends:"Défends-toi !",prix:"Le Juste Prix",mystere:"Le Programme mystère",promet:"Tout le monde le promet"};
+let FM="tout", FS="tout";
+function toast(t){ const e=$("#toast"); e.textContent=t; e.classList.add("on"); clearTimeout(e._t); e._t=setTimeout(()=>e.classList.remove("on"),1800); }
+const st=id=>A[id]&&A[id].ok===true?"ok":A[id]&&A[id].ok===false?"ko":"todo";
+const nm=p=>CANDS[p]?CANDS[p].cand:p;
+const link=(t,u)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t||u)}</a>`:esc(t||"");
+function blk(x,cls,titre){ if(!x) return ""; return `<div class="blk ${cls}"><b>${titre}</b> ${esc(x.texte)}<div class="c">${esc([x.qui,x.camp].filter(Boolean).join(" · "))} · ${link(x.media,x.url)}</div></div>`; }
+function card(q){
+  const r=q.revele||{}, s=st(q.id), a=A[q.id]||{};
+  let corps="";
+  if(q.manche==="mystere") corps=`<h3>Indices</h3><ol>${(q.indices||[]).map(t=>`<li>${esc(t)}</li>`).join("")}</ol>`;
+  else corps=`<p class="tx">${esc(q.texte)}</p>`;
+  if(q.contexte) corps+=`<p class="ctx">${esc(q.contexte)}</p>`;
+  if(q.choix) corps+=`<ul>${q.choix.map((c,i)=>`<li class="${(q.bonnes?q.bonnes.includes(i):i===q.bonne)?"good":""}">${esc(c.t)}${c.prog?` <span class="c">(${esc(c.prog)})</span>`:""}</li>`).join("")}</ul>`;
+  if(q.nombre!=null) corps+=`<p><b>Réponse : ${esc(q.nombre)} ${esc(q.unite||"")}</b> <span class="c">${q.sur?"sur "+esc(q.sur)+" · ":""}curseur ${esc(q.min)} à ${esc(q.max)}${q.pas?" (pas "+esc(q.pas)+")":""}</span></p>`;
+  return `<article class="q ${s==="todo"?"":s}" data-id="${esc(q.id)}">
+    <div class="hd"><b>${esc(q.id)}</b><span class="tag">${esc(NOMS[q.manche]||q.manche)}</span><span class="tag">niveau ${esc(q.niveau)}</span>${q.enfants?`<span class="tag">Famille</span>`:""}${q.prog?`<span class="tag">${esc(nm(q.prog))}</span>`:""}<span>${esc((q.mesures||[]).join(", "))}</span></div>
+    <h3>${esc(q.q)}</h3>${corps}
+    <div class="rv"><p><b>${esc(r.titre)}</b></p>${r.explication?`<p>${esc(r.explication)}</p>`:""}${r.liste?`<p class="c">${r.liste.map(esc).join(", ")}</p>`:""}
+      ${blk(r.critique,"c1","🗯 Critique")}${blk(r.reponse,"r1","↩ Réponse")}
+      ${r.source?`<div class="c">Source : ${link(r.source.t,r.source.url)}</div>`:`<div class="c" style="color:var(--ko)">Pas de source !</div>`}</div>
+    <div class="act"><button class="y${a.ok===true?" on":""}" data-ok="1" title="Valider">✓</button><button class="n${a.ok===false?" on":""}" data-ok="0" title="Rejeter">✕</button><textarea placeholder="Note (facultatif)" data-note>${esc(a.note||"")}</textarea></div>
+  </article>`;
+}
+function filtres(){
+  const ms=[...new Set(QS.map(q=>q.manche))];
+  $("#fm").innerHTML=[["tout","Toutes",QS.length],...ms.map(m=>[m,NOMS[m]||m,QS.filter(q=>q.manche===m).length])].map(([k,t,n])=>`<button class="${FM===k?"on":""}" data-fm="${k}">${esc(t)} <small>${n}</small></button>`).join("");
+  const base=QS.filter(q=>FM==="tout"||q.manche===FM), c=k=>base.filter(q=>st(q.id)===k).length;
+  $("#fs").innerHTML=[["tout","Toutes",base.length],["todo","À relire",c("todo")],["ok","✓ Validées",c("ok")],["ko","✕ Rejetées",c("ko")]].map(([k,t,n])=>`<button class="${FS===k?"on":""}" data-fs="${k}">${t} <small>${n}</small></button>`).join("");
+  const all=k=>QS.filter(q=>st(q.id)===k).length;
+  $("#cnt").textContent=`${all("ok")} ✓ · ${all("ko")} ✕ · ${all("todo")} à relire`;
+}
+function render(){
+  filtres();
+  const L=QS.filter(q=>(FM==="tout"||q.manche===FM)&&(FS==="tout"||st(q.id)===FS));
+  $("#list").innerHTML=L.length?L.map(card).join(""):`<p class="empty">Aucune question ici.</p>`;
+}
+document.addEventListener("click",e=>{
+  const f=e.target.closest("[data-fm]"); if(f){ FM=f.dataset.fm; return render(); }
+  const g=e.target.closest("[data-fs]"); if(g){ FS=g.dataset.fs; return render(); }
+  const b=e.target.closest("[data-ok]"); if(b){
+    const art=b.closest("[data-id]"), id=art.dataset.id, v=b.dataset.ok==="1", a=A[id]||(A[id]={ok:null,note:""});
+    a.ok=a.ok===v?null:v; save();
+    art.classList.toggle("ok",a.ok===true); art.classList.toggle("ko",a.ok===false);
+    art.querySelector(".y").classList.toggle("on",a.ok===true); art.querySelector(".n").classList.toggle("on",a.ok===false);
+    filtres(); return;
+  }
+});
+document.addEventListener("input",e=>{ if(e.target.matches("[data-note]")){ const id=e.target.closest("[data-id]").dataset.id; const a=A[id]||(A[id]={ok:null,note:""}); a.note=e.target.value; save(); } });
+$("#exp").onclick=async()=>{
+  // seules les questions avec un ✓ ou un ✕ partent ; une note seule ne dit pas si la question est gardée
+  const out={}; let sans=0; for(const q of QS){ const a=A[q.id]; if(!a) continue; if(a.ok===true||a.ok===false) out[q.id]={ok:a.ok,note:a.note||""}; else if(a.note) sans++; }
+  const txt=JSON.stringify(out,null,1);
+  try{ await navigator.clipboard.writeText(txt); toast(Object.keys(out).length+" avis copiés"+(sans?" ("+sans+" note"+(sans>1?"s":"")+" sans ✓ ni ✕ non exportée"+(sans>1?"s":"")+")":"")); }
+  catch(e){ const w=window.open("","_blank"); if(w){ w.document.body.innerText=txt; } else prompt("Copie ce JSON :",txt); }
+};
+render();
+</script>
+</body>
+</html>

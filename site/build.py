@@ -48,3 +48,10 @@ print('app.html', len(h), '| base.json', len(base['mesures']), 'mesures')
 # Version 2 (exploration UX sans swipe) : v2.html
 from build_v2 import build as build_v2
 build_v2(H, progs, S, Mz, fi, c)
+
+# Le jeu en famille : jeu.html + jeu_revue.html (voir build_jeu.py). Une erreur ici ne bloque pas le reste.
+try:
+    from build_jeu import build as build_jeu
+    build_jeu()
+except Exception as e:
+    print('⚠ jeu non construit :', e)

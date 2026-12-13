@@ -1,0 +1,802 @@
+[
+ {
+  "id": "qui-0001",
+  "manche": "qui",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Qui propose ça ?",
+  "texte": "Porter progressivement l’âge de départ à 65 ans et la durée de cotisation à 45 ans, en moins de dix ans.",
+  "choix": [
+   {
+    "t": "Édouard Philippe",
+    "prog": "PHILIPPE"
+   },
+   {
+    "t": "Marine Le Pen",
+    "prog": "RN"
+   },
+   {
+    "t": "Fabien Roussel",
+    "prog": "ROUSSEL"
+   },
+   {
+    "t": "Marine Tondelier",
+    "prog": "TONDELIER"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Édouard Philippe (Horizons)",
+   "explication": "Un an de plus que la réforme de 2023, et 45 ans de cotisation. Ses adversaires l'appelaient déjà « l'homme de la retraite à 67 ans ».",
+   "critique": {
+    "qui": "Concerto RH",
+    "camp": "Analyse de presse (RH)",
+    "texte": "Le média calcule qu'une personne née en 1980 et entrée sur le marché du travail à 22 ans devrait cotiser jusqu'à 67 ans pour valider 45 annuités. Il note aussi qu'aucun chiffrage du rendement n'a été rendu public.",
+    "media": "Concerto RH",
+    "url": "https://www.concerto-rh.fr/retraite-65-ans-45-annuites-edouard-philippe/"
+   },
+   "source": {
+    "t": "Programme officiel",
+    "url": "https://www.edouardphilippe.fr/programme/retraites"
+   }
+  },
+  "mesures": [
+   "philippe-1-1"
+  ],
+  "prog": "PHILIPPE",
+  "contexte": ""
+ },
+ {
+  "id": "qui-0002",
+  "manche": "qui",
+  "niveau": 2,
+  "enfants": true,
+  "q": "Qui propose ça ?",
+  "texte": "Passer le salaire minimum à 2000€ brut par mois dès 2027.",
+  "choix": [
+   {
+    "t": "Marine Tondelier",
+    "prog": "TONDELIER"
+   },
+   {
+    "t": "Nathalie Arthaud",
+    "prog": "ARTHAUD"
+   },
+   {
+    "t": "Édouard Philippe",
+    "prog": "PHILIPPE"
+   },
+   {
+    "t": "Marine Le Pen",
+    "prog": "RN"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Marine Tondelier (Les Écologistes)",
+   "explication": "Piège : Nathalie Arthaud demande aussi un Smic plus haut, mais à 2 200 €. Les enchères sur le Smic sont un sport national.",
+   "critique": {
+    "qui": "Institut de l'entreprise, note de mai 2026",
+    "camp": "Patronat (think tank)",
+    "texte": "Selon le modèle Mésange (Trésor-Insee), 1 Md€ de coût du travail en plus détruit environ 12 500 emplois, davantage près du Smic. Le Smic a « tassé » la grille des salaires plutôt que de la tirer vers le haut.",
+    "media": "Institut de l'entreprise",
+    "url": "https://www.institut-entreprise.fr/wp-content/uploads/2026/06/Effet-dune-hausse-du-SMIC-et-du-cout-du-travail-Note-de-contexte-IDEP.pdf"
+   },
+   "reponse": {
+    "qui": "Boris Vallaud (PS, NFP 2024)",
+    "texte": "Les surcoûts pour les très petites entreprises seraient « compensés » ; Éric Coquerel (LFI) admettait un choc difficile pour certaines.",
+    "media": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/economie/smic-a-1600-euros-boris-vallaud-promet-une-compensation-des-surcouts-pour-les-tres-petites-entreprises"
+   },
+   "source": {
+    "t": "Programme officiel",
+    "url": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027"
+   }
+  },
+  "mesures": [
+   "tondelier-87-1"
+  ],
+  "prog": "TONDELIER",
+  "contexte": ""
+ },
+ {
+  "id": "qui-0003",
+  "manche": "qui",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Qui propose ça ?",
+  "texte": "Supprimer le droit du sol via un référendum, tout en maintenant la possibilité de devenir Français par naturalisation.",
+  "choix": [
+   {
+    "t": "Nicolas Dupont-Aignan",
+    "prog": "DUPONTAIGNAN"
+   },
+   {
+    "t": "Marine Le Pen",
+    "prog": "RN"
+   },
+   {
+    "t": "Bruno Retailleau",
+    "prog": "RETAILLEAU"
+   },
+   {
+    "t": "Éric Zemmour",
+    "prog": "ZEMMOUR"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Nicolas Dupont-Aignan (Debout la France)",
+   "explication": "Le RN et Bruno Retailleau veulent aussi supprimer le droit du sol. Le détail qui trahit : le passage par un référendum.",
+   "critique": {
+    "qui": "Constitutionnalistes interrogés par Public Sénat, cités par le JDF",
+    "camp": "Constitutionnalistes (procédure)",
+    "texte": "Selon eux, l'immigration et la nationalité n'entrent pas dans le champ actuel de l'article 11. Par l'article 89, le Sénat garde un droit de veto.",
+    "media": "Le JDF",
+    "url": "https://lejdf.fr/referendum-sur-limmigration-ce-que-permet-vraiment-larticle-11/"
+   },
+   "reponse": {
+    "qui": "Nicolas Dupont-Aignan",
+    "texte": "Sur la voie du référendum, il répond que ce sont aux Français d'arbitrer. Il critique aussi la méthode du gouvernement sur Mayotte, qu'il juge faite d'effets d'annonce. Ce n'est pas une réponse directe aux objections juridiques.",
+    "media": "Europe 1",
+    "url": "https://www.europe1.fr/politique/fin-du-droit-du-sol-a-mayotte-une-evidence-absolue-pour-nicolas-dupont-aignan-4230035"
+   },
+   "source": {
+    "t": "Programme officiel",
+    "url": "https://www.debout-la-france.fr/notre-projet/"
+   }
+  },
+  "mesures": [
+   "dupontaignan-129-1"
+  ],
+  "prog": "DUPONTAIGNAN",
+  "contexte": ""
+ },
+ {
+  "id": "tir-0001",
+  "manche": "tir",
+  "niveau": 1,
+  "enfants": true,
+  "q": "D'où vient le tir ?",
+  "texte": "Privatiser l'audiovisuel public menacerait un secteur de plus de 300 000 emplois, le pluralisme et l'accès gratuit à la culture.",
+  "contexte": "La mesure visée : Renationaliser les autoroutes pour baisser de 15% les péages et privatiser l’audiovisuel public pour supprimer les 138€ de redevance (Marine Le Pen)",
+  "choix": [
+   {
+    "t": "Syndicats, patronat, associations"
+   },
+   {
+    "t": "Gauche radicale (LFI, extrême gauche)"
+   },
+   {
+    "t": "Économistes et think tanks"
+   },
+   {
+    "t": "Centre et gouvernement"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "41 organisations du monde de la création",
+   "explication": "Producteurs et organisations de l'audiovisuel, dont l'USPA et AnimFrance. Quand on touche à la télé publique, ceux qui la fabriquent montent au créneau.",
+   "critique": {
+    "qui": "41 organisations, dont l'USPA, AnimFrance, l'U2R et l'UPC",
+    "camp": "Monde de la création",
+    "texte": "Privatiser l'audiovisuel public menacerait un secteur de plus de 300 000 emplois, le pluralisme et l'accès gratuit à la culture.",
+    "media": "The Media Leader",
+    "url": "https://fr.themedialeader.com/?p=87190"
+   },
+   "reponse": {
+    "qui": "Sébastien Chenu, vice-président du RN",
+    "texte": "Selon lui, l'audiovisuel public ne respecte plus les critères de neutralité et coûte trop cher.",
+    "media": "The Media Leader",
+    "url": "https://fr.themedialeader.com/?p=87190"
+   },
+   "source": {
+    "t": "Programme officiel",
+    "url": "https://rassemblementnational.fr/22-mesures"
+   }
+  },
+  "mesures": [
+   "rn-6"
+  ],
+  "prog": "RN"
+ },
+ {
+  "id": "tir-0002",
+  "manche": "tir",
+  "niveau": 2,
+  "enfants": false,
+  "q": "D'où vient le tir ?",
+  "texte": "Un Smic à 1 700 € net serait « une fausse bonne idée » qui détruirait environ 230 000 à 250 000 emplois, selon lui. Franceinfo note qu'il n'a pas produit de chiffrage à l'appui.",
+  "contexte": "La mesure visée : Porter le SMIC à 1 700 euros net par mois, réunir une conférence salariale et augmenter le pouvoir d'achat par une CSG progressive (Raphaël Glucksmann)",
+  "choix": [
+   {
+    "t": "Centre et gouvernement"
+   },
+   {
+    "t": "Syndicats, patronat, associations"
+   },
+   {
+    "t": "Économistes et think tanks"
+   },
+   {
+    "t": "Droite (LR et alliés)"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Jean-Pierre Farandou, ministre du Travail",
+   "explication": "Le gouvernement en place tire sur le Smic à 1 700 €. Franceinfo a vérifié : le chiffre des emplois détruits n'était pas étayé.",
+   "critique": {
+    "qui": "Jean-Pierre Farandou, ministre du Travail",
+    "camp": "Gouvernement",
+    "texte": "Un Smic à 1 700 € net serait « une fausse bonne idée » qui détruirait environ 230 000 à 250 000 emplois, selon lui. Franceinfo note qu'il n'a pas produit de chiffrage à l'appui.",
+    "media": "Time France / franceinfo",
+    "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-une-hausse-du-smic-a-1-700-euros-entrainerait-elle-la-destruction-de-230-000-emplois-comme-l-affirme-le-gouvernement_8274335.html"
+   },
+   "reponse": {
+    "qui": "Éric Heyer (OFCE)",
+    "texte": "Il obtient d'abord près de -217 500 emplois (-390 000 par le coût du travail, +172 000 par la demande). En ajoutant l'indexation des allègements de cotisations (+183 000), le bilan tombe à environ -34 500 emplois.",
+    "media": "franceinfo",
+    "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-une-hausse-du-smic-a-1-700-euros-entrainerait-elle-la-destruction-de-230-000-emplois-comme-l-affirme-le-gouvernement_8274335.html"
+   },
+   "source": {
+    "t": "Programme officiel",
+    "url": "https://www.wikiglucksmann.fr/programme.html"
+   }
+  },
+  "mesures": [
+   "glucksmann-19-1"
+  ],
+  "prog": "GLUCKSMANN"
+ },
+ {
+  "id": "tir-0003",
+  "manche": "tir",
+  "niveau": 2,
+  "enfants": false,
+  "q": "D'où vient le tir ?",
+  "texte": "Utiliser l'article 11 pour contourner le Parlement serait selon lui un « coup d'État constitutionnel ». La voie de l'article 89 exige l'accord des deux chambres, difficile à obtenir.",
+  "contexte": "La mesure visée : Instaurer le Référendum d’Initiative Citoyenne et mettre en place la proportionnelle (Marine Le Pen)",
+  "choix": [
+   {
+    "t": "Juristes et institutions"
+   },
+   {
+    "t": "Droite (LR et alliés)"
+   },
+   {
+    "t": "Centre et gouvernement"
+   },
+   {
+    "t": "Gauche (PS, écologistes, PCF)"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Jean-Philippe Derosier, constitutionnaliste",
+   "explication": "Le référendum est la promesse préférée de la campagne. Les juristes rappellent à chaque fois que la Constitution a son mot à dire.",
+   "critique": {
+    "qui": "Jean-Philippe Derosier, constitutionnaliste",
+    "camp": "Juristes",
+    "texte": "Utiliser l'article 11 pour contourner le Parlement serait selon lui un « coup d'État constitutionnel ». La voie de l'article 89 exige l'accord des deux chambres, difficile à obtenir.",
+    "media": "LCP",
+    "url": "https://lcp.fr/actualites/presidentielle-est-il-possible-de-gouverner-par-referendum-comme-le-propose-marine-le"
+   },
+   "reponse": {
+    "qui": "Marine Le Pen",
+    "texte": "Elle estime que le Conseil constitutionnel ne doit pas empêcher le peuple souverain de voter par référendum.",
+    "media": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/la-reforme-des-institutions-au-coeur-du-duel-macron-le-pen-202480"
+   },
+   "source": {
+    "t": "Programme officiel",
+    "url": "https://rassemblementnational.fr/22-mesures"
+   }
+  },
+  "mesures": [
+   "rn-11"
+  ],
+  "prog": "RN"
+ },
+ {
+  "id": "defends-0001",
+  "manche": "defends",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Qu'a vraiment répondu le camp visé ?",
+  "texte": "Privatiser l'audiovisuel public menacerait un secteur de plus de 300 000 emplois, le pluralisme et l'accès gratuit à la culture.",
+  "contexte": "La mesure : Renationaliser les autoroutes pour baisser de 15% les péages et privatiser l’audiovisuel public pour supprimer les 138€ de redevance (Marine Le Pen)",
+  "choix": [
+   {
+    "t": "Selon lui, l'audiovisuel public ne respecte plus les critères de neutralité et coûte trop cher."
+   },
+   {
+    "t": "Selon lui, les chaînes publiques seront rachetées par l'État lui-même."
+   },
+   {
+    "t": "Selon lui, la privatisation créera 300 000 emplois de plus."
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Sébastien Chenu (RN)",
+   "explication": "Le RN ne conteste pas le chiffre des emplois : il attaque la neutralité et le coût de l'audiovisuel public.",
+   "critique": {
+    "qui": "41 organisations, dont l'USPA, AnimFrance, l'U2R et l'UPC",
+    "camp": "Monde de la création",
+    "texte": "Privatiser l'audiovisuel public menacerait un secteur de plus de 300 000 emplois, le pluralisme et l'accès gratuit à la culture.",
+    "media": "The Media Leader",
+    "url": "https://fr.themedialeader.com/?p=87190"
+   },
+   "reponse": {
+    "qui": "Sébastien Chenu, vice-président du RN",
+    "texte": "Selon lui, l'audiovisuel public ne respecte plus les critères de neutralité et coûte trop cher.",
+    "media": "The Media Leader",
+    "url": "https://fr.themedialeader.com/?p=87190"
+   },
+   "source": {
+    "t": "Programme officiel",
+    "url": "https://rassemblementnational.fr/22-mesures"
+   }
+  },
+  "mesures": [
+   "rn-6"
+  ],
+  "prog": "RN"
+ },
+ {
+  "id": "defends-0002",
+  "manche": "defends",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Qu'a vraiment répondu le camp visé ?",
+  "texte": "En 2025, il approuvait le principe des allocations dès le premier enfant mais s'opposait au texte GDR : coût d'environ 5 Md€ et aucune compensation, dans un contexte budgétaire tendu.",
+  "contexte": "La mesure : Verser une allocation familiale de 350 € par mois dès le premier enfant. (Édouard Philippe)",
+  "choix": [
+   {
+    "t": "Il cible les classes moyennes qui travaillent, celles qui paient en général moins de 2 500 à 3 000 € d'impôt, et présente l'ensemble comme un soutien à la natalité."
+   },
+   {
+    "t": "Il annonce que la mesure sera financée par une hausse de la TVA."
+   },
+   {
+    "t": "Il répond que l'allocation sera réservée aux familles de trois enfants."
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Édouard Philippe",
+   "explication": "Il ne répond pas sur le coût : il parle de qui en profite (les classes moyennes) et de natalité.",
+   "critique": {
+    "qui": "Paul Christophe, député Horizons",
+    "camp": "Horizons (camp du candidat)",
+    "texte": "En 2025, il approuvait le principe des allocations dès le premier enfant mais s'opposait au texte GDR : coût d'environ 5 Md€ et aucune compensation, dans un contexte budgétaire tendu.",
+    "media": "LCP",
+    "url": "https://lcp.fr/actualites/allocations-familiales-les-deputes-approuvent-en-commission-le-principe-de-leur"
+   },
+   "reponse": {
+    "qui": "Édouard Philippe",
+    "texte": "Il cible les classes moyennes qui travaillent, celles qui paient en général moins de 2 500 à 3 000 € d'impôt, et présente l'ensemble comme un soutien à la natalité.",
+    "media": "LCP",
+    "url": "https://lcp.fr/actualites/allocations-familiales-edouard-philippe-propose-350-euros-des-le-premier-enfant-443576"
+   },
+   "source": {
+    "t": "Programme officiel",
+    "url": "https://www.edouardphilippe.fr/programme/famille"
+   }
+  },
+  "mesures": [
+   "philippe-5-1"
+  ],
+  "prog": "PHILIPPE"
+ },
+ {
+  "id": "defends-0003",
+  "manche": "defends",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Qu'a vraiment répondu le camp visé ?",
+  "texte": "Un décret convoquant un référendum constitutionnel via l'article 11 serait probablement censuré par le Conseil constitutionnel, dont la jurisprudence s'est renforcée depuis 1962.",
+  "contexte": "La mesure : Instaurer le Référendum d’Initiative Citoyenne et mettre en place la proportionnelle (Marine Le Pen)",
+  "choix": [
+   {
+    "t": "Elle estime que le Conseil constitutionnel ne doit pas empêcher le peuple souverain de voter par référendum."
+   },
+   {
+    "t": "Elle annonce qu'elle renonce au référendum et passera par le Parlement."
+   },
+   {
+    "t": "Elle répond que le RIC sera réservé aux questions locales."
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Marine Le Pen",
+   "explication": "Réponse de principe : le peuple d'abord, le Conseil constitutionnel ensuite. Le débat juridique, lui, reste entier.",
+   "critique": {
+    "qui": "Plusieurs constitutionnalistes cités par Public Sénat",
+    "camp": "Juristes",
+    "texte": "Un décret convoquant un référendum constitutionnel via l'article 11 serait probablement censuré par le Conseil constitutionnel, dont la jurisprudence s'est renforcée depuis 1962.",
+    "media": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/la-reforme-des-institutions-au-coeur-du-duel-macron-le-pen-202480"
+   },
+   "reponse": {
+    "qui": "Marine Le Pen",
+    "texte": "Elle estime que le Conseil constitutionnel ne doit pas empêcher le peuple souverain de voter par référendum.",
+    "media": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/la-reforme-des-institutions-au-coeur-du-duel-macron-le-pen-202480"
+   },
+   "source": {
+    "t": "Programme officiel",
+    "url": "https://rassemblementnational.fr/22-mesures"
+   }
+  },
+  "mesures": [
+   "rn-11"
+  ],
+  "prog": "RN"
+ },
+ {
+  "id": "prix-0001",
+  "manche": "prix",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Combien par mois ?",
+  "texte": "[Le candidat] veut verser une allocation familiale dès le premier enfant. Combien d'euros par mois ?",
+  "nombre": 350,
+  "unite": "€ par mois",
+  "min": 0,
+  "max": 1000,
+  "pas": 10,
+  "revele": {
+   "titre": "350 € par mois (Édouard Philippe)",
+   "explication": "Le candidat ne donne pas de coût. Pour comparer : verser les allocations actuelles dès le premier enfant était estimé à environ 5 Md€ par an par un député Horizons.",
+   "critique": {
+    "qui": "Paul Christophe, député Horizons",
+    "camp": "Horizons (camp du candidat)",
+    "texte": "En 2025, il approuvait le principe des allocations dès le premier enfant mais s'opposait au texte GDR : coût d'environ 5 Md€ et aucune compensation, dans un contexte budgétaire tendu.",
+    "media": "LCP",
+    "url": "https://lcp.fr/actualites/allocations-familiales-les-deputes-approuvent-en-commission-le-principe-de-leur"
+   },
+   "reponse": {
+    "qui": "Édouard Philippe",
+    "texte": "Il cible les classes moyennes qui travaillent, celles qui paient en général moins de 2 500 à 3 000 € d'impôt, et présente l'ensemble comme un soutien à la natalité.",
+    "media": "LCP",
+    "url": "https://lcp.fr/actualites/allocations-familiales-edouard-philippe-propose-350-euros-des-le-premier-enfant-443576"
+   },
+   "source": {
+    "t": "Programme officiel",
+    "url": "https://www.edouardphilippe.fr/programme/famille"
+   }
+  },
+  "mesures": [
+   "philippe-5-1"
+  ],
+  "prog": "PHILIPPE",
+  "contexte": ""
+ },
+ {
+  "id": "prix-0002",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": true,
+  "q": "Combien de milliards d'argent public ?",
+  "texte": "[Le candidat] promet d'investir de l'argent public pour sa « révolution écologique », sur tout le quinquennat. Combien de milliards ?",
+  "nombre": 200,
+  "unite": "Md€ sur 5 ans",
+  "min": 0,
+  "max": 500,
+  "pas": 10,
+  "revele": {
+   "titre": "200 Md€ (Raphaël Glucksmann)",
+   "explication": "Soit 40 Md€ par an en moyenne. Selon Vert, qui cite l'I4CE, seuls 120 Md€ sont des investissements nouveaux : environ 80 Md€ sont déjà engagés.",
+   "critique": {
+    "qui": "Vert",
+    "camp": "Presse écologiste",
+    "texte": "Derrière les 200 Md€, seuls 120 Md€ sont des investissements nouveaux, car environ 80 Md€ sont déjà engagés dans la transition (chiffres I4CE).",
+    "media": "Vert",
+    "url": "https://vert.eco/politique/voitures-electriques-taxe-sur-laviation-nucleaire-ce-que-contient-le-programme-de-raphael-glucksmann-sur-lecologie/"
+   },
+   "reponse": {
+    "qui": "Raphaël Glucksmann",
+    "texte": "Il répond que dans son plan « tout est expliqué et tout est financé », avec trois sources identifiées : contribution sur les très hauts patrimoines, emprunt européen, taxe européenne sur les superprofits pétroliers et gaziers.",
+    "media": "Vert",
+    "url": "https://vert.eco/politique/voitures-electriques-taxe-sur-laviation-nucleaire-ce-que-contient-le-programme-de-raphael-glucksmann-sur-lecologie/"
+   },
+   "source": {
+    "t": "Programme officiel",
+    "url": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i"
+   }
+  },
+  "mesures": [
+   "glucksmann-20-1"
+  ],
+  "prog": "GLUCKSMANN",
+  "contexte": ""
+ },
+ {
+  "id": "prix-0003",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien de milliards pour la défense ?",
+  "texte": "[Le parti] veut porter le budget de la défense à combien de milliards d'euros à l'horizon 2027 ?",
+  "nombre": 55,
+  "unite": "Md€",
+  "min": 0,
+  "max": 150,
+  "pas": 5,
+  "revele": {
+   "titre": "55 Md€ (Rassemblement national)",
+   "explication": "En 2022, l'Institut Montaigne estimait le surcoût à environ 4 Md€ en 2027 par rapport à la trajectoire alors prévue.",
+   "critique": {
+    "qui": "Institut Montaigne",
+    "camp": "Think tank (libéral)",
+    "texte": "La hausse profiterait à l'industrie de défense, mais pourrait freiner d'autres secteurs selon son financement (baisse d'autres dépenses ou déficit).",
+    "media": "Institut Montaigne",
+    "url": "https://institutmontaigne.org/presidentielle-2022/marine-le-pen/porter-le-budget-de-la-defense-a-55-milliards-deuros-a-lhorizon-2027"
+   },
+   "source": {
+    "t": "Programme officiel",
+    "url": "https://rassemblementnational.fr/22-mesures"
+   }
+  },
+  "mesures": [
+   "rn-20"
+  ],
+  "prog": "RN",
+  "contexte": ""
+ },
+ {
+  "id": "mystere-0001",
+  "manche": "mystere",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Qui se cache derrière ce programme ?",
+  "texte": "",
+  "indices": [
+   "Atteindre 85 000 places de prison en 2027",
+   "Supprimer l’IFI qui taxe l’enracinement et créer un IFF, impôt sur la fortune financière, pour taxer la spéculation",
+   "Arrêter les projets éoliens et démanteler progressivement les parcs existants",
+   "Renationaliser les autoroutes pour baisser de 15% les péages et privatiser l’audiovisuel public pour supprimer les 138€ de redevance",
+   "Assurer la priorité nationale d’accès au logement social et à l’emploi"
+  ],
+  "choix": [
+   {
+    "t": "Marine Le Pen",
+    "prog": "RN"
+   },
+   {
+    "t": "Éric Zemmour",
+    "prog": "ZEMMOUR"
+   },
+   {
+    "t": "Bruno Retailleau",
+    "prog": "RETAILLEAU"
+   },
+   {
+    "t": "Nicolas Dupont-Aignan",
+    "prog": "DUPONTAIGNAN"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Marine Le Pen (Rassemblement national)",
+   "explication": "La « priorité nationale » est la signature du RN depuis des années. Les 138 € de redevance aussi, un peu.",
+   "source": {
+    "t": "Programme officiel",
+    "url": "https://rassemblementnational.fr/22-mesures"
+   }
+  },
+  "mesures": [
+   "rn-3-6",
+   "rn-16",
+   "rn-12-2",
+   "rn-6",
+   "rn-1-4"
+  ],
+  "prog": "RN",
+  "contexte": ""
+ },
+ {
+  "id": "mystere-0002",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Qui se cache derrière ce programme ?",
+  "texte": "",
+  "indices": [
+   "Passer à la semaine de 32 heures",
+   "Relocaliser la production en mobilisant les marchés publics",
+   "« 100 % Sécu » : la Sécurité sociale rembourse tous les soins prescrits et remplace les complémentaires",
+   "Rétablir un impôt sur la fortune (ISF)",
+   "Construire une nouvelle génération de réacteurs nucléaires publics"
+  ],
+  "choix": [
+   {
+    "t": "Fabien Roussel",
+    "prog": "ROUSSEL"
+   },
+   {
+    "t": "Jean-Luc Mélenchon",
+    "prog": "LFI"
+   },
+   {
+    "t": "Marine Tondelier",
+    "prog": "TONDELIER"
+   },
+   {
+    "t": "Raphaël Glucksmann",
+    "prog": "GLUCKSMANN"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Fabien Roussel (PCF)",
+   "explication": "32 heures, ISF, 100 % Sécu : beaucoup de gauche. Le nucléaire public, c'est la touche communiste.",
+   "source": {
+    "t": "Programme officiel",
+    "url": "https://www.france-vote.fr/candidats/fabien-roussel"
+   }
+  },
+  "mesures": [
+   "roussel-47-1",
+   "roussel-48-1",
+   "roussel-49-1",
+   "roussel-44-1",
+   "roussel-51-1"
+  ],
+  "prog": "ROUSSEL",
+  "contexte": ""
+ },
+ {
+  "id": "mystere-0003",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": true,
+  "q": "Qui se cache derrière ce programme ?",
+  "texte": "",
+  "indices": [
+   "Un fonds d’adaptation au changement climatique de 2 milliards d’euros par an.",
+   "Augmenter de 20 % en moyenne le salaire des enseignants pendant le quinquennat.",
+   "Verser une allocation familiale de 350 € par mois dès le premier enfant.",
+   "Réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat, en ne remplaçant pas un fonctionnaire sur trois partant à la retraite dans les fonctions de bureau, grâce aux gains de productivité de l’IA.",
+   "Porter progressivement l’âge de départ à 65 ans et la durée de cotisation à 45 ans, en moins de dix ans."
+  ],
+  "choix": [
+   {
+    "t": "Édouard Philippe",
+    "prog": "PHILIPPE"
+   },
+   {
+    "t": "Gabriel Attal",
+    "prog": "ATTAL"
+   },
+   {
+    "t": "Bruno Retailleau",
+    "prog": "RETAILLEAU"
+   },
+   {
+    "t": "Xavier Bertrand",
+    "prog": "BERTRAND"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Édouard Philippe (Horizons)",
+   "explication": "La retraite à 65 ans, avec 45 ans de cotisation : peu de candidats osent le dire aussi franchement.",
+   "source": {
+    "t": "Programme officiel",
+    "url": "https://www.edouardphilippe.fr/programme/retraites"
+   }
+  },
+  "mesures": [
+   "philippe-8-1",
+   "philippe-6-1",
+   "philippe-5-1",
+   "philippe-2-1",
+   "philippe-1-1"
+  ],
+  "prog": "PHILIPPE",
+  "contexte": ""
+ },
+ {
+  "id": "promet-0001",
+  "manche": "promet",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Combien de candidats le promettent ?",
+  "texte": "Instaurer un référendum d'initiative citoyenne (RIC), où les citoyens peuvent déclencher eux-mêmes un vote.",
+  "nombre": 9,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "9 candidats sur 26",
+   "explication": "De l'extrême gauche à l'extrême droite, le RIC fait presque l'unanimité chez ceux qui ne sont pas au pouvoir. Promis, juré.",
+   "liste": [
+    "Jean-Luc Mélenchon",
+    "Marine Le Pen",
+    "Fabien Roussel",
+    "Olivier Becht",
+    "Raphaël Glucksmann",
+    "François Asselineau",
+    "Juan Branco",
+    "Nicolas Dupont-Aignan",
+    "Florian Philippot"
+   ],
+   "source": {
+    "t": "Programme officiel",
+    "url": "https://les-patriotes.fr/projetpourlafrance/"
+   }
+  },
+  "mesures": [],
+  "prog": "",
+  "contexte": ""
+ },
+ {
+  "id": "promet-0002",
+  "manche": "promet",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien de candidats le promettent ?",
+  "texte": "Quitter l'OTAN, ou au moins son commandement intégré.",
+  "nombre": 8,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "8 candidats sur 26",
+   "explication": "Une idée qui réunit des camps qui ne se parlent pas. Certains veulent seulement quitter le commandement intégré, d'autres l'OTAN tout entière.",
+   "liste": [
+    "Jean-Luc Mélenchon",
+    "Éric Zemmour",
+    "Fabien Roussel",
+    "Francis Lalanne",
+    "François Asselineau",
+    "Juan Branco",
+    "Nicolas Dupont-Aignan",
+    "Florian Philippot"
+   ],
+   "source": {
+    "t": "Programme officiel",
+    "url": "https://www.france-vote.fr/candidats/eric-zemmour"
+   }
+  },
+  "mesures": [],
+  "prog": "",
+  "contexte": ""
+ },
+ {
+  "id": "promet-0003",
+  "manche": "promet",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien de candidats le promettent ?",
+  "texte": "Supprimer ou restreindre le droit du sol.",
+  "nombre": 6,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "6 candidats sur 26",
+   "explication": "Six candidats, de la suppression totale (RN, Retailleau, Dupont-Aignan) à la seule suspension à Mayotte (Philippe). À l'inverse, LFI et Marine Tondelier veulent le garantir.",
+   "liste": [
+    "Marine Le Pen",
+    "Éric Zemmour",
+    "Édouard Philippe",
+    "Nicolas Dupont-Aignan",
+    "Bruno Retailleau",
+    "David Lisnard"
+   ],
+   "source": {
+    "t": "Programme officiel",
+    "url": "https://www.avecretailleau.fr/projet"
+   }
+  },
+  "mesures": [],
+  "prog": "",
+  "contexte": ""
+ }
+]

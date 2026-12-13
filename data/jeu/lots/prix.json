@@ -1,0 +1,1842 @@
+[
+ {
+  "id": "prix-001",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien coûterait par an le volet retraites du NFP, retour à 60 ans compris, selon l'Institut Montaigne ?",
+  "texte": "Abroger la réforme Macron passant l’âge de départ à la retraite à 64 ans, puis abaisser l’âge de départ jusqu’à restaurer le droit à la retraite à 60 ans à taux plein pour 40 annuités de cotisations",
+  "contexte": "Mesure de Jean-Luc Mélenchon, La France insoumise",
+  "nombre": 58,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 200,
+  "pas": 1,
+  "revele": {
+   "titre": "≈ 58 Md€ par an",
+   "explication": "Estimation de l'Institut Montaigne pour 2027, dans une fourchette de 49 à 67 Md€. Gilbert Cette va jusqu'à 50 à 120 Md€ pour le seul retour à 60 ans, en comptant les recettes perdues.",
+   "critique": {
+    "qui": "Gilbert Cette, président du Conseil d'orientation des retraites",
+    "camp": "Économistes",
+    "texte": "Cité par l'Institut Montaigne : le seul retour à 60 ans « pourrait induire un coût annuel pour les finances publiques compris entre 50 Md€ et 120 Md€ », si l'on compte la perte de recettes fiscales.",
+    "media": "Institut Montaigne",
+    "url": "https://www.institutmontaigne.org/legislatives-2024/nouveau-front-populaire/abroger-la-reforme-des-retraites-restaurer-la-retraite-a-60-ans-en-prenant-en-compte-le-rsa-en-portant-le-minimum-contributif-au-smic/"
+   },
+   "source": {
+    "t": "Institut Montaigne",
+    "url": "https://www.institutmontaigne.org/legislatives-2024/nouveau-front-populaire/abroger-la-reforme-des-retraites-restaurer-la-retraite-a-60-ans-en-prenant-en-compte-le-rsa-en-portant-le-minimum-contributif-au-smic/"
+   }
+  },
+  "mesures": [
+   "garantir-une-retraite-digne-1"
+  ],
+  "prog": "LFI"
+ },
+ {
+  "id": "prix-002",
+  "manche": "prix",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Combien coûterait par an la garantie d'autonomie pour les jeunes, selon LFI ?",
+  "texte": "Créer une garantie d’autonomie, qui permettra que nul ne soit privé de sa dignité pour vivre : le revenu mensuel de chaque personne atteindra le seuil de pauvreté (1 337 euros pour une personne seule)",
+  "contexte": "Mesure de Jean-Luc Mélenchon, La France insoumise",
+  "nombre": 9.5,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 40,
+  "pas": 0.5,
+  "revele": {
+   "titre": "≈ 9,5 Md€ par an",
+   "explication": "9,5 Md€ en 2027 selon LFI. En 2022, l'Institut Montaigne chiffrait la version jeunes à 12,3 Md€, avec un haut de fourchette à plus de 30 Md€.",
+   "critique": {
+    "qui": "Institut Montaigne",
+    "camp": "Expert (think tank libéral)",
+    "texte": "Le coût est probablement sous-estimé, car le chiffrage ne tient pas compte des changements de comportement. La condition de ressources et le lien avec les aides existantes restent flous.",
+    "media": "Institut Montaigne (analyse de la version 2022)",
+    "url": "https://www.institutmontaigne.org/presidentielle-2022/jean-luc-melenchon/creer-une-garantie-dautonomie-de-trois-ans-sous-reserve-dune-formation-qualifiante-et-sous-conditions-de-ressources-pour-les-18-25-ans/"
+   },
+   "source": {
+    "t": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027"
+   }
+  },
+  "mesures": [
+   "eradiquer-la-pauvrete-1"
+  ],
+  "prog": "LFI"
+ },
+ {
+  "id": "prix-003",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien coûterait par an le « 100 % Sécu », selon l'Institut Montaigne (coût net médian) ?",
+  "texte": "Instaurer le « 100 % Sécu » en remboursant à 100 % les soins de santé prescrits et en intégrant les assurances maladie complémentaires dans la Sécurité sociale",
+  "contexte": "Mesure de Jean-Luc Mélenchon, La France insoumise",
+  "nombre": 17.1,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 60,
+  "pas": 0.5,
+  "revele": {
+   "titre": "≈ 17 Md€ par an",
+   "explication": "17,1 Md€ net selon l'Institut Montaigne, dans une fourchette de 15 à 26 Md€. La Mutualité française, elle, dit 26 Md€ : même mesure, autre calculette.",
+   "critique": {
+    "qui": "Mutualité française",
+    "camp": "Mutuelles",
+    "texte": "Elle estime le coût à 26 Md€, sans compter les gains sur les frais de gestion.",
+    "media": "Institut Montaigne",
+    "url": "https://www.institutmontaigne.org/presidentielle-2022/legislatives-2022/nupes/instaurer-le-100-secu-en-remboursant-100-les-soins-de-sante-prescrits-et-en-integrant-les-mutuelles-dans-la-securite-sociale-2"
+   },
+   "source": {
+    "t": "Institut Montaigne (2022)",
+    "url": "https://www.institutmontaigne.org/presidentielle-2022/legislatives-2022/nupes/instaurer-le-100-secu-en-remboursant-100-les-soins-de-sante-prescrits-et-en-integrant-les-mutuelles-dans-la-securite-sociale-2"
+   }
+  },
+  "mesures": [
+   "construire-la-securite-sociale-integrale-1"
+  ],
+  "prog": "LFI"
+ },
+ {
+  "id": "prix-004",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien coûterait par an cette conscription, selon l'Institut Montaigne (version 2022) ?",
+  "texte": "Instaurer une conscription citoyenne écologique",
+  "contexte": "Mesure de Jean-Luc Mélenchon, La France insoumise",
+  "nombre": 18.5,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 60,
+  "pas": 0.5,
+  "revele": {
+   "titre": "≈ 18,5 Md€ par an",
+   "explication": "Entre 18 et 19,5 Md€ selon l'Institut Montaigne, dont 10,8 Md€ de salaires. L'équipe de campagne disait 7,4 Md€ : plus du simple au double.",
+   "critique": {
+    "qui": "Institut Montaigne",
+    "camp": "Think tank libéral",
+    "texte": "L'institut juge la mesure lourde à mettre en place vu son ampleur. Il chiffre son coût à environ 18,5 Md€ par an, plus du double de l'estimation de LFI. Il note aussi que le service remplacerait une année d'études ou de travail, ce qui réduirait l'activité.",
+    "media": "Institut Montaigne (analyse du programme 2022)",
+    "url": "https://www.institutmontaigne.org/presidentielle-2022/jean-luc-melenchon/mettre-en-place-une-conscription-citoyenne-de-9-mois-remuneree-au-smic-pour-les-moins-de-25-ans/"
+   },
+   "source": {
+    "t": "Institut Montaigne",
+    "url": "https://www.institutmontaigne.org/presidentielle-2022/jean-luc-melenchon/mettre-en-place-une-conscription-citoyenne-de-9-mois-remuneree-au-smic-pour-les-moins-de-25-ans/"
+   }
+  },
+  "mesures": [
+   "creer-une-conscription-ecologique-pour-le-secours-collectif-1"
+  ],
+  "prog": "LFI"
+ },
+ {
+  "id": "prix-005",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": true,
+  "q": "Combien l'État paierait-il par an pour cette isolation, selon le plan de LFI ?",
+  "texte": "Refaire l’isolation d’au moins 700 000 logements par an",
+  "contexte": "Mesure de Jean-Luc Mélenchon, La France insoumise",
+  "nombre": 5.3,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 20,
+  "pas": 0.1,
+  "revele": {
+   "titre": "≈ 5,3 Md€ par an",
+   "explication": "5,3 Md€ par an pour l'État, et autant pour le pôle public bancaire et les autres acteurs : 10,6 Md€ en tout, pour l'isolation seule. Pas de chiffrage indépendant.",
+   "source": {
+    "t": "Plan BTP-Logement Mélenchon 2027",
+    "url": "https://melenchon2027.fr/wp-content/uploads/2026/09/M-27-PLAN-BTP-LOGEMENT.pdf"
+   }
+  },
+  "mesures": [
+   "reussir-la-renovation-energetique-1"
+  ],
+  "prog": "LFI"
+ },
+ {
+  "id": "prix-006",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": true,
+  "q": "Combien coûterait par an ce service public du réemploi, selon LFI ?",
+  "texte": "Structurer un service public du réemploi, avec la mise en place de formations pour certains métiers (électricité, électronique, bâtiment, textile)",
+  "contexte": "Mesure de Jean-Luc Mélenchon, La France insoumise",
+  "nombre": 750,
+  "unite": "M€ par an",
+  "min": 0,
+  "max": 3000,
+  "pas": 50,
+  "revele": {
+   "titre": "≈ 750 M€ par an",
+   "explication": "750 M€ par an pour adosser une ressourcerie à chacune des 4 500 déchèteries. LFI vise 45 000 emplois. Pas d'évaluation indépendante.",
+   "source": {
+    "t": "Réponse de L'Avenir en commun au questionnaire de HOP",
+    "url": "https://www.halteobsolescence.org/wp-content/uploads/2024/10/Reponse-de-Jean-Luc-Melenchon.pdf"
+   }
+  },
+  "mesures": [
+   "consommer-autrement-organiser-une-france-zero-dechet-1"
+  ],
+  "prog": "LFI"
+ },
+ {
+  "id": "prix-007",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": true,
+  "q": "Combien coûterait en 2027 l'objectif « zéro sans-abri », selon LFI ?",
+  "texte": "Faire appliquer le droit inconditionnel à un hébergement d’urgence de qualité et atteindre l’objectif de « zéro sans-abri » à l’issue du quinquennat",
+  "contexte": "Mesure de Jean-Luc Mélenchon, La France insoumise",
+  "nombre": 3,
+  "unite": "Md€ en 2027",
+  "min": 0,
+  "max": 15,
+  "pas": 0.5,
+  "revele": {
+   "titre": "≈ 3 Md€ en 2027",
+   "explication": "3 Md€ en 2027 selon LFI, pour l'hébergement d'urgence et la réquisition de logements vacants réunis. Pas de chiffrage indépendant.",
+   "source": {
+    "t": "L'Avenir en commun",
+    "url": "https://www.lavenirencommun.org/programme/fonder-la-6e-republique/garantir-le-droit-au-logement/#garantir-le-droit-au-logement-1"
+   }
+  },
+  "mesures": [
+   "garantir-le-droit-au-logement-1"
+  ],
+  "prog": "LFI"
+ },
+ {
+  "id": "prix-008",
+  "manche": "prix",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Combien coûterait par an cette baisse de TVA, selon le RN ?",
+  "texte": "Baisser la TVA de 20% à 5.5% sur les produits énergétiques (carburants, fioul, gaz et électricité) en tant que biens de première nécessité",
+  "contexte": "Mesure de Marine Le Pen, Rassemblement national",
+  "nombre": 12,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 50,
+  "pas": 0.5,
+  "revele": {
+   "titre": "≈ 12 Md€ par an",
+   "explication": "12 Md€ selon le RN, 10,3 Md€ selon l'Institut Montaigne, 16,8 Md€ selon Bercy. Trois calculettes, trois résultats.",
+   "critique": {
+    "qui": "Patrice Geoffron",
+    "camp": "Économistes",
+    "texte": "La baisse profite d'abord aux gros rouleurs. Lors de la remise de 2022, les 30 % les plus aisés ont reçu environ 50 € contre 23 € pour les 10 % les plus modestes.",
+    "media": "Terra Nova",
+    "url": "https://tnova.fr/economie-social/finances-macro-economie/baisser-la-tva-sur-les-carburants/"
+   },
+   "source": {
+    "t": "MoneyVox",
+    "url": "https://www.moneyvox.fr/votre-argent/actualites/98274/electricite-gaz-carburant-baisser-la-tva-a-5,5-comme-le-promet-le-rn-combien-ca-coute"
+   }
+  },
+  "mesures": [
+   "rn-4"
+  ],
+  "prog": "RN"
+ },
+ {
+  "id": "prix-009",
+  "manche": "prix",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Sur ces 140 Md€ d'économies, combien l'Institut de l'Entreprise juge-t-il crédibles ?",
+  "texte": "Réaliser 140 milliards d'euros d'économies nettes d'ici 2032, ramener le déficit sous 3 % du PIB en 2030 et la dette à 112 % du PIB en 2032",
+  "contexte": "Mesure de Marine Le Pen, Rassemblement national",
+  "nombre": 7.5,
+  "unite": "Md€",
+  "min": 0,
+  "max": 140,
+  "pas": 0.5,
+  "revele": {
+   "titre": "≈ 7,5 Md€",
+   "explication": "L'Institut de l'Entreprise retrouve bien 140 Md€, mais juge environ 80 % du montant non documenté, fragile ou sans effet sur le déficit. Il garde environ 7,5 Md€ crédibles en 2031.",
+   "critique": {
+    "qui": "Institut de l'Entreprise",
+    "camp": "Think tank patronal",
+    "texte": "Retrouve bien 140 Md€, mais juge environ 80 % du montant non documenté, juridiquement fragile ou sans effet sur le déficit. L'amélioration « crédible » serait d'environ 7,5 Md€ en 2031.",
+    "media": "Planète Grandes Écoles, 8 oct. 2026",
+    "url": "https://www.planetegrandesecoles.com/budget-marine-le-pen-2027-mesures-contre-budget-rn"
+   },
+   "source": {
+    "t": "Planète Grandes Écoles, 8 oct. 2026",
+    "url": "https://www.planetegrandesecoles.com/budget-marine-le-pen-2027-mesures-contre-budget-rn"
+   }
+  },
+  "mesures": [
+   "rn-cb-1"
+  ],
+  "prog": "RN"
+ },
+ {
+  "id": "prix-010",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien coûterait l'indemnisation des sociétés d'autoroutes, selon l'Institut Montaigne ?",
+  "texte": "Renationaliser les autoroutes pour baisser de 15% les péages et privatiser l’audiovisuel public pour supprimer les 138€ de redevance",
+  "contexte": "Mesure de Marine Le Pen, Rassemblement national",
+  "nombre": 40,
+  "unite": "Md€ (une seule fois)",
+  "min": 0,
+  "max": 150,
+  "pas": 1,
+  "revele": {
+   "titre": "≈ 40 Md€",
+   "explication": "Entre 39,5 et 42,1 Md€ selon l'Institut Montaigne, ou environ 30 Md€ en ne reprenant que la dette. La baisse de 15 % des péages coûterait ensuite environ 0,7 Md€ de recettes par an.",
+   "source": {
+    "t": "Institut Montaigne",
+    "url": "https://www.institutmontaigne.org/presidentielle-2022/marine-le-pen/renationaliser-les-concessions-dautoroutes"
+   }
+  },
+  "mesures": [
+   "rn-6"
+  ],
+  "prog": "RN"
+ },
+ {
+  "id": "prix-011",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": true,
+  "q": "Combien coûterait par an cette exonération, selon l'Institut Montaigne (2022) ?",
+  "texte": "Exonérer d’impôt sur le revenu tous les jeunes actifs jusqu’à 30 ans pour qu’ils restent en France et fondent leur famille chez nous",
+  "contexte": "Mesure de Marine Le Pen, Rassemblement national",
+  "nombre": 3.7,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 15,
+  "pas": 0.1,
+  "revele": {
+   "titre": "≈ 3,7 Md€ par an",
+   "explication": "3,6 à 3,7 Md€ par an selon l'Institut Montaigne. Le RN annonce 2 Md€ : presque du simple au double.",
+   "critique": {
+    "qui": "Institut Montaigne",
+    "camp": "Expertise (think tank libéral)",
+    "texte": "Le chiffrage de 2 Md€ avancé par le RN n'est pas justifié ; l'Institut l'estimait à près du double en 2022.",
+    "media": "Institut Montaigne",
+    "url": "https://www.institutmontaigne.org/presidentielle-2022/marine-le-pen/exonerer-tous-les-jeunes-de-moins-de-30-ans-dimpot-sur-le-revenu/"
+   },
+   "source": {
+    "t": "Institut Montaigne",
+    "url": "https://www.institutmontaigne.org/presidentielle-2022/marine-le-pen/exonerer-tous-les-jeunes-de-moins-de-30-ans-dimpot-sur-le-revenu/"
+   }
+  },
+  "mesures": [
+   "rn-7-2"
+  ],
+  "prog": "RN"
+ },
+ {
+  "id": "prix-012",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien coûterait par an cette mesure, selon l'Institut Montaigne (2022) ?",
+  "texte": "Supprimer l’impôt sur les sociétés pour les entrepreneurs de moins de 30 ans pendant les 5 premières années pour éviter leur départ à l’étranger",
+  "contexte": "Mesure de Marine Le Pen, Rassemblement national",
+  "nombre": 735,
+  "unite": "M€ par an",
+  "min": 0,
+  "max": 3000,
+  "pas": 25,
+  "revele": {
+   "titre": "≈ 735 M€ par an",
+   "explication": "735 M€ par an selon l'Institut Montaigne, entre 550 et 920 M€. Le RN, lui, dit 0 €. Des entreprises se créent chaque année, rappelle l'institut : la mesure a donc bien un coût.",
+   "critique": {
+    "qui": "Institut Montaigne",
+    "camp": "Expertise (think tank libéral)",
+    "texte": "Des entreprises sont créées chaque année : la mesure a donc bien un coût, et son effet économique serait « certainement limité ».",
+    "media": "Institut Montaigne",
+    "url": "https://www.institutmontaigne.org/presidentielle-2022/marine-le-pen/exonerer-les-jeunes-createurs-dentreprises-30-ans-dimpot-sur-les-societes"
+   },
+   "source": {
+    "t": "Institut Montaigne",
+    "url": "https://www.institutmontaigne.org/presidentielle-2022/marine-le-pen/exonerer-les-jeunes-createurs-dentreprises-30-ans-dimpot-sur-les-societes"
+   }
+  },
+  "mesures": [
+   "rn-7-3"
+  ],
+  "prog": "RN"
+ },
+ {
+  "id": "prix-013",
+  "manche": "prix",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Combien d'économies dès la première année, selon Jean-Philippe Tanguy (RN) ?",
+  "texte": "Mettre fin aux subventions aux énergies renouvelables et instaurer un moratoire sur les nouveaux projets",
+  "contexte": "Mesure de Marine Le Pen, Rassemblement national",
+  "nombre": 5,
+  "unite": "Md€",
+  "min": 0,
+  "max": 20,
+  "pas": 0.5,
+  "revele": {
+   "titre": "≈ 5 Md€",
+   "explication": "5 Md€ selon le député RN. Mais selon la CRE, les renouvelables ont au contraire rapporté 13,7 Md€ à l'État en 2023. Tout dépend du prix de l'électricité sur le marché.",
+   "source": {
+    "t": "Planète Grandes Écoles",
+    "url": "https://www.planetegrandesecoles.com/budget-marine-le-pen-2027-mesures-contre-budget-rn"
+   }
+  },
+  "mesures": [
+   "rn-cb-4"
+  ],
+  "prog": "RN"
+ },
+ {
+  "id": "prix-014",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien rapporterait par an le nouvel impôt sur la fortune financière, selon le RN ?",
+  "texte": "Supprimer l’IFI qui taxe l’enracinement et créer un IFF, impôt sur la fortune financière, pour taxer la spéculation",
+  "contexte": "Mesure de Marine Le Pen, Rassemblement national",
+  "nombre": 3,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 15,
+  "pas": 0.5,
+  "revele": {
+   "titre": "≈ 3 Md€ par an",
+   "explication": "Environ 3 Md€ selon le RN, un montant jugé « envisageable » par Simon-Pierre Sengayrac (Fondation Jean-Jaurès). Moins les 2 Md€ de l'IFI supprimé : gain net d'environ 1 Md€.",
+   "source": {
+    "t": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/economie/limpot-sur-la-fortune-financiere-propose-par-le-rn-une-mesure-pour-faire-plaisir-aux-proprietaires"
+   }
+  },
+  "mesures": [
+   "rn-16"
+  ],
+  "prog": "RN"
+ },
+ {
+  "id": "prix-015",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien coûterait par an la baisse de CSG sur les bas salaires, selon le groupe socialiste ?",
+  "texte": "Porter le SMIC à 1 700 euros net par mois, réunir une conférence salariale et augmenter le pouvoir d'achat par une CSG progressive",
+  "contexte": "Mesure de Raphaël Glucksmann, PS / Place publique",
+  "nombre": 10,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 40,
+  "pas": 1,
+  "revele": {
+   "titre": "≈ 10 Md€ par an",
+   "explication": "10 Md€ de recettes en moins pour la Sécurité sociale, compensés selon le contre-budget PS par une CSG sur les très gros héritages et une taxe sur les géants du numérique. Le coût de la hausse du Smic pour les employeurs n'est pas chiffré.",
+   "critique": {
+    "qui": "Groupe d'experts sur le Smic",
+    "camp": "Experts / institutions",
+    "texte": "Les allègements de cotisations créent des « trappes à bas salaires » : au-dessus du Smic, une hausse de net de 100 € peut coûter plus de 400 € à l'employeur, ce qui freine les augmentations.",
+    "media": "vie-publique.fr",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/301429_0.pdf"
+   },
+   "source": {
+    "t": "Selectra (contre-budget des députés socialistes)",
+    "url": "https://selectra.info/finance/actualites/marche/csg-progressive-2027-salaire-net-smic"
+   }
+  },
+  "mesures": [
+   "glucksmann-19-1"
+  ],
+  "prog": "GLUCKSMANN"
+ },
+ {
+  "id": "prix-016",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Sur ces 200 Md€, combien sont de vrais investissements nouveaux, selon Vert (chiffres I4CE) ?",
+  "texte": "Nous investirons, sur la durée du quinquennat, 200 milliards d’euros d’argent public.",
+  "contexte": "Mesure de Raphaël Glucksmann, PS / Place publique",
+  "nombre": 120,
+  "unite": "Md€ sur 5 ans",
+  "min": 0,
+  "max": 200,
+  "pas": 5,
+  "revele": {
+   "titre": "≈ 120 Md€ sur 5 ans",
+   "explication": "120 Md€ seulement : environ 80 Md€ sont déjà engagés dans la transition. Un classique des campagnes : additionner le neuf et le déjà prévu.",
+   "critique": {
+    "qui": "Vert",
+    "camp": "Presse écologiste",
+    "texte": "Derrière les 200 Md€, seuls 120 Md€ sont des investissements nouveaux, car environ 80 Md€ sont déjà engagés dans la transition (chiffres I4CE).",
+    "media": "Vert",
+    "url": "https://vert.eco/politique/voitures-electriques-taxe-sur-laviation-nucleaire-ce-que-contient-le-programme-de-raphael-glucksmann-sur-lecologie/"
+   },
+   "source": {
+    "t": "Vert",
+    "url": "https://vert.eco/politique/voitures-electriques-taxe-sur-laviation-nucleaire-ce-que-contient-le-programme-de-raphael-glucksmann-sur-lecologie/"
+   }
+  },
+  "mesures": [
+   "glucksmann-20-1"
+  ],
+  "prog": "GLUCKSMANN"
+ },
+ {
+  "id": "prix-017",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": true,
+  "q": "Combien coûterait par an un Smic à 1 600 € net aux finances publiques, selon l'Institut Montaigne ?",
+  "texte": "Augmenter le SMIC à 1600 euros net dans les deux ans qui suivent notre accession au pouvoir.",
+  "contexte": "Mesure de Raphaël Glucksmann, PS / Place publique",
+  "nombre": 19,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 60,
+  "pas": 1,
+  "revele": {
+   "titre": "≈ 19 Md€ par an",
+   "explication": "Environ 19 Md€ selon l'Institut Montaigne, surtout via les allègements de cotisations. La Fondation Jean-Jaurès dit près de 4 Md€. Même Smic, presque cinq fois moins cher selon qui compte.",
+   "source": {
+    "t": "Institut Montaigne",
+    "url": "https://www.institutmontaigne.org/legislatives-2024/nouveau-front-populaire/augmenter-le-smic-a-1600-e-net"
+   }
+  },
+  "mesures": [
+   "glucksmann-290-2"
+  ],
+  "prog": "GLUCKSMANN"
+ },
+ {
+  "id": "prix-018",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien coûte un emploi par an dans Territoires zéro chômeur, selon la Cour des comptes (2023) ?",
+  "texte": "Généraliser le dispositif Territoires zéro chômeur de longue durée, créer un CDI d'insertion harmonisé et des comités locaux pour l'emploi partout en France.",
+  "contexte": "Mesure de Raphaël Glucksmann, PS / Place publique",
+  "nombre": 28000,
+  "unite": "€ par emploi et par an",
+  "min": 0,
+  "max": 80000,
+  "pas": 1000,
+  "revele": {
+   "titre": "≈ 28 000 € par emploi",
+   "explication": "Environ 28 000 € par emploi, contre 12 000 € en entreprise d'insertion. Une fois retirées les allocations évitées, le comité scientifique arrive à 11 300 à 13 700 € net.",
+   "critique": {
+    "qui": "Cour des comptes (juin 2025)",
+    "camp": "Institution indépendante",
+    "texte": "Le dispositif coûte environ 28 000 € par emploi en 2023, bien plus que les entreprises d'insertion. Ses besoins élevés en moyens fragilisent sa pérennisation.",
+    "media": "Banque des Territoires",
+    "url": "https://www.banquedesterritoires.fr/territoires-zero-chomeur-un-projet-innovant-mais-couteux-selon-la-cour-des-comptes"
+   },
+   "source": {
+    "t": "Banque des Territoires",
+    "url": "https://www.banquedesterritoires.fr/territoires-zero-chomeur-un-projet-innovant-mais-couteux-selon-la-cour-des-comptes"
+   }
+  },
+  "mesures": [
+   "glucksmann-290-3"
+  ],
+  "prog": "GLUCKSMANN"
+ },
+ {
+  "id": "prix-019",
+  "manche": "prix",
+  "niveau": 1,
+  "enfants": true,
+  "q": "De combien cette abrogation creuserait-elle le déficit des retraites en 2035, selon la Cour des comptes ?",
+  "texte": "Abroger la réforme Macron de 2023.",
+  "contexte": "Mesure de Raphaël Glucksmann, PS / Place publique",
+  "nombre": 10.4,
+  "unite": "Md€ en 2035",
+  "min": 0,
+  "max": 40,
+  "pas": 0.1,
+  "revele": {
+   "titre": "≈ 10,4 Md€ en 2035",
+   "explication": "10,4 Md€ en 2035 selon la Cour des comptes. Un simple arrêt à 63 ans coûterait 13 Md€ aux finances publiques la même année.",
+   "critique": {
+    "qui": "Pierre Moscovici, premier président de la Cour des comptes (mars 2025)",
+    "camp": "Institution indépendante",
+    "texte": "« Si vous retirez cette réforme, si vous l'abrogez, c'est 10 milliards de plus qu'il faut trouver ».",
+    "media": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/emploi/retraites-si-vous-abrogez-la-reforme-de-2023-cest-10-milliards-deuros-de-plus-quil-faut-trouver-souligne-pierre-moscovici"
+   },
+   "source": {
+    "t": "Public Sénat (Cour des comptes)",
+    "url": "https://www.publicsenat.fr/actualites/emploi/retraites-si-vous-abrogez-la-reforme-de-2023-cest-10-milliards-deuros-de-plus-quil-faut-trouver-souligne-pierre-moscovici"
+   }
+  },
+  "mesures": [
+   "glucksmann-290-4"
+  ],
+  "prog": "GLUCKSMANN"
+ },
+ {
+  "id": "prix-020",
+  "manche": "prix",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Pour le SNU, un dispositif voisin, combien coûterait une généralisation par an, selon la Cour des comptes ?",
+  "texte": "Un service civique universel et obligatoire : dix mois de la vie de chaque jeune Français consacrés à la nation",
+  "contexte": "Mesure de Raphaël Glucksmann, PS / Place publique",
+  "nombre": 5,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 20,
+  "pas": 0.5,
+  "revele": {
+   "titre": "≈ 5 Md€ par an",
+   "explication": "Près de 5 Md€ par an au lieu de 2 : la Cour jugeait le coût « largement sous-estimé ». France Stratégie chiffre un service civil universel à 1,7 à 3,5 Md€ par an pour environ 600 000 jeunes.",
+   "critique": {
+    "qui": "Cour des comptes (rapport de septembre 2024 sur le SNU)",
+    "camp": "Institution de contrôle",
+    "texte": "Pour le SNU, dispositif voisin, la Cour jugeait le coût « largement sous-estimé » : une généralisation approcherait 5 Md€ par an, au lieu de 2.",
+    "media": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/serie-dete-emmanuel-macron-10-ans-apres-quel-bilan-le-service-national-universel-snu-enterre-avant-davoir-ete-generalise"
+   },
+   "source": {
+    "t": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/serie-dete-emmanuel-macron-10-ans-apres-quel-bilan-le-service-national-universel-snu-enterre-avant-davoir-ete-generalise"
+   }
+  },
+  "mesures": [
+   "glucksmann-300-13"
+  ],
+  "prog": "GLUCKSMANN"
+ },
+ {
+  "id": "prix-021",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": true,
+  "q": "Combien cette réforme rapporterait-elle par an à terme, selon l'équipe d'Édouard Philippe ?",
+  "texte": "Porter progressivement l’âge de départ à 65 ans et la durée de cotisation à 45 ans, en moins de dix ans.",
+  "contexte": "Mesure d'Édouard Philippe, Horizons",
+  "nombre": 30,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 100,
+  "pas": 1,
+  "revele": {
+   "titre": "≈ 30 Md€ par an",
+   "explication": "30 Md€ par an selon son équipe : 10 Md€ pour les retraites, 20 Md€ pour les finances publiques. Aucun organisme indépendant ne l'a vérifié.",
+   "critique": {
+    "qui": "Tribune Uscope",
+    "camp": "Newsletter indépendante (Substack)",
+    "texte": "Les 30 milliards restent un chiffrage politique à faire expertiser. Il faut distinguer l'économie comptable de l'économie réellement constatée.",
+    "media": "Tribune Uscope",
+    "url": "https://tribuneuscope.substack.com/p/retraites-edouard-philippe-met-65"
+   },
+   "source": {
+    "t": "franceinfo",
+    "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/retraite-a-65-ans-45-annuites-edouard-philippe-devoile-son-projet_8215802.html"
+   }
+  },
+  "mesures": [
+   "philippe-1-1"
+  ],
+  "prog": "PHILIPPE"
+ },
+ {
+  "id": "prix-022",
+  "manche": "prix",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Pour un scénario proche (12 mois au lieu de 18 pour les moins de 53 ans), combien d'économies par an selon l'Unédic ?",
+  "texte": "Limiter à 12 mois l’indemnisation chômage des moins de 50 ans.",
+  "contexte": "Mesure d'Édouard Philippe, Horizons",
+  "nombre": 6,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 20,
+  "pas": 0.5,
+  "revele": {
+   "titre": "≈ 6 Md€ par an",
+   "explication": "Près de 6 Md€ par an, et 45 % des allocataires touchés, selon l'Unédic en 2024. Le candidat ne chiffre pas sa propre version.",
+   "source": {
+    "t": "Unédic",
+    "url": "https://www.unedic.org/publications/reforme-2023-premiers-effets-de-la-reforme-de-contracyclicite"
+   }
+  },
+  "mesures": [
+   "philippe-3-1"
+  ],
+  "prog": "PHILIPPE"
+ },
+ {
+  "id": "prix-023",
+  "manche": "prix",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Une loi de 2025 voulait verser les allocations actuelles dès le premier enfant. Combien coûtait-elle par an, selon un député Horizons ?",
+  "texte": "Verser une allocation familiale de 350 € par mois dès le premier enfant.",
+  "contexte": "Mesure d'Édouard Philippe, Horizons",
+  "nombre": 5,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 20,
+  "pas": 0.5,
+  "revele": {
+   "titre": "≈ 5 Md€ par an",
+   "explication": "Environ 5 Md€ par an selon Paul Christophe, député Horizons, qui s'y opposait faute de compensation. Le candidat d'Horizons propose aujourd'hui 350 € par mois dès le premier enfant, sans chiffrage.",
+   "critique": {
+    "qui": "Paul Christophe, député Horizons",
+    "camp": "Horizons (camp du candidat)",
+    "texte": "En 2025, il approuvait le principe des allocations dès le premier enfant mais s'opposait au texte GDR : coût d'environ 5 Md€ et aucune compensation, dans un contexte budgétaire tendu.",
+    "media": "LCP",
+    "url": "https://lcp.fr/actualites/allocations-familiales-les-deputes-approuvent-en-commission-le-principe-de-leur"
+   },
+   "source": {
+    "t": "LCP",
+    "url": "https://lcp.fr/actualites/allocations-familiales-les-deputes-approuvent-en-commission-le-principe-de-leur"
+   }
+  },
+  "mesures": [
+   "philippe-5-1"
+  ],
+  "prog": "PHILIPPE"
+ },
+ {
+  "id": "prix-024",
+  "manche": "prix",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Combien coûtent par an les catastrophes naturelles en France, selon Édouard Philippe ?",
+  "texte": "Un fonds d’adaptation au changement climatique de 2 milliards d’euros par an.",
+  "contexte": "Mesure d'Édouard Philippe, Horizons",
+  "nombre": 5,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 20,
+  "pas": 0.5,
+  "revele": {
+   "titre": "≈ 5 Md€ par an",
+   "explication": "Environ 5 Md€ par an selon le candidat. D'où son fonds de 2 Md€ par an, en partie déjà couvert par des fonds existants fusionnés (Fonds Barnier, Fonds vert).",
+   "source": {
+    "t": "L'Info durable (AFP)",
+    "url": "https://www.linfodurable.fr/entre-le-deni-du-rn-et-le-dogme-de-lfi-le-plan-dedouard-philippe-pour-une-politique-de-securite"
+   }
+  },
+  "mesures": [
+   "philippe-8-1"
+  ],
+  "prog": "PHILIPPE"
+ },
+ {
+  "id": "prix-025",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": true,
+  "q": "Combien coûte en moyenne une place de prison, selon la Cour des comptes ?",
+  "texte": "Construire 30 000 places de prison pour les peines courtes, avec une loi d’accélération des prisons.",
+  "contexte": "Mesure d'Édouard Philippe, Horizons",
+  "nombre": 270000,
+  "unite": "€ par place",
+  "min": 0,
+  "max": 1000000,
+  "pas": 10000,
+  "revele": {
+   "titre": "≈ 270 000 € par place",
+   "explication": "Environ 270 000 € par place (Cour des comptes, citée par l'iFRAP). Le programme ne chiffre pas ses 30 000 places, qui pourraient coûter moins si ce sont des places légères pour courtes peines.",
+   "critique": {
+    "qui": "Samuel-Frédéric Servière, iFRAP",
+    "camp": "Experts (finances publiques)",
+    "texte": "Le coût du plan 15 000 est passé de 3,9 à environ 5,7 Md€ ; il juge sa soutenabilité douteuse vu les contraintes budgétaires.",
+    "media": "iFRAP",
+    "url": "https://www.ifrap.org/emploi-et-politiques-sociales/construction-de-prisons-quand-une-loi-dexception"
+   },
+   "source": {
+    "t": "iFRAP",
+    "url": "https://www.ifrap.org/emploi-et-politiques-sociales/construction-de-prisons-quand-une-loi-dexception"
+   }
+  },
+  "mesures": [
+   "philippe-177-4"
+  ],
+  "prog": "PHILIPPE"
+ },
+ {
+  "id": "prix-026",
+  "manche": "prix",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Combien un salarié au salaire médian gagnerait-il en plus par mois, selon LR ?",
+  "texte": "Instaurer un seuil « zéro cotisation » à partir de 1 623 heures par an, au lieu de 1 607. Au-delà, plus aucune cotisation sociale, ni salariale ni patronale.",
+  "contexte": "Mesure de Bruno Retailleau, LR",
+  "nombre": 230,
+  "unite": "€ nets par mois",
+  "min": 0,
+  "max": 1000,
+  "pas": 10,
+  "revele": {
+   "titre": "≈ 230 € nets par mois",
+   "explication": "Environ 230 € nets par mois selon LR, qui chiffre le gain total à près de 11 Md€. Aucune source indépendante n'a chiffré le coût pour les finances publiques.",
+   "critique": {
+    "qui": "Journal de l'économie",
+    "camp": "Presse économique",
+    "texte": "Le financement des 30 Md€ du plan et la méthode de calcul des gains annoncés ne sont pas détaillés.",
+    "media": "Journal de l'économie",
+    "url": "https://www.journaldeleconomie.fr/la-fete-est-finie-travailler-plus-aides-plafonnees-le-plan-qui-va-bousculer-les-francais/"
+   },
+   "source": {
+    "t": "Les Républicains (brochure du parti)",
+    "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf"
+   }
+  },
+  "mesures": [
+   "retailleau-29-1"
+  ],
+  "prog": "RETAILLEAU"
+ },
+ {
+  "id": "prix-027",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien coûterait par an ce Revenu familial, selon le candidat ?",
+  "texte": "Fusionner douze dispositifs en un Revenu familial de 240 euros par enfant, versé chaque mois à tous, dès le premier enfant, de la naissance à dix-huit ans.",
+  "contexte": "Mesure de Bruno Retailleau, LR",
+  "nombre": 40.3,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 100,
+  "pas": 0.5,
+  "revele": {
+   "titre": "≈ 40 Md€ par an",
+   "explication": "40,3 Md€ par an, financés par la suppression de douze dispositifs existants (environ 41 Md€). Sur le papier, l'opération est donc presque blanche.",
+   "critique": {
+    "qui": "info.fr (analyse)",
+    "camp": "Presse",
+    "texte": "L'article juge le financement massif et théorique, et pose la question de la conformité de la clause de résidence au droit européen.",
+    "media": "info.fr",
+    "url": "https://info.fr/versement-familial-unique-retailleau-rejoint-mesure-philippe/"
+   },
+   "source": {
+    "t": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/politique-familiale-allocations-creches-que-proposent-les-candidats-a-la-presidentielle"
+   }
+  },
+  "mesures": [
+   "retailleau-30-4"
+  ],
+  "prog": "RETAILLEAU"
+ },
+ {
+  "id": "prix-028",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien d'économies cumulées sur cinq ans, selon le candidat ?",
+  "texte": "Partir dès 63 ans sera un droit. À 65 ans, le taux plein sera garanti à tous, quels que soient les trimestres cotisés ou validés.",
+  "contexte": "Mesure de Bruno Retailleau, LR",
+  "nombre": 40,
+  "unite": "Md€ sur 5 ans",
+  "min": 0,
+  "max": 150,
+  "pas": 1,
+  "revele": {
+   "titre": "≈ 40 Md€ sur 5 ans",
+   "explication": "40 Md€ cumulés sur cinq ans selon Bruno Retailleau. Dans son plan global, la décote entre 63 et 65 ans rapporte à elle seule environ 12 Md€.",
+   "source": {
+    "t": "LCP",
+    "url": "https://lcp.fr/actualites/retraites-bruno-retailleau-veut-un-age-minimal-de-depart-a-63-ans-et-un-taux-plein-a-65"
+   }
+  },
+  "mesures": [
+   "retailleau-30-5"
+  ],
+  "prog": "RETAILLEAU"
+ },
+ {
+  "id": "prix-029",
+  "manche": "prix",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Combien coûterait à l'État ou aux régions le relèvement du seuil de 50 à 100 salariés, selon Bruno Le Maire (2018) ?",
+  "texte": "Supprimer ou recentrer, dès le lendemain de l'élection, les cent règles qui pénalisent le plus la production. Exemple : le seuil de 50 salariés sera relevé à 100 pour toutes les obligations.",
+  "contexte": "Mesure de Bruno Retailleau, LR",
+  "nombre": 600,
+  "unite": "M€",
+  "min": 0,
+  "max": 3000,
+  "pas": 50,
+  "revele": {
+   "titre": "≈ 600 M€",
+   "explication": "600 M€ selon Bruno Le Maire, qui s'opposait en 2018 à ce relèvement. Le candidat ne chiffre pas la mesure.",
+   "critique": {
+    "qui": "Bruno Le Maire, ministre de l'Économie",
+    "camp": "Gouvernement (2018-2019)",
+    "texte": "Il s'était opposé au relèvement à 100, en évoquant un coût de 600 M€.",
+    "media": "MoneyVox",
+    "url": "https://www.moneyvox.fr/actu/69875/loi-pacte-les-deputes-actent-la-simplification-des-seuils-pour-les-entreprises"
+   },
+   "source": {
+    "t": "MoneyVox",
+    "url": "https://www.moneyvox.fr/actu/69875/loi-pacte-les-deputes-actent-la-simplification-des-seuils-pour-les-entreprises"
+   }
+  },
+  "mesures": [
+   "retailleau-30-10"
+  ],
+  "prog": "RETAILLEAU"
+ },
+ {
+  "id": "prix-030",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": true,
+  "q": "Combien coûterait par an le programme retraites de Fabien Roussel, selon l'Institut Montaigne (2022) ?",
+  "texte": "Abroger la réforme de 2023 et revenir à un départ à 60 ans",
+  "contexte": "Mesure de Fabien Roussel, PCF",
+  "nombre": 87.7,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 300,
+  "pas": 1,
+  "revele": {
+   "titre": "≈ 88 Md€ par an",
+   "explication": "87,7 Md€ par an en estimation médiane, dans une fourchette de 54,8 à 176,6 Md€. Le camp Roussel annonçait 30 à 40 Md€.",
+   "critique": {
+    "qui": "Institut Montaigne",
+    "camp": "Think tank libéral",
+    "texte": "Coût médian estimé à 87,7 Md€ par an, bien au-dessus des 30 à 40 Md€ annoncés. Effet macroéconomique jugé probablement négatif : moins d'actifs et risque de pénuries de main-d'œuvre.",
+    "media": "Institut Montaigne",
+    "url": "https://www.institutmontaigne.org/presidentielle-2022/fabien-roussel/restaurer-la-retraite-a-60-ans-a-taux-plein-porter-la-pension-a-75-du-revenu-net-des-dix-meilleures-annees-pour-le-public-et-le-prive/"
+   },
+   "source": {
+    "t": "Institut Montaigne (2022)",
+    "url": "https://www.institutmontaigne.org/presidentielle-2022/fabien-roussel/restaurer-la-retraite-a-60-ans-a-taux-plein-porter-la-pension-a-75-du-revenu-net-des-dix-meilleures-annees-pour-le-public-et-le-prive/"
+   }
+  },
+  "mesures": [
+   "roussel-46-1"
+  ],
+  "prog": "ROUSSEL"
+ },
+ {
+  "id": "prix-031",
+  "manche": "prix",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Combien d'argent faudrait-il transférer des complémentaires vers l'Assurance maladie, selon le président de la Mutualité française de l'époque ?",
+  "texte": "« 100 % Sécu » : la Sécurité sociale rembourse tous les soins prescrits et remplace les complémentaires",
+  "contexte": "Mesure de Fabien Roussel, PCF",
+  "nombre": 42.4,
+  "unite": "Md€",
+  "min": 0,
+  "max": 150,
+  "pas": 0.5,
+  "revele": {
+   "titre": "≈ 42 Md€",
+   "explication": "42,4 Md€ selon Thierry Beaudet. Le coût net pour l'argent public est plus bas, 17,1 Md€ par an selon l'Institut Montaigne, car les ménages ne paieraient plus de mutuelle.",
+   "critique": {
+    "qui": "Thierry Beaudet, alors président de la Mutualité française",
+    "camp": "Mutualité",
+    "texte": "Il doute de la faisabilité : supprimer les complémentaires supposerait de transférer 42,4 Md€ vers l'Assurance maladie.",
+    "media": "Public Sénat (2017)",
+    "url": "https://www.publicsenat.fr/actualites/politique/des-soins-rembourses-a-100-par-la-secu-proposition-a-contre-courant-53125"
+   },
+   "source": {
+    "t": "Institut Montaigne",
+    "url": "https://www.institutmontaigne.org/presidentielle-2022/legislatives-2022/nupes/instaurer-le-100-secu-en-remboursant-100-les-soins-de-sante-prescrits-et-en-integrant-les-mutuelles-dans-la-securite-sociale-2"
+   }
+  },
+  "mesures": [
+   "roussel-49-1"
+  ],
+  "prog": "ROUSSEL"
+ },
+ {
+  "id": "prix-032",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien coûterait par an la semaine de 32 heures aux finances publiques, selon l'Institut Montaigne (2022) ?",
+  "texte": "Passer à la semaine de 32 heures",
+  "contexte": "Mesure de Fabien Roussel, PCF",
+  "nombre": 6.2,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 30,
+  "pas": 0.1,
+  "revele": {
+   "titre": "≈ 6,2 Md€ par an",
+   "explication": "6,2 Md€ par an pour l'argent public (4,8 à 7,4 Md€). La grosse facture serait ailleurs : la masse salariale privée grimperait de 36 à 57 Md€.",
+   "source": {
+    "t": "Institut Montaigne",
+    "url": "https://www.institutmontaigne.org/presidentielle-2022/fabien-roussel/passer-a-la-semaine-de-travail-a-32h"
+   }
+  },
+  "mesures": [
+   "roussel-47-1"
+  ],
+  "prog": "ROUSSEL"
+ },
+ {
+  "id": "prix-033",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": true,
+  "q": "Combien coûtent les six réacteurs EPR2, selon le devis d'EDF ?",
+  "texte": "Construire une nouvelle génération de réacteurs nucléaires publics",
+  "contexte": "Mesure de Fabien Roussel, PCF",
+  "nombre": 72.8,
+  "unite": "Md€",
+  "min": 0,
+  "max": 300,
+  "pas": 1,
+  "revele": {
+   "titre": "≈ 73 Md€",
+   "explication": "72,8 Md€ hors frais financiers, soit 40 % de plus que l'estimation de 2022. Le PCF n'a pas chiffré de réacteurs en plus.",
+   "critique": {
+    "qui": "Cour des comptes (rapport de janvier 2025)",
+    "camp": "Institution",
+    "texte": "Les risques accumulés pourraient « conduire à un échec du programme d'EPR2 ». La Cour recommande d'attendre un financement sécurisé avant la décision d'investissement.",
+    "media": "Connaissance des Énergies (AFP)",
+    "url": "https://www.connaissancedesenergies.org/afp/programme-depr-la-cour-des-comptes-publie-un-rapport-critique-et-recalcule-le-cout-de-flamanville-3-250114"
+   },
+   "source": {
+    "t": "Connaissance des Énergies (AFP)",
+    "url": "https://www.connaissancedesenergies.org/afp/nucleaire-nouveau-surcout-pour-le-programme-des-six-epr2-251218"
+   }
+  },
+  "mesures": [
+   "roussel-51-1"
+  ],
+  "prog": "ROUSSEL"
+ },
+ {
+  "id": "prix-034",
+  "manche": "prix",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Combien l'ISF a-t-il rapporté en 2017 ?",
+  "texte": "Rétablir un impôt sur la fortune (ISF)",
+  "contexte": "Mesure de Fabien Roussel, PCF",
+  "nombre": 4.2,
+  "unite": "Md€",
+  "min": 0,
+  "max": 20,
+  "pas": 0.1,
+  "revele": {
+   "titre": "≈ 4,2 Md€",
+   "explication": "4,2 Md€ en 2017. L'IFI qui l'a remplacé a rapporté 1,83 Md€ en 2022. Ce que rapporterait un ISF aujourd'hui ? Le CAE et Rexecode ne sont pas du tout d'accord.",
+   "critique": {
+    "qui": "Fondation iFRAP",
+    "camp": "Libéral (think tank)",
+    "texte": "L'iFRAP reprend Rexecode. Elle avance une perte nette de 6,3 milliards d'euros en 2024. Elle cite aussi la Norvège, où le taux d'expatriation des foyers concernés serait passé de 0,2 % à 2 % après la hausse de 2022.",
+    "media": "iFRAP",
+    "url": "https://www.ifrap.org/budget-et-fiscalite/exil-fiscal-oui-la-pression-fiscale-sur-les-hauts-revenus-exacerbe-le-nombre-de-departs"
+   },
+   "source": {
+    "t": "objectif2027.fr",
+    "url": "https://objectif2027.fr/candidats/fabien-roussel/"
+   }
+  },
+  "mesures": [
+   "roussel-44-1"
+  ],
+  "prog": "ROUSSEL"
+ },
+ {
+  "id": "prix-035",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": true,
+  "q": "Combien coûterait par an la seule suppression de la TVA sur la taxe, selon Debout la France ?",
+  "texte": "Baisser de 40 centimes le prix des carburants : suppression des certificats d'économies d'énergie, suppression de la TVA sur la taxe, plafonnement des marges des raffineurs.",
+  "contexte": "Mesure de Nicolas Dupont-Aignan, Debout la France",
+  "nombre": 5,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 20,
+  "pas": 0.5,
+  "revele": {
+   "titre": "≈ 5 Md€ par an",
+   "explication": "5 Md€ selon le programme. La suppression des CEE ne coûte rien à l'État, mais supprime environ 8 Md€ d'aides financées par ce dispositif.",
+   "critique": {
+    "qui": "Maud Bregeon, ministre déléguée chargée de l'énergie",
+    "camp": "Gouvernement",
+    "texte": "Elle rejette une baisse de TVA à 5,5 %, chiffrée à environ 12 Md€ : « Où prenons-nous ces 12 milliards ? »",
+    "media": "Assemblée nationale (questions au gouvernement)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QG1436.pdf"
+   },
+   "source": {
+    "t": "Programme Debout la France",
+    "url": "https://www.debout-la-france.fr/notre-projet/"
+   }
+  },
+  "mesures": [
+   "dupontaignan-344-2"
+  ],
+  "prog": "DUPONTAIGNAN"
+ },
+ {
+  "id": "prix-036",
+  "manche": "prix",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Combien coûterait par an le volet résidence principale et donations, selon Debout la France (chiffrage 2022) ?",
+  "texte": "Supprimer les droits de succession sur la résidence principale et sur les 100 premiers hectares de terres agricoles, doubler les plafonds d'exonération des donations, exonérer 90 % de la valeur des titres d'une entreprise transmise.",
+  "contexte": "Mesure de Nicolas Dupont-Aignan, Debout la France",
+  "nombre": 2,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 10,
+  "pas": 0.5,
+  "revele": {
+   "titre": "≈ 2 Md€ par an",
+   "explication": "2 Md€ par an, plus jusqu'à 1 Md€ pour la transmission d'entreprises. Pour comparer, le pacte Dutreil actuel a coûté plus de 5,5 Md€ en 2024 selon la Cour des comptes.",
+   "critique": {
+    "qui": "Cour des comptes (Pierre Moscovici, premier président)",
+    "camp": "Institution",
+    "texte": "Elle juge le pacte Dutreil très coûteux et recommande de le resserrer, par exemple avec un barème d'exonération progressif.",
+    "media": "Previssima",
+    "url": "https://www.previssima.fr/actualite/la-cour-des-comptes-tire-la-sonnette-dalarme-sur-le-cout-du-pacte-dutreil.html"
+   },
+   "source": {
+    "t": "Debout la France (chiffrage du projet 2022)",
+    "url": "https://www.debout-la-france.fr/wp-content/uploads/2022/07/Le-chiffrage-du-projet_VFIN.pdf"
+   }
+  },
+  "mesures": [
+   "dupontaignan-344-6"
+  ],
+  "prog": "DUPONTAIGNAN"
+ },
+ {
+  "id": "prix-037",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "En 2015, les 286 025 travailleurs détachés déclarés représentaient combien d'emplois à temps plein, selon Public Sénat ?",
+  "texte": "Retrouver 500 000 emplois en supprimant la directive des travailleurs détachés, qui exercent en France tout en payant des cotisations sociales minorées dans leur pays d’origine.",
+  "contexte": "Mesure de Nicolas Dupont-Aignan, Debout la France",
+  "nombre": 46500,
+  "unite": "équivalents temps plein",
+  "min": 0,
+  "max": 200000,
+  "pas": 500,
+  "revele": {
+   "titre": "≈ 46 500 emplois à temps plein",
+   "explication": "Environ 46 500 équivalents temps plein, car les détachements sont courts. Loin des 500 000 emplois promis.",
+   "critique": {
+    "qui": "Thomas Mignon, journaliste à Public Sénat",
+    "camp": "Fact-checking",
+    "texte": "Il juge faux le chiffre de « 500 000 emplois volés » : les détachements sont courts et représentent beaucoup moins d'emplois à temps plein.",
+    "media": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/check-point-les-travailleurs-detaches-volent-ils-nos-emplois-54040"
+   },
+   "source": {
+    "t": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/check-point-les-travailleurs-detaches-volent-ils-nos-emplois-54040"
+   }
+  },
+  "mesures": [
+   "dupontaignan-344-7"
+  ],
+  "prog": "DUPONTAIGNAN"
+ },
+ {
+  "id": "prix-038",
+  "manche": "prix",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Selon le Sénat, combien d'achats français en plus la commande publique pourrait-elle faire ?",
+  "texte": "Réserver 75% de la commande publique à des produits fabriqués en France, (50% la première année pour atteindre 75% en 5 ans, soit 200 milliards d’euros chaque année), en privilégiant les PME.",
+  "contexte": "Mesure de Nicolas Dupont-Aignan, Debout la France",
+  "nombre": 15,
+  "unite": "Md€",
+  "min": 0,
+  "max": 60,
+  "pas": 1,
+  "revele": {
+   "titre": "≈ 15 Md€",
+   "explication": "15 Md€ de potentiel supplémentaire selon le Sénat. Le programme, lui, parle de 200 Md€ de commandes orientées vers le fabriqué en France chaque année.",
+   "source": {
+    "t": "Sénat, rapport « Le fabriqué en France »",
+    "url": "https://www.senat.fr/rap/r24-754/r24-7541.pdf"
+   }
+  },
+  "mesures": [
+   "dupontaignan-344-1"
+  ],
+  "prog": "DUPONTAIGNAN"
+ },
+ {
+  "id": "prix-039",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien l'avantage fiscal sur le gazole non routier a-t-il coûté à l'État en 2023, pour les seuls agriculteurs ?",
+  "texte": "Rétablir et garantir les avantages fiscaux du gazole non-routier.",
+  "contexte": "Mesure de Nicolas Dupont-Aignan, Debout la France",
+  "nombre": 1.7,
+  "unite": "Md€",
+  "min": 0,
+  "max": 8,
+  "pas": 0.1,
+  "revele": {
+   "titre": "≈ 1,7 Md€",
+   "explication": "Environ 1,7 Md€ en 2023. La hausse de taxe abandonnée pour l'agriculture représentait, elle, environ 70 M€ par an.",
+   "critique": {
+    "qui": "Economie Matin",
+    "camp": "Presse économique",
+    "texte": "L'article souligne le coût de cette réduction pour l'État dans un contexte de nécessaire décarbonation.",
+    "media": "Economie Matin",
+    "url": "https://www.economiematin.fr/?p=137690"
+   },
+   "source": {
+    "t": "Economie Matin",
+    "url": "https://www.economiematin.fr/?p=137690"
+   }
+  },
+  "mesures": [
+   "dupontaignan-344-11"
+  ],
+  "prog": "DUPONTAIGNAN"
+ },
+ {
+  "id": "prix-040",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien d'argent public sur dix ans, selon le plan IA de Gabriel Attal ?",
+  "texte": "Devenir la première puissance d'Europe sur l'intelligence artificielle : former massivement, attirer les meilleurs chercheurs, investir dans le calcul, les données, les infrastructures, les semi-conducteurs.",
+  "contexte": "Mesure de Gabriel Attal, Renaissance",
+  "nombre": 100,
+  "unite": "Md€ sur 10 ans",
+  "min": 0,
+  "max": 400,
+  "pas": 5,
+  "revele": {
+   "titre": "≈ 100 Md€ sur 10 ans",
+   "explication": "Environ 100 Md€ publics, soit 10 Md€ par an, dans un plan de 200 Md€ dont la moitié privée. La source budgétaire n'est pas détaillée.",
+   "critique": {
+    "qui": "75 secondes (analyse)",
+    "camp": "Presse",
+    "texte": "Le financement de 200 Md€ paraît difficile à tenir avec une dette publique record. Les écoles d'ingénieurs manquent déjà d'enseignants-chercheurs pour former massivement.",
+    "media": "75 secondes",
+    "url": "https://www.75secondes.fr/?p=193058"
+   },
+   "source": {
+    "t": "Votons 2027",
+    "url": "https://votons-2027.fr/candidats/attal/programme/economie"
+   }
+  },
+  "mesures": [
+   "attal-321-12"
+  ],
+  "prog": "ATTAL"
+ },
+ {
+  "id": "prix-041",
+  "manche": "prix",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Combien d'économies viendraient de la baisse des effectifs de l'État, selon le plan de Gabriel Attal ?",
+  "texte": "N'augmenter aucun impôt pendant le quinquennat, avec 150 milliards d'euros d'économies, revenir sur plusieurs taxes récentes et poursuivre la baisse des impôts de production.",
+  "contexte": "Mesure de Gabriel Attal, Renaissance",
+  "nombre": 7,
+  "unite": "Md€",
+  "min": 0,
+  "max": 30,
+  "pas": 1,
+  "revele": {
+   "titre": "≈ 7 Md€",
+   "explication": "Environ 7 Md€. Les deux tiers de ses économies porteraient sur les dépenses sociales.",
+   "source": {
+    "t": "Acteurs publics",
+    "url": "https://acteurspublics.fr/articles/gabriel-attal-propose-100-000-fonctionnaires-en-moins-et-limpunite-zero-pour-les-ministres-depensiers/"
+   }
+  },
+  "mesures": [
+   "attal-321-2"
+  ],
+  "prog": "ATTAL"
+ },
+ {
+  "id": "prix-042",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Pour une hausse de 30 % du salaire des enseignants, combien par an selon l'iFRAP ?",
+  "texte": "Augmenter les salaires des enseignants de 20 à 30 %, en échange d'un temps de travail qui ne compte plus seulement les heures devant les élèves.",
+  "contexte": "Mesure de Natacha Polony, Nous sommes la France",
+  "nombre": 17,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 60,
+  "pas": 0.5,
+  "revele": {
+   "titre": "≈ 17 Md€ par an",
+   "explication": "17 Md€ par an selon l'iFRAP, cité par Le Courrier des stratèges. La candidate parle de 10 à 12 Md€ « à terme ».",
+   "critique": {
+    "qui": "Le Courrier des stratèges",
+    "camp": "Presse économique (ligne éditoriale non précisée)",
+    "texte": "La hausse est annoncée sans dire qui paie. Il cite l'iFRAP : +30 % coûterait 17 Md€ par an. Il estime que ces sommes ne sont rattachées à aucune recette et aggravent le déficit.",
+    "media": "Le Courrier des stratèges",
+    "url": "https://www.lecourrierdesstrateges.fr/natacha-polony-on-augmente-les-salaires-entre-20-et-30-sans-dire-qui-paie/"
+   },
+   "source": {
+    "t": "Le Courrier des stratèges",
+    "url": "https://www.lecourrierdesstrateges.fr/natacha-polony-on-augmente-les-salaires-entre-20-et-30-sans-dire-qui-paie/"
+   }
+  },
+  "mesures": [
+   "polony-160-1"
+  ],
+  "prog": "POLONY"
+ },
+ {
+  "id": "prix-043",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": true,
+  "q": "Selon le gouvernement (2005), combien coûte chaque centime de taxe en moins sur un litre de carburant ?",
+  "texte": "Une taxe flottante sur les produits pétroliers : quand les prix de l'essence montent, les taxes baissent.",
+  "contexte": "Mesure de Natacha Polony, Nous sommes la France",
+  "nombre": 60,
+  "unite": "M€ par mois",
+  "min": 0,
+  "max": 300,
+  "pas": 5,
+  "revele": {
+   "titre": "≈ 60 M€ par mois",
+   "explication": "Environ 60 M€ par mois pour chaque centime. Bercy juge le dispositif « coûteux et inefficace » : 2,7 milliards d'euros pour un effet peu perceptible.",
+   "critique": {
+    "qui": "Ministère de l'Économie, réponse à une question écrite",
+    "camp": "Gouvernement de Dominique de Villepin (2005)",
+    "texte": "Il juge le dispositif « coûteux et inefficace » : 2,7 milliards d'euros pour un effet peu perceptible face aux écarts de prix entre stations.",
+    "media": "Assemblée nationale (JO, 2005)",
+    "url": "https://www.assemblee-nationale.fr/dyn/12/questions/QANR5L12QE72906.pdf"
+   },
+   "source": {
+    "t": "Assemblée nationale, réponse ministérielle (2005)",
+    "url": "https://www.assemblee-nationale.fr/dyn/12/questions/QANR5L12QE72906.pdf"
+   }
+  },
+  "mesures": [
+   "polony-158-2"
+  ],
+  "prog": "POLONY"
+ },
+ {
+  "id": "prix-044",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien pourrait coûter la reprise à 100 % d'EDF, selon l'iFRAP (2022) ?",
+  "texte": "Refuser la privatisation des barrages hydroélectriques, renationaliser EDF et défendre le nucléaire.",
+  "contexte": "Mesure de Natacha Polony, Nous sommes la France",
+  "nombre": 9.7,
+  "unite": "Md€",
+  "min": 0,
+  "max": 50,
+  "pas": 0.1,
+  "revele": {
+   "titre": "≈ 9,7 Md€",
+   "explication": "Jusqu'à 9,7 Md€, hors allègement de la dette, selon l'iFRAP. La candidate ne chiffre pas la mesure.",
+   "source": {
+    "t": "iFRAP",
+    "url": "https://www.ifrap.org/agriculture-et-energie/edf-vers-le-blackout"
+   }
+  },
+  "mesures": [
+   "polony-405-1"
+  ],
+  "prog": "POLONY"
+ },
+ {
+  "id": "prix-045",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien cette mesure ferait-elle économiser par an, au maximum, selon l'Institut Montaigne (2022) ?",
+  "texte": "Réserver les prestations non contributives aux Français et appliquer la préférence nationale dans la commande publique",
+  "contexte": "Mesure d'Éric Zemmour, Reconquête",
+  "nombre": 6.7,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 30,
+  "pas": 0.1,
+  "revele": {
+   "titre": "≈ 6,7 Md€ par an",
+   "explication": "6,7 Md€ au plus selon l'Institut Montaigne. L'équipe Zemmour annonçait 20 Md€, et l'a maintenu. Pour repère, la CNAF chiffrait à 9 Md€ toutes les allocations versées aux étrangers en 2019.",
+   "critique": {
+    "qui": "Institut Montaigne",
+    "camp": "Think tank libéral (centre)",
+    "texte": "Il estime l'économie à 6,7 Md€ au maximum, car les étrangers perçoivent moins d'aides que ce que suppose le chiffre de 20 Md€. L'équipe de campagne a maintenu ses 20 Md€.",
+    "media": "Institut Montaigne",
+    "url": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/retirer-les-aides-sociales-non-contributives-aux-etrangers-extra-europeens/"
+   },
+   "source": {
+    "t": "Institut Montaigne (2022)",
+    "url": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/retirer-les-aides-sociales-non-contributives-aux-etrangers-extra-europeens/"
+   }
+  },
+  "mesures": [
+   "zemmour-35-2"
+  ],
+  "prog": "ZEMMOUR"
+ },
+ {
+  "id": "prix-046",
+  "manche": "prix",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Combien coûte par an un soignant débutant, charges comprises, selon l'Institut Montaigne ?",
+  "texte": "Recruter 40 000 soignants",
+  "contexte": "Mesure d'Éric Zemmour, Reconquête",
+  "nombre": 26300,
+  "unite": "€ par an",
+  "min": 0,
+  "max": 100000,
+  "pas": 500,
+  "revele": {
+   "titre": "≈ 26 300 € par an",
+   "explication": "26 300 € par an, plus 14 270 € par an de formation. Le candidat ne chiffre pas ses 40 000 recrutements.",
+   "source": {
+    "t": "Institut Montaigne",
+    "url": "https://www.institutmontaigne.org/blog/presidentielle-2022-prendre-le-pouls-de-la-sante"
+   }
+  },
+  "mesures": [
+   "zemmour-43-1"
+  ],
+  "prog": "ZEMMOUR"
+ },
+ {
+  "id": "prix-047",
+  "manche": "prix",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Combien coûterait par an un « véritable » Conseil de sécurité nationale, selon l'Institut Montaigne ?",
+  "texte": "Créer quatre conseils autour du président, dont un Conseil de sécurité nationale avec un conseiller et son équipe propre, chargés en continu des défis géopolitiques.",
+  "contexte": "Mesure de Dominique de Villepin, La France humaniste",
+  "nombre": 100,
+  "unite": "M€ par an",
+  "min": 0,
+  "max": 500,
+  "pas": 10,
+  "revele": {
+   "titre": "≈ 100 M€ par an",
+   "explication": "Environ 100 M€ par an, ou 50 M€ pour une version modeste. Le candidat ne chiffre pas ses quatre conseils.",
+   "source": {
+    "t": "Institut Montaigne",
+    "url": "https://institutmontaigne.org/publications/pour-une-administration-strategique-de-notre-securite-nationale"
+   }
+  },
+  "mesures": [
+   "villepin-194-1"
+  ],
+  "prog": "VILLEPIN"
+ },
+ {
+  "id": "prix-048",
+  "manche": "prix",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Quel effort budgétaire faut-il d'ici 2032, selon les économistes Jaravel, Ragot, Tavernier et Valla ?",
+  "texte": "Une trajectoire pour passer sous les 3 % de déficit en 2031 (à 2,9 %), niveau qui stabiliserait le ratio de dette.",
+  "contexte": "Mesure de Dominique de Villepin, La France humaniste",
+  "nombre": 125,
+  "unite": "Md€",
+  "min": 0,
+  "max": 400,
+  "pas": 5,
+  "revele": {
+   "titre": "≈ 125 Md€",
+   "explication": "Environ 125 Md€, à engager dès 2027. Sans mesures, le déficit atteindrait 6,8 % du PIB en 2030 selon eux. Le programme ne publie pas son propre total.",
+   "critique": {
+    "qui": "Xavier Jaravel, Xavier Ragot, Jean-Luc Tavernier, Natacha Valla",
+    "camp": "Experts (mission sur les finances publiques)",
+    "texte": "Sans mesures, le déficit atteindrait 6,8 % du PIB en 2030 ; ils jugent nécessaire un ajustement d'environ 125 Md€ d'ici 2032, engagé dès 2027.",
+    "media": "Rapport de mission (juillet 2026)",
+    "url": "https://www.banquedesterritoires.fr/sites/default/files/2026-07/904%20%20Rapport%20%20Mission%20sur%20la%20transparence%20des%20finances%20publiques.pdf"
+   },
+   "source": {
+    "t": "Rapport de mission (juillet 2026)",
+    "url": "https://www.banquedesterritoires.fr/sites/default/files/2026-07/904%20%20Rapport%20%20Mission%20sur%20la%20transparence%20des%20finances%20publiques.pdf"
+   }
+  },
+  "mesures": [
+   "villepin-191-2"
+  ],
+  "prog": "VILLEPIN"
+ },
+ {
+  "id": "prix-049",
+  "manche": "prix",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Combien un ISF d'avant 2018 rapporterait-il de plus que l'IFI en 2026, selon le CAE ?",
+  "texte": "Rétablissement de l’ISF avec un mécanisme de précompte sur les droits de succession.",
+  "contexte": "Mesure de Juan Branco, Les Ruches",
+  "nombre": 5,
+  "unite": "Md€ de plus",
+  "min": 0,
+  "max": 25,
+  "pas": 0.5,
+  "revele": {
+   "titre": "≈ 5 Md€ de plus",
+   "explication": "Environ 5 Md€ de plus selon le CAE. L'Ifrap, citant le Conseil des prélèvements obligatoires, avance 1,4 Md€ pour un impôt différentiel au-delà de 5 M€. Le candidat ne chiffre rien.",
+   "critique": {
+    "qui": "Ifrap (think tank libéral), commentant le Conseil des prélèvements obligatoires",
+    "camp": "Libéral",
+    "texte": "Selon l'Ifrap, un impôt sur la fortune ne rapporterait qu'environ 1,4 Md€, soit 1,2 % de la fiscalité du patrimoine, tout en exigeant de reconstruire un appareil de contrôle. Il cite aussi le CAE : +2 Md€ de fiscalité du patrimoine réduiraient la richesse nationale d'un tiers de ce montant à long terme.",
+    "media": "Ifrap",
+    "url": "https://www.ifrap.org/budget-et-fiscalite/la-cour-propose-le-retour-de-lisf-sans-le-nommer"
+   },
+   "source": {
+    "t": "Toutsurmesfinances (reprend le CAE et l'IPP)",
+    "url": "https://www.toutsurmesfinances.com/patrimoine/a/impot-sur-la-fortune"
+   }
+  },
+  "mesures": [
+   "branco-153-1"
+  ],
+  "prog": "BRANCO"
+ },
+ {
+  "id": "prix-050",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien coûterait un recul de dix points du non-recours au RSA, selon le Sénat ?",
+  "texte": "Déconditionnalisation du RSA, attribution automatique des minima sociaux afin de sortir de la pauvreté ceux qui n’ont même pas les moyens de les réclamer.",
+  "contexte": "Mesure de Juan Branco, Les Ruches",
+  "nombre": 2.8,
+  "unite": "Md€",
+  "min": 0,
+  "max": 15,
+  "pas": 0.1,
+  "revele": {
+   "titre": "≈ 2,8 Md€",
+   "explication": "Selon le Sénat, « près de 2,8 milliards d'euros » de dépense en plus. Les départements, qui paient le RSA, disent ne pas pouvoir suivre.",
+   "critique": {
+    "qui": "Assemblée des départements de France (ADF), citée par le Sénat",
+    "camp": "Départements",
+    "texte": "Les départements, qui financent le RSA, estiment ne pas pouvoir supporter la charge d'une hausse du recours.",
+    "media": "Sénat, rapport d'information n° 836 (2023)",
+    "url": "https://www.senat.fr/rap/r22-836/r22-8366.html"
+   },
+   "source": {
+    "t": "Sénat, rapport d'information n° 836 (2023)",
+    "url": "https://www.senat.fr/rap/r22-836/r22-8366.html"
+   }
+  },
+  "mesures": [
+   "branco-337-4"
+  ],
+  "prog": "BRANCO"
+ },
+ {
+  "id": "prix-051",
+  "manche": "prix",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Pour une version proche (60 ans, 40 annuités), combien coûterait-elle par an selon l'Institut Montaigne (2022) ?",
+  "texte": "Retraite à 60 ans et 55 ans pour les métiers pénibles, sans conditions d'annuité.",
+  "contexte": "Mesure d'Anasse Kazib, Révolution permanente",
+  "nombre": 94.1,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 300,
+  "pas": 1,
+  "revele": {
+   "titre": "≈ 94 Md€ par an",
+   "explication": "94,1 Md€ par an pour les seuls régimes de retraite. LFI cite plutôt 31,8 Md€. La version du candidat, sans condition d'annuités, n'est chiffrée par personne.",
+   "critique": {
+    "qui": "Institut Montaigne",
+    "camp": "Think tank libéral",
+    "texte": "Pour une version proche (60 ans à taux plein, 40 annuités, 10 meilleures années), l'institut chiffrait un coût de près de 100 Md€ par an (94,1 Md€) pour les seuls régimes de retraite. Il précise que ce chiffre ne compte pas les effets sur les autres régimes (maladie, chômage, invalidité).",
+    "media": "Institut Montaigne",
+    "url": "https://www.institutmontaigne.org/presidentielle-2022/legislatives-2022/nupes/restaurer-la-retraite-a-60-ans-a-taux-plein-avec-40-annuites-en-supprimant-la-decote/"
+   },
+   "source": {
+    "t": "Institut Montaigne",
+    "url": "https://www.institutmontaigne.org/presidentielle-2022/legislatives-2022/nupes/restaurer-la-retraite-a-60-ans-a-taux-plein-avec-40-annuites-en-supprimant-la-decote/"
+   }
+  },
+  "mesures": [
+   "kazib-147-1"
+  ],
+  "prog": "KAZIB"
+ },
+ {
+  "id": "prix-052",
+  "manche": "prix",
+  "niveau": 3,
+  "enfants": false,
+  "q": "En 1982, combien ont coûté les indemnisations des nationalisations de banques ?",
+  "texte": "Expropriation des groupes bancaires, prêts à taux 0 et fin des agios.",
+  "contexte": "Mesure d'Anasse Kazib, Révolution permanente",
+  "nombre": 32,
+  "unite": "milliards de francs",
+  "min": 0,
+  "max": 150,
+  "pas": 1,
+  "revele": {
+   "titre": "≈ 32 milliards de francs",
+   "explication": "32 milliards de francs, selon le Journal de l'année 1982 de Larousse. Le candidat ne chiffre pas son expropriation.",
+   "source": {
+    "t": "Larousse, Journal de l'année 1982",
+    "url": "https://www.larousse.fr/archives/journaux_annee/1982/14/monnaie"
+   }
+  },
+  "mesures": [
+   "kazib-149-4"
+  ],
+  "prog": "KAZIB"
+ },
+ {
+  "id": "prix-053",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Pour un salarié au Smic, combien coûtent à l'employeur 400 € net de plus par mois, selon les calculs cités par le Journal de l'économie ?",
+  "texte": "Il faut augmenter les salaires et les pensions de 400 euros par mois pour tous et toutes.",
+  "contexte": "Mesure de Selma Labib, NPA-Révolutionnaires",
+  "nombre": 940,
+  "unite": "€ par mois",
+  "min": 0,
+  "max": 3000,
+  "pas": 10,
+  "revele": {
+   "titre": "≈ 940 € par mois",
+   "explication": "Environ 940 €, car les allègements de cotisations baissent quand le salaire monte. La candidate l'assume : « ça va coûter un bras au patronat ».",
+   "critique": {
+    "qui": "Conseil d'analyse économique (CAE)",
+    "camp": "Institution (conseillers de Matignon)",
+    "texte": "Le CAE montre qu'augmenter le revenu net d'un salarié au Smic de 100 € coûte 400 € à l'employeur, car les allègements de cotisations diminuent. Il propose de réformer ce système plutôt que de forcer les hausses. Cela illustre le coût élevé d'une hausse générale du net.",
+    "media": "Orange (reprise du rapport du CAE)",
+    "url": "https://actu.orange.fr/france/augmentation-des-salaires-la-piste-etudiee-par-les-conseillers-de-matignon-magic-CNT000002sqe3D.html"
+   },
+   "source": {
+    "t": "Journal de l'économie (calculs Hexagone)",
+    "url": "https://www.journaldeleconomie.fr/pouvoir-dachat-la-france-decroche-les-salaires-ne-suivent-plus/"
+   }
+  },
+  "mesures": [
+   "labib-164-1"
+  ],
+  "prog": "LABIB"
+ },
+ {
+  "id": "prix-054",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": true,
+  "q": "Combien la TVA seule a-t-elle rapporté en 2024, selon Politis ?",
+  "texte": "Supprimer la TVA et les taxes sur les carburants, remplacées par un impôt fortement progressif sur les revenus et les bénéfices des grandes entreprises.",
+  "contexte": "Mesure de Selma Labib, NPA-Révolutionnaires",
+  "nombre": 184,
+  "unite": "Md€",
+  "min": 0,
+  "max": 500,
+  "pas": 5,
+  "revele": {
+   "titre": "≈ 184 Md€",
+   "explication": "Environ 184 Md€ en 2024 : c'est l'ordre de grandeur à remplacer. La candidate ne donne pas de chiffrage.",
+   "source": {
+    "t": "Politis",
+    "url": "https://www.politis.fr/articles/2025/05/economie-la-tva-nest-pas-sociale/"
+   }
+  },
+  "mesures": [
+   "labib-385-6"
+  ],
+  "prog": "LABIB"
+ },
+ {
+  "id": "prix-055",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": true,
+  "q": "Combien le Frexit ferait-il économiser par an, selon l'UPR ?",
+  "texte": "Le Frexit : sortie unilatérale de l'Union européenne, de l'euro et de l'OTAN, en activant l'article 50 du traité sur l'Union européenne.",
+  "contexte": "Mesure de François Asselineau, UPR",
+  "nombre": 34,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 150,
+  "pas": 1,
+  "revele": {
+   "titre": "≈ 34 Md€ par an",
+   "explication": "34 Md€ par an selon l'UPR. En face, la Banque de France chiffrait en 2017 au moins 30 Md€ par an d'intérêts en plus. Même ordre de grandeur, signe opposé.",
+   "critique": {
+    "qui": "François Villeroy de Galhau, gouverneur de la Banque de France",
+    "camp": "Institution monétaire",
+    "texte": "Un retour au franc ferait remonter les taux d'intérêt de la France. Il chiffrait en 2017 la charge à environ 30 Md€ de plus par an, comme facture minimale.",
+    "media": "CNews",
+    "url": "https://www.cnews.fr/economie/2017-02-13/un-frexit-couterait-30-milliards-deuros-par-748827"
+   },
+   "source": {
+    "t": "UPR (parti)",
+    "url": "https://upr.fr/le-frexit"
+   }
+  },
+  "mesures": [
+   "asselineau-141-1"
+  ],
+  "prog": "ASSELINEAU"
+ },
+ {
+  "id": "prix-056",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Selon des députés LFI et RN (budget 2026), quel est l'écart entre ce que la France verse à l'UE et ce qu'elle en reçoit ?",
+  "texte": "Économiser 20 milliards d’euros par an par le Frexit.",
+  "contexte": "Mesure de Florian Philippot, Les Patriotes",
+  "nombre": 9,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 40,
+  "pas": 0.5,
+  "revele": {
+   "titre": "≈ 9 Md€ par an",
+   "explication": "Environ 9 Md€ selon ces députés, cités par LCP. Le programme promet 20 Md€ d'économies par an : plus du double du solde.",
+   "critique": {
+    "qui": "Benjamin Haddad, membre du gouvernement chargé de l'Europe",
+    "camp": "Gouvernement",
+    "texte": "Il assimile même les propositions de rabais du RN à une sortie : « c'est un Frexit ». Il met en avant les retours, dont environ 9,5 Md€ par an de PAC.",
+    "media": "LCP",
+    "url": "https://lcp.fr/actualites/budget-2027-qu-est-ce-que-la-contribution-francaise-au-budget-de-l-union-europeenne-qui"
+   },
+   "source": {
+    "t": "LCP",
+    "url": "https://lcp.fr/actualites/budget-2027-qu-est-ce-que-la-contribution-francaise-au-budget-de-l-union-europeenne-qui"
+   }
+  },
+  "mesures": [
+   "philippot-137-4"
+  ],
+  "prog": "PHILIPPOT"
+ },
+ {
+  "id": "prix-057",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien coûte par an l'excès de normes en France, selon Bercy ?",
+  "texte": "Supprimer la moitié des 400 000 normes et baisser le coût de l'électricité",
+  "contexte": "Mesure d'Olivier Becht, Sans étiquette (ex-Renaissance)",
+  "nombre": 84,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 300,
+  "pas": 1,
+  "revele": {
+   "titre": "≈ 84 Md€ par an",
+   "explication": "Au moins 84 Md€ par an (3 % du PIB) selon Bercy, 100 Md€ ou plus selon l'IFRAP. C'est un coût total, pas une économie garantie : tout dépend des normes supprimées.",
+   "critique": {
+    "qui": "Conseil d'État, rapport de 2016",
+    "camp": "Institutions (Conseil d'État, via le Sénat)",
+    "texte": "Le Conseil d'État relevait qu'il n'y a pas de consensus sur ce qu'il faut chiffrer ni sur la méthode pour mesurer une norme et ses effets. Le chiffre de 400 000 est donc une base fragile pour fixer un objectif de 50 %.",
+    "media": "Sénat",
+    "url": "https://www.senat.fr/rap/r16-433/r16-433_mono.html"
+   },
+   "source": {
+    "t": "Ministère de l'Économie (Bercy)",
+    "url": "https://www.economie.gouv.fr/actualites/video-bercy-presente-le-plan-daction-simplification"
+   }
+  },
+  "mesures": [
+   "becht-109-1"
+  ],
+  "prog": "BECHT"
+ },
+ {
+  "id": "prix-058",
+  "manche": "prix",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Combien la candidate veut-elle reprendre chaque année sur les exonérations de cotisations des entreprises, selon franceinfo ?",
+  "texte": "Abroger la réforme Borne pour revenir immédiatement à 62 ans, et viser la retraite à 60 ans pour ceux qui ont commencé tôt ou dans des conditions pénibles.",
+  "contexte": "Mesure de Marine Tondelier, Les Écologistes",
+  "nombre": 7.7,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 40,
+  "pas": 0.1,
+  "revele": {
+   "titre": "≈ 7,7 Md€ par an",
+   "explication": "10 % des 77 Md€ d'exonérations, soit environ 7,7 Md€ par an. Pour comparer, l'Institut Montaigne chiffrait le retour à 62 ans à 8,2 Md€ par an à l'horizon 2027.",
+   "critique": {
+    "qui": "Un député, dans un amendement de 2024 à la proposition de loi d'abrogation",
+    "camp": "Parlement (opposé à l'abrogation)",
+    "texte": "Il juge qu'on ne peut pas aggraver le déficit avec une abrogation non financée. Il cite la CNAV : 3,4 à 5 Md€ dès l'année suivante et près de 16 Md€ en 2032.",
+    "media": "Assemblée nationale",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/0613/AN/292.pdf"
+   },
+   "source": {
+    "t": "franceinfo (reprise Shango Media)",
+    "url": "https://www.shango.media/france-info-changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-lelection-presidentielle-pour-les-retraites-11898019"
+   }
+  },
+  "mesures": [
+   "tondelier-86-1"
+  ],
+  "prog": "TONDELIER"
+ },
+ {
+  "id": "prix-059",
+  "manche": "prix",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien pèsent les aides publiques aux entreprises, selon le Sénat (2025) ?",
+  "texte": "En contrepartie d'un allègement de charges fiscales et sociales, rendu largement possible par un transfert de richesse aux travailleurs, les aides publiques aux entreprises seront supprimées.",
+  "contexte": "Mesure d'Emmanuel Dubuisson, Les Gaulois",
+  "nombre": 211,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 600,
+  "pas": 5,
+  "revele": {
+   "titre": "≈ 211 Md€ par an",
+   "explication": "Environ 211 Md€ selon le Sénat. Le chiffre fait débat : environ 150 Md€ selon Éric Lombard, 112 Md€ selon le Haut-commissariat au Plan, hors allègements de cotisations.",
+   "source": {
+    "t": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/economie/entreprises-un-deal-a-250-milliards-deuros-sur-un-quinquennat-que-represente-la-proposition-dedouard-philippe"
+   }
+  },
+  "mesures": [
+   "dubuisson-400-2"
+  ],
+  "prog": "DUBUISSON"
+ },
+ {
+  "id": "prix-060",
+  "manche": "prix",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Combien d'investissements en plus faut-il par an d'ici 2030 pour la transition, selon la SPAFTE ?",
+  "texte": "J'instaurerai la pluriannualité budgétaire pour la sortie des énergies fossiles, l'adaptation au changement climatique et la souveraineté écologique.",
+  "contexte": "Mesure de Delphine Batho, Génération écologie",
+  "nombre": 82,
+  "unite": "Md€ par an",
+  "min": 0,
+  "max": 300,
+  "pas": 1,
+  "revele": {
+   "titre": "≈ 82 Md€ par an",
+   "explication": "Environ 82 Md€ par an, tous financeurs confondus. La candidate ne chiffre pas les montants qu'elle programmerait.",
+   "source": {
+    "t": "Assemblée nationale, rapport n° 3278 (2026)",
+    "url": "https://www.assemblee-nationale.fr/dyn/docs/RINFANR5L17B3278.raw"
+   }
+  },
+  "mesures": [
+   "batho-327-2"
+  ],
+  "prog": "BATHO"
+ }
+]

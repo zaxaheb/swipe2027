@@ -1,0 +1,796 @@
+[
+ {
+  "id": "promet-01",
+  "manche": "promet",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Combien des 26 candidats proposent un référendum ?",
+  "texte": "Au moins un référendum national, sur n'importe quel sujet, ou un référendum d'initiative citoyenne (RIC).",
+  "contexte": "",
+  "nombre": 17,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "17 candidats sur 26",
+   "explication": "Les deux tiers des candidats veulent nous faire voter plus souvent, sur l'immigration, la dette, l'Europe ou les réseaux sociaux. Deux autres parlent de « redonner la parole aux Français » sans prononcer le mot.",
+   "liste": [
+    "Jean-Luc Mélenchon",
+    "Marine Le Pen",
+    "Édouard Philippe",
+    "Gabriel Attal",
+    "Raphaël Glucksmann",
+    "Bruno Retailleau",
+    "Éric Zemmour",
+    "Fabien Roussel",
+    "Xavier Bertrand",
+    "David Lisnard",
+    "Olivier Becht",
+    "Nicolas Dupont-Aignan",
+    "Florian Philippot",
+    "François Asselineau",
+    "Juan Branco",
+    "Natacha Polony",
+    "Dominique de Villepin"
+   ],
+   "source": {
+    "t": "Programmes des candidats, relevé Swipe 2027",
+    "url": "https://www.lavenirencommun.org/programme/fonder-la-6e-republique/une-republique-de-la-souverainete-populaire-permanente/#une-republique-de-la-souverainete-populaire-permanente-1"
+   }
+  },
+  "mesures": [
+   "une-republique-de-la-souverainete-populaire-permanente-1",
+   "rn-11",
+   "philippe-181-1",
+   "attal-326-5",
+   "glucksmann-304-6",
+   "retailleau-358-5",
+   "zemmour-41-1",
+   "roussel-52-1",
+   "bertrand-336-8",
+   "lisnard-369-2",
+   "becht-113-1",
+   "dupontaignan-349-1",
+   "philippot-140-1",
+   "asselineau-320-1",
+   "branco-343-1",
+   "polony-408-8",
+   "villepin-222-1"
+  ],
+  "prog": ""
+ },
+ {
+  "id": "promet-02",
+  "manche": "promet",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Combien des 26 candidats proposent d'augmenter le Smic ?",
+  "texte": "Une hausse du Smic lui-même, chiffrée ou non. Les hausses du seul salaire net, par moins de cotisations, ne comptent pas.",
+  "contexte": "",
+  "nombre": 9,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "9 candidats sur 26",
+   "explication": "Les enchères montent vite : 1 500 € net, 1 700 € net, 2 000 € brut, 2 000 € net, 2 200 € brut… Un candidat dit même clairement « pas de hausse du Smic ».",
+   "liste": [
+    "Jean-Luc Mélenchon",
+    "Raphaël Glucksmann",
+    "Fabien Roussel",
+    "Marine Tondelier",
+    "Nathalie Arthaud",
+    "François Asselineau",
+    "Anasse Kazib",
+    "Juan Branco",
+    "Selma Labib"
+   ],
+   "source": {
+    "t": "Programmes des candidats, relevé Swipe 2027",
+    "url": "https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/augmenter-les-salaires/#augmenter-les-salaires-1"
+   }
+  },
+  "mesures": [
+   "augmenter-les-salaires-1",
+   "glucksmann-19-1",
+   "roussel-45-3",
+   "tondelier-87-1",
+   "arthaud-311-5",
+   "asselineau-144-1",
+   "kazib-149-1",
+   "branco-337-5",
+   "labib-385-2"
+  ],
+  "prog": ""
+ },
+ {
+  "id": "promet-03",
+  "manche": "promet",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien des 26 candidats veulent augmenter le salaire net en baissant les cotisations ou la CSG ?",
+  "texte": "Une baisse des cotisations sociales ou de la CSG sur les salaires, pour que la fiche de paie grossisse.",
+  "contexte": "",
+  "nombre": 7,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "7 candidats sur 26",
+   "explication": "Au moins 7, de la gauche à la droite : c'est l'autre façon de promettre « plus de net » sans toucher au Smic. Deux candidats cumulent les deux méthodes. D'autres promettent du net en plus sans dire par quel moyen.",
+   "liste": [
+    "Gabriel Attal",
+    "Raphaël Glucksmann",
+    "Bruno Retailleau",
+    "Éric Zemmour",
+    "Juan Branco",
+    "Teddy Riner",
+    "Dominique de Villepin"
+   ],
+   "source": {
+    "t": "Programmes des candidats, relevé Swipe 2027",
+    "url": "https://attalpresident.fr/programme"
+   }
+  },
+  "mesures": [
+   "attal-321-6",
+   "glucksmann-296-9",
+   "retailleau-30-1",
+   "zemmour-38-1",
+   "branco-337-2",
+   "riner-169-1",
+   "villepin-235-2"
+  ],
+  "prog": ""
+ },
+ {
+  "id": "promet-04",
+  "manche": "promet",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien des 26 candidats veulent permettre de partir à la retraite avant 64 ans ?",
+  "texte": "Un âge de départ pour tous fixé sous les 64 ans actuels : 60, 62 ou 63 ans.",
+  "contexte": "",
+  "nombre": 8,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "8 candidats sur 26",
+   "explication": "La surprise vient de la droite : le programme LR propose de « partir dès 63 ans », avec le taux plein garanti à 65 ans. Les autres visent 60 ou 62 ans.",
+   "liste": [
+    "Jean-Luc Mélenchon",
+    "Marine Le Pen",
+    "Raphaël Glucksmann",
+    "Bruno Retailleau",
+    "Fabien Roussel",
+    "Marine Tondelier",
+    "Florian Philippot",
+    "Anasse Kazib"
+   ],
+   "source": {
+    "t": "Programmes des candidats, relevé Swipe 2027",
+    "url": "https://www.lavenirencommun.org/programme/mettre-en-securite-sociale/garantir-une-retraite-digne/#garantir-une-retraite-digne-1"
+   }
+  },
+  "mesures": [
+   "garantir-une-retraite-digne-1",
+   "rn-x7-3",
+   "glucksmann-296-12",
+   "retailleau-30-5",
+   "roussel-46-1",
+   "tondelier-86-1",
+   "philippot-137-3",
+   "kazib-147-1"
+  ],
+  "prog": ""
+ },
+ {
+  "id": "promet-05",
+  "manche": "promet",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien des 26 candidats veulent repousser l'âge légal de la retraite au-delà de 64 ans ?",
+  "texte": "Un âge légal plus tardif qu'aujourd'hui, à 65 ans ou plus.",
+  "contexte": "",
+  "nombre": 3,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "3 candidats sur 26",
+   "explication": "Trois défenseurs seulement : promettre de travailler plus longtemps reste rare en campagne. Le programme LR, lui, garantit le taux plein à 65 ans mais permet de partir dès 63.",
+   "liste": [
+    "Édouard Philippe",
+    "Xavier Bertrand",
+    "David Lisnard"
+   ],
+   "source": {
+    "t": "Programmes des candidats, relevé Swipe 2027",
+    "url": "https://www.edouardphilippe.fr/programme/retraites"
+   }
+  },
+  "mesures": [
+   "philippe-1-1",
+   "bertrand-65-1",
+   "lisnard-75-9"
+  ],
+  "prog": ""
+ },
+ {
+  "id": "promet-06",
+  "manche": "promet",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien des 26 candidats veulent rétablir ou créer un impôt sur la fortune ?",
+  "texte": "Un ISF, une taxe sur les grandes fortunes ou les très hauts patrimoines, même exceptionnelle.",
+  "contexte": "",
+  "nombre": 9,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "9 candidats sur 26",
+   "explication": "La gauche en tête, mais pas seulement : le RN veut un impôt sur la fortune « financière », et un ancien Premier ministre veut revenir au barème de 2016.",
+   "liste": [
+    "Jean-Luc Mélenchon",
+    "Marine Le Pen",
+    "Raphaël Glucksmann",
+    "Fabien Roussel",
+    "Marine Tondelier",
+    "François Asselineau",
+    "Anasse Kazib",
+    "Juan Branco",
+    "Dominique de Villepin"
+   ],
+   "source": {
+    "t": "Programmes des candidats, relevé Swipe 2027",
+    "url": "https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/faire-la-revolution-fiscale/#faire-la-revolution-fiscale-3"
+   }
+  },
+  "mesures": [
+   "faire-la-revolution-fiscale-3",
+   "rn-16",
+   "glucksmann-298-10",
+   "roussel-44-1",
+   "tondelier-361-5",
+   "asselineau-144-4",
+   "kazib-149-14",
+   "branco-153-1",
+   "villepin-193-2"
+  ],
+  "prog": ""
+ },
+ {
+  "id": "promet-07",
+  "manche": "promet",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Combien des 26 candidats veulent relancer le nucléaire ?",
+  "texte": "Relancer la filière, investir massivement ou construire de nouveaux réacteurs (EPR, petits réacteurs).",
+  "contexte": "",
+  "nombre": 11,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "11 candidats sur 26",
+   "explication": "Au moins 11, du PCF au RN : l'atome a rarement eu autant d'amis. Deux autres le défendent sans parler de nouveaux réacteurs, et les insoumis veulent en sortir.",
+   "liste": [
+    "Marine Le Pen",
+    "Édouard Philippe",
+    "Gabriel Attal",
+    "Raphaël Glucksmann",
+    "Bruno Retailleau",
+    "Éric Zemmour",
+    "Fabien Roussel",
+    "David Lisnard",
+    "Nicolas Dupont-Aignan",
+    "Florian Philippot",
+    "Juan Branco"
+   ],
+   "source": {
+    "t": "Programmes des candidats, relevé Swipe 2027",
+    "url": "https://rassemblementnational.fr/documents/202406-programme.pdf"
+   }
+  },
+  "mesures": [
+   "rn-x4-6",
+   "philippe-188-1",
+   "attal-322-5",
+   "glucksmann-291-1",
+   "retailleau-356-3",
+   "zemmour-39-1",
+   "roussel-51-1",
+   "lisnard-367-1",
+   "dupontaignan-345-14",
+   "philippot-350-2",
+   "branco-338-3"
+  ],
+  "prog": ""
+ },
+ {
+  "id": "promet-08",
+  "manche": "promet",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien des 26 candidats veulent freiner ou arrêter les éoliennes ?",
+  "texte": "Moratoire, fin des aides, arrêt des appels d'offres ou démantèlement des parcs.",
+  "contexte": "",
+  "nombre": 6,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "6 candidats sur 26",
+   "explication": "Toutes à droite. Un candidat parle de « satanées éoliennes », un autre veut les démanteler. Un septième s'en prend aux énergies renouvelables en général, sans nommer les éoliennes.",
+   "liste": [
+    "Marine Le Pen",
+    "Bruno Retailleau",
+    "Éric Zemmour",
+    "Xavier Bertrand",
+    "Nicolas Dupont-Aignan",
+    "Florian Philippot"
+   ],
+   "source": {
+    "t": "Programmes des candidats, relevé Swipe 2027",
+    "url": "https://rassemblementnational.fr/22-mesures"
+   }
+  },
+  "mesures": [
+   "rn-12-2",
+   "retailleau-356-4",
+   "zemmour-39-1",
+   "bertrand-332-5",
+   "dupontaignan-345-2",
+   "philippot-350-3"
+  ],
+  "prog": ""
+ },
+ {
+  "id": "promet-09",
+  "manche": "promet",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien des 26 candidats veulent élire les députés à la proportionnelle ?",
+  "texte": "Une proportionnelle intégrale, partielle ou mixte aux élections législatives.",
+  "contexte": "",
+  "nombre": 7,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "7 candidats sur 26",
+   "explication": "Une promesse classique, qui rassemble ici la gauche, le RN, l'UPR et Équinoxe.",
+   "liste": [
+    "Jean-Luc Mélenchon",
+    "Marine Le Pen",
+    "Raphaël Glucksmann",
+    "Fabien Roussel",
+    "Marine Tondelier",
+    "François Asselineau",
+    "Antoine Mikolajczak"
+   ],
+   "source": {
+    "t": "Programmes des candidats, relevé Swipe 2027",
+    "url": "https://www.lavenirencommun.org/programme/fonder-la-6e-republique/abolir-la-monarchie-presidentielle/#abolir-la-monarchie-presidentielle-2"
+   }
+  },
+  "mesures": [
+   "abolir-la-monarchie-presidentielle-2",
+   "rn-11",
+   "glucksmann-295-3",
+   "roussel-52-1",
+   "tondelier-366-4",
+   "asselineau-320-5",
+   "mikolajczak-392-19"
+  ],
+  "prog": ""
+ },
+ {
+  "id": "promet-10",
+  "manche": "promet",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Combien des 26 candidats veulent faire compter le vote blanc ?",
+  "texte": "Reconnaître le vote blanc ou le prendre en compte dans les résultats.",
+  "contexte": "",
+  "nombre": 7,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "7 candidats sur 26",
+   "explication": "Chacun à sa façon : nouvelle élection si le blanc gagne, ou sièges de députés tirés au sort en proportion des votes blancs.",
+   "liste": [
+    "Jean-Luc Mélenchon",
+    "Olivier Becht",
+    "Nicolas Dupont-Aignan",
+    "François Asselineau",
+    "Juan Branco",
+    "Dominique de Villepin",
+    "Antoine Mikolajczak"
+   ],
+   "source": {
+    "t": "Programmes des candidats, relevé Swipe 2027",
+    "url": "https://www.lavenirencommun.org/programme/fonder-la-6e-republique/une-republique-de-la-souverainete-populaire-permanente/#une-republique-de-la-souverainete-populaire-permanente-3"
+   }
+  },
+  "mesures": [
+   "une-republique-de-la-souverainete-populaire-permanente-3",
+   "becht-113-1",
+   "dupontaignan-349-9",
+   "asselineau-320-7",
+   "branco-343-17",
+   "villepin-222-3",
+   "mikolajczak-392-4"
+  ],
+  "prog": ""
+ },
+ {
+  "id": "promet-11",
+  "manche": "promet",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien des 26 candidats veulent sortir de l'OTAN ?",
+  "texte": "Quitter l'OTAN, ou au moins son commandement intégré.",
+  "contexte": "",
+  "nombre": 8,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "8 candidats sur 26",
+   "explication": "Un club très mélangé : on y trouve les insoumis, les communistes, Reconquête et plusieurs souverainistes.",
+   "liste": [
+    "Jean-Luc Mélenchon",
+    "Éric Zemmour",
+    "Fabien Roussel",
+    "Nicolas Dupont-Aignan",
+    "Florian Philippot",
+    "François Asselineau",
+    "Juan Branco",
+    "Francis Lalanne"
+   ],
+   "source": {
+    "t": "Programmes des candidats, relevé Swipe 2027",
+    "url": "https://www.lavenirencommun.org/programme/un-monde-ordonne/assumer-l-independance-de-la-france-dans-le-monde/#assumer-l-independance-de-la-france-dans-le-monde-1"
+   }
+  },
+  "mesures": [
+   "assumer-l-independance-de-la-france-dans-le-monde-1",
+   "zemmour-40-1",
+   "roussel-53-1",
+   "dupontaignan-133-1",
+   "philippot-134-4",
+   "asselineau-140-2",
+   "branco-340-2",
+   "lalanne-162-1"
+  ],
+  "prog": ""
+ },
+ {
+  "id": "promet-12",
+  "manche": "promet",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien des 26 candidats veulent faire sortir la France de l'Union européenne ?",
+  "texte": "Une sortie de l'UE, le « Frexit ».",
+  "contexte": "",
+  "nombre": 5,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "5 candidats sur 26",
+   "explication": "Cinq candidats. Les autres préfèrent changer l'Europe de l'intérieur, ou réduire ce que la France lui verse.",
+   "liste": [
+    "Nicolas Dupont-Aignan",
+    "Florian Philippot",
+    "François Asselineau",
+    "Juan Branco",
+    "Francis Lalanne"
+   ],
+   "source": {
+    "t": "Programmes des candidats, relevé Swipe 2027",
+    "url": "https://www.debout-la-france.fr/notre-projet/"
+   }
+  },
+  "mesures": [
+   "dupontaignan-131-1",
+   "philippot-137-4",
+   "asselineau-141-1",
+   "branco-340-1",
+   "lalanne-161-1"
+  ],
+  "prog": ""
+ },
+ {
+  "id": "promet-13",
+  "manche": "promet",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien des 26 candidats veulent légaliser ou dépénaliser le cannabis ?",
+  "texte": "Une légalisation ou une dépénalisation, pas un simple débat.",
+  "contexte": "",
+  "nombre": 4,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "4 candidats sur 26",
+   "explication": "Quatre, tous à gauche. Un cinquième propose seulement une convention citoyenne pour en débattre.",
+   "liste": [
+    "Jean-Luc Mélenchon",
+    "Marine Tondelier",
+    "Nathalie Arthaud",
+    "Anasse Kazib"
+   ],
+   "source": {
+    "t": "Programmes des candidats, relevé Swipe 2027",
+    "url": "https://www.lavenirencommun.org/programme/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/addictions-et-drogues-pour-une-strategie-sanitaire/#addictions-et-drogues-pour-une-strategie-sanitaire-1"
+   }
+  },
+  "mesures": [
+   "addictions-et-drogues-pour-une-strategie-sanitaire-1",
+   "tondelier-363-5",
+   "arthaud-315-2",
+   "kazib-380-5"
+  ],
+  "prog": ""
+ },
+ {
+  "id": "promet-14",
+  "manche": "promet",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Combien des 26 candidats veulent l'uniforme à l'école ?",
+  "texte": "Un uniforme pour les élèves, à l'école ou au collège.",
+  "contexte": "",
+  "nombre": 3,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "3 candidats sur 26",
+   "explication": "Seulement trois. Les insoumis veulent au contraire mettre fin à l'expérimentation de l'uniforme.",
+   "liste": [
+    "Marine Le Pen",
+    "Éric Zemmour",
+    "Nicolas Dupont-Aignan"
+   ],
+   "source": {
+    "t": "Programmes des candidats, relevé Swipe 2027",
+    "url": "https://rassemblementnational.fr/22-mesures"
+   }
+  },
+  "mesures": [
+   "rn-15-3",
+   "zemmour-42-1",
+   "dupontaignan-348-1"
+  ],
+  "prog": ""
+ },
+ {
+  "id": "promet-15",
+  "manche": "promet",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Combien des 26 candidats veulent revenir au septennat ?",
+  "texte": "Un mandat présidentiel de sept ans.",
+  "contexte": "",
+  "nombre": 2,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "2 candidats sur 26",
+   "explication": "Deux nostalgiques seulement. Un autre candidat préfère un mandat unique de cinq ans.",
+   "liste": [
+    "Nicolas Dupont-Aignan",
+    "François Asselineau"
+   ],
+   "source": {
+    "t": "Programmes des candidats, relevé Swipe 2027",
+    "url": "https://www.debout-la-france.fr/notre-projet/"
+   }
+  },
+  "mesures": [
+   "dupontaignan-349-2",
+   "asselineau-320-6"
+  ],
+  "prog": ""
+ },
+ {
+  "id": "promet-16",
+  "manche": "promet",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien des 26 candidats veulent une police de proximité ?",
+  "texte": "Rétablir ou créer une « police de proximité », sous ce nom.",
+  "contexte": "",
+  "nombre": 6,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "6 candidats sur 26",
+   "explication": "Une idée qui traverse les camps : les insoumis, les écologistes et le PS, mais aussi Les Patriotes, l'UPR et Les Ruches.",
+   "liste": [
+    "Jean-Luc Mélenchon",
+    "Raphaël Glucksmann",
+    "Marine Tondelier",
+    "Florian Philippot",
+    "François Asselineau",
+    "Juan Branco"
+   ],
+   "source": {
+    "t": "Programmes des candidats, relevé Swipe 2027",
+    "url": "https://www.lavenirencommun.org/programme/fonder-la-6e-republique/une-police-de-proximite-au-service-de-la-surete-des-citoyens/#une-police-de-proximite-au-service-de-la-surete-des-citoyens-1"
+   }
+  },
+  "mesures": [
+   "une-police-de-proximite-au-service-de-la-surete-des-citoyens-1",
+   "glucksmann-292-1",
+   "tondelier-363-1",
+   "philippot-351-1",
+   "asselineau-317-2",
+   "branco-339-2"
+  ],
+  "prog": ""
+ },
+ {
+  "id": "promet-17",
+  "manche": "promet",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien des 26 candidats veulent rétablir les peines planchers ?",
+  "texte": "Des peines minimales automatiques, sous le nom de « peines planchers ».",
+  "contexte": "",
+  "nombre": 7,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "7 candidats sur 26",
+   "explication": "Sept candidats la reprennent, d'Horizons à l'UPR. Aucun à gauche.",
+   "liste": [
+    "Marine Le Pen",
+    "Édouard Philippe",
+    "Éric Zemmour",
+    "David Lisnard",
+    "Nicolas Dupont-Aignan",
+    "Florian Philippot",
+    "François Asselineau"
+   ],
+   "source": {
+    "t": "Programmes des candidats, relevé Swipe 2027",
+    "url": "https://rassemblementnational.fr/22-mesures"
+   }
+  },
+  "mesures": [
+   "rn-3-1",
+   "philippe-177-1",
+   "zemmour-36-1",
+   "lisnard-368-1",
+   "dupontaignan-130-1",
+   "philippot-351-4",
+   "asselineau-317-3"
+  ],
+  "prog": ""
+ },
+ {
+  "id": "promet-18",
+  "manche": "promet",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien des 26 candidats veulent supprimer l'aide médicale d'État ?",
+  "texte": "Supprimer l'AME pour les sans-papiers, ou la réduire aux seuls soins urgents.",
+  "contexte": "",
+  "nombre": 5,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "5 candidats sur 26",
+   "explication": "Cinq, tous à droite. À gauche, plusieurs veulent au contraire garantir ou élargir l'AME.",
+   "liste": [
+    "Marine Le Pen",
+    "Bruno Retailleau",
+    "Xavier Bertrand",
+    "David Lisnard",
+    "Nicolas Dupont-Aignan"
+   ],
+   "source": {
+    "t": "Programmes des candidats, relevé Swipe 2027",
+    "url": "https://rassemblementnational.fr/documents/202406-programme.pdf"
+   }
+  },
+  "mesures": [
+   "rn-x1-2",
+   "retailleau-358-2",
+   "bertrand-68-4",
+   "lisnard-81-5",
+   "dupontaignan-128-5"
+  ],
+  "prog": ""
+ },
+ {
+  "id": "promet-19",
+  "manche": "promet",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Combien des 26 candidats veulent renationaliser les autoroutes ?",
+  "texte": "Reprendre les autoroutes à leurs sociétés concessionnaires.",
+  "contexte": "",
+  "nombre": 7,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "7 candidats sur 26",
+   "explication": "Les péages fâchent tout le monde : la mesure va des insoumis au RN, en passant par un ancien Premier ministre.",
+   "liste": [
+    "Jean-Luc Mélenchon",
+    "Marine Le Pen",
+    "Nicolas Dupont-Aignan",
+    "Florian Philippot",
+    "François Asselineau",
+    "Juan Branco",
+    "Dominique de Villepin"
+   ],
+   "source": {
+    "t": "Programmes des candidats, relevé Swipe 2027",
+    "url": "https://www.lavenirencommun.org/programme/pour-une-bifurcation-ecologique-et-sociale/developper-les-transports-publics-ecologiques-repenser-la-mobilite-individuelle/#developper-les-transports-publics-ecologiques-repenser-la-mobilite-individuelle-17"
+   }
+  },
+  "mesures": [
+   "developper-les-transports-publics-ecologiques-repenser-la-mobilite-individuelle-17",
+   "rn-6",
+   "dupontaignan-344-125",
+   "philippot-137-14",
+   "asselineau-144-5",
+   "branco-338-18",
+   "villepin-278-1"
+  ],
+  "prog": ""
+ },
+ {
+  "id": "promet-20",
+  "manche": "promet",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Combien des 26 candidats veulent réduire le temps de travail ?",
+  "texte": "Travailler moins sans perdre de salaire : 35 heures réelles, 32 heures, 28 heures…",
+  "contexte": "",
+  "nombre": 6,
+  "sur": 26,
+  "min": 0,
+  "max": 26,
+  "revele": {
+   "titre": "6 candidats sur 26",
+   "explication": "Six, tous à gauche. À droite, on parle plutôt d'heures supplémentaires sans impôt et de liberté de fixer son temps de travail.",
+   "liste": [
+    "Jean-Luc Mélenchon",
+    "Fabien Roussel",
+    "Marine Tondelier",
+    "Nathalie Arthaud",
+    "Anasse Kazib",
+    "Selma Labib"
+   ],
+   "source": {
+    "t": "Programmes des candidats, relevé Swipe 2027",
+    "url": "https://www.lavenirencommun.org/programme/mettre-en-securite-sociale/reduire-le-temps-de-travail-et-faire-naitre-une-societe-du-temps-choisi/#reduire-le-temps-de-travail-et-faire-naitre-une-societe-du-temps-choisi-1"
+   }
+  },
+  "mesures": [
+   "reduire-le-temps-de-travail-et-faire-naitre-une-societe-du-temps-choisi-1",
+   "roussel-47-1",
+   "tondelier-361-7",
+   "arthaud-124-1",
+   "kazib-149-6",
+   "labib-165-1"
+  ],
+  "prog": ""
+ }
+]

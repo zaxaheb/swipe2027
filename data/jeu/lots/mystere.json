@@ -1,0 +1,2939 @@
+[
+ {
+  "id": "mystere-01",
+  "manche": "mystere",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Créer une association sportive et culturelle gratuite dans chaque école primaire.",
+   "Renforcer les moyens du CNES, le Centre national d'études spatiales.",
+   "Faire du 4 février un jour férié national, en mémoire des victimes de l'esclavage.",
+   "Abroger la retraite à 64 ans, puis revenir à 60 ans à taux plein avec 40 annuités.",
+   "Convoquer une Assemblée constituante pour passer à la 6e République."
+  ],
+  "choix": [
+   {
+    "t": "Jean-Luc Mélenchon",
+    "prog": "LFI"
+   },
+   {
+    "t": "Raphaël Glucksmann",
+    "prog": "GLUCKSMANN"
+   },
+   {
+    "t": "Marine Tondelier",
+    "prog": "TONDELIER"
+   },
+   {
+    "t": "Nathalie Arthaud",
+    "prog": "ARTHAUD"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Jean-Luc Mélenchon (La France insoumise)",
+   "explication": "« L'Avenir en commun » compte près de 1 000 mesures, de loin le plus long programme de la campagne. Passer à la 6e République par une Constituante en est une mesure phare.",
+   "critique": {
+    "qui": "110 constitutionnalistes, tribune dans Le Monde",
+    "camp": "Juristes",
+    "texte": "L'article 11 ne permet pas de réviser la Constitution. « Que la Constitution soit complexe à réviser ne donne pas le droit de s'en affranchir. » Le Conseil constitutionnel peut contrôler un décret de référendum avant le vote (jurisprudence Hauchemaille, 2000).",
+    "media": "Public Sénat, 12 nov. 2026",
+    "url": "https://www.publicsenat.fr/actualites/politique/revision-de-la-constitution-110-constitutionnalistes-rappellent-a-marine-le-pen-et-jean-luc-melenchon-quils-ne-pourront-pas-avoir-recours-au-referendum-via-larticle-11"
+   },
+   "reponse": {
+    "qui": "Argument des partisans de l'article 11",
+    "texte": "Ils invoquent le précédent de 1962, quand de Gaulle a fait élire le président au suffrage universel par référendum (article 11). Les constitutionnalistes répondent que c'était déjà irrégulier à l'époque.",
+    "media": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/revision-de-la-constitution-110-constitutionnalistes-rappellent-a-marine-le-pen-et-jean-luc-melenchon-quils-ne-pourront-pas-avoir-recours-au-referendum-via-larticle-11"
+   },
+   "source": {
+    "t": "Programme de Jean-Luc Mélenchon",
+    "url": "https://www.lavenirencommun.org/programme/fonder-la-6e-republique/reunir-une-assemblee-constituante-pour-passer-a-la-6e-republique/#reunir-une-assemblee-constituante-pour-passer-a-la-6e-republique-1"
+   }
+  },
+  "mesures": [
+   "eduquer-par-le-sport-et-la-culture-1",
+   "relancer-la-decouverte-de-l-espace-1",
+   "decoloniser-les-mentalites-1",
+   "garantir-une-retraite-digne-1",
+   "reunir-une-assemblee-constituante-pour-passer-a-la-6e-republique-1"
+  ],
+  "prog": "LFI"
+ },
+ {
+  "id": "mystere-02",
+  "manche": "mystere",
+  "niveau": 1,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Défendre l'usage du français dans les institutions internationales.",
+   "Créer un ministère de la Production alimentaire.",
+   "Instaurer une conscription citoyenne écologique.",
+   "Un impôt sur le revenu à 14 tranches, contre 5 aujourd'hui.",
+   "Inscrire la « règle verte » dans la Constitution : ne pas prélever plus que ce que la nature reconstitue."
+  ],
+  "choix": [
+   {
+    "t": "Raphaël Glucksmann",
+    "prog": "GLUCKSMANN"
+   },
+   {
+    "t": "Jean-Luc Mélenchon",
+    "prog": "LFI"
+   },
+   {
+    "t": "Marine Tondelier",
+    "prog": "TONDELIER"
+   },
+   {
+    "t": "Fabien Roussel",
+    "prog": "ROUSSEL"
+   }
+  ],
+  "bonne": 1,
+  "revele": {
+   "titre": "Jean-Luc Mélenchon (La France insoumise)",
+   "explication": "« Règle verte », révolution fiscale, conscription écologique : le vocabulaire de « L'Avenir en commun » se reconnaît vite. Il faut juste venir à bout des 1 000 mesures.",
+   "critique": {
+    "qui": "Marine Braud, consultante, dans La Grande Conversation",
+    "camp": "Expertise (revue de débat)",
+    "texte": "Beaucoup d'indicateurs des limites planétaires ne sont pas opérationnels ou ne se déclinent pas au niveau national : l'État ne pourrait ni fixer ni suivre des « budgets » par thème.",
+    "media": "La Grande Conversation",
+    "url": "https://www.lagrandeconversation.com/app/uploads/2022/05/La-planification-ecologique-selon-Jean-Luc-Melenchon-et-selon-Emmanuel-Macron-_-un-exercice-de-comparaison-La-Grande-Conversation.pdf"
+   },
+   "reponse": {
+    "qui": "Danièle Obono, députée LFI (2021)",
+    "texte": "Ce qui est écrit dans la Constitution doit s'imposer à tous : « Ce que nous y écrivons doit donc s'imposer à nous ».",
+    "media": "Assemblée nationale (compte rendu de la commission des lois)",
+    "url": "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/cion_lois/l15cion_lois2021059_compte-rendu.pdf"
+   },
+   "source": {
+    "t": "Programme de Jean-Luc Mélenchon",
+    "url": "https://www.lavenirencommun.org/programme/pour-une-bifurcation-ecologique-et-sociale/la-bifurcation-ecologique-pour-une-societe-de-l-harmonie/#la-bifurcation-ecologique-pour-une-societe-de-l-harmonie-1"
+   }
+  },
+  "mesures": [
+   "passer-a-la-francophonie-des-peuples-1",
+   "en-finir-avec-la-malbouffe-1",
+   "creer-une-conscription-ecologique-pour-le-secours-collectif-1",
+   "faire-la-revolution-fiscale-1",
+   "la-bifurcation-ecologique-pour-une-societe-de-l-harmonie-1"
+  ],
+  "prog": "LFI"
+ },
+ {
+  "id": "mystere-03",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Un traité international pour démilitariser l'espace et interdire de s'approprier ses ressources.",
+   "Interdire les brevets sur les organismes vivants.",
+   "Un quota maximal de contrats précaires : 10 % dans les PME, 5 % dans les grandes entreprises.",
+   "Démanteler les empires médiatiques des milliardaires.",
+   "Porter immédiatement le Smic à 1 700 € net et indexer les salaires sur l'inflation."
+  ],
+  "choix": [
+   {
+    "t": "Marine Tondelier",
+    "prog": "TONDELIER"
+   },
+   {
+    "t": "Fabien Roussel",
+    "prog": "ROUSSEL"
+   },
+   {
+    "t": "Jean-Luc Mélenchon",
+    "prog": "LFI"
+   },
+   {
+    "t": "Anasse Kazib",
+    "prog": "KAZIB"
+   }
+  ],
+  "bonne": 2,
+  "revele": {
+   "titre": "Jean-Luc Mélenchon (La France insoumise)",
+   "explication": "Le Smic à 1 700 € net « immédiatement » est une mesure clé du programme. Raphaël Glucksmann vise aussi 1 700 € net, mais sans le « immédiatement ».",
+   "critique": {
+    "qui": "Jean-Pierre Farandou, ministre du Travail",
+    "camp": "Gouvernement",
+    "texte": "Un Smic à 1 700 € net « détruirait plus de 230 000 emplois ». Le porte-parole Mathieu Lefèvre a repris ce chiffre. La note du ministère n'a pas été rendue publique.",
+    "media": "Quartz FR / franceinfo",
+    "url": "https://fr.qz.com/smic-1700-euros-230000-emplois-gouvernement-ofce-111126"
+   },
+   "reponse": {
+    "qui": "Jean-Luc Mélenchon",
+    "texte": "Sur la hausse proposée par le gouvernement (1 502 €) : « De qui se moque-t-il ? »",
+    "media": "L'insoumission",
+    "url": "https://linsoumission.fr/2026/11/12/smic-macron-lecornu-escroquerie/"
+   },
+   "source": {
+    "t": "Programme de Jean-Luc Mélenchon",
+    "url": "https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/augmenter-les-salaires/#augmenter-les-salaires-1"
+   }
+  },
+  "mesures": [
+   "defendre-l-espace-comme-bien-commun-de-l-humanite-1",
+   "reparer-l-ecosysteme-et-la-biodiversite-1",
+   "un-emploi-stable-pour-chacun-1",
+   "la-revolution-citoyenne-dans-les-medias-1",
+   "augmenter-les-salaires-1"
+  ],
+  "prog": "LFI"
+ },
+ {
+  "id": "mystere-04",
+  "manche": "mystere",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Déconjugaliser et revaloriser l'Allocation adulte handicapé.",
+   "Exonérer d'impôt sur le revenu tous les jeunes actifs jusqu'à 30 ans.",
+   "Baisser la TVA de 20 % à 5,5 % sur les carburants, le fioul, le gaz et l'électricité.",
+   "Renationaliser les autoroutes et privatiser l'audiovisuel public.",
+   "La priorité nationale pour l'accès au logement social et à l'emploi."
+  ],
+  "choix": [
+   {
+    "t": "Éric Zemmour",
+    "prog": "ZEMMOUR"
+   },
+   {
+    "t": "Nicolas Dupont-Aignan",
+    "prog": "DUPONTAIGNAN"
+   },
+   {
+    "t": "Bruno Retailleau",
+    "prog": "RETAILLEAU"
+   },
+   {
+    "t": "Marine Le Pen",
+    "prog": "RN"
+   }
+  ],
+  "bonne": 3,
+  "revele": {
+   "titre": "Marine Le Pen (Rassemblement national)",
+   "explication": "La priorité nationale est le fil rouge du programme, de l'emploi au logement social. La TVA à 5,5 % sur l'énergie y tient aussi une place de choix.",
+   "critique": {
+    "qui": "Emmanuelle Cosse, présidente de l'USH, ex-ministre écologiste",
+    "camp": "Bailleurs sociaux",
+    "texte": "Dénonce une « lubie xénophobe » et rappelle que les étrangers accèdent déjà moins au logement social que les Français.",
+    "media": "LCP, sept. 2026",
+    "url": "https://lcp.fr/actualites/reserver-les-logements-hlm-aux-francais-la-proposition-de-marine-le-pen-provoque-une"
+   },
+   "reponse": {
+    "qui": "RN",
+    "texte": "Pour lever l'obstacle constitutionnel, le RN veut inscrire la priorité nationale dans la Constitution par référendum.",
+    "media": "La Gazette France (AFP)",
+    "url": "https://www.lagazettefrance.fr/article/en-revisant-la-constitution-par-referendum-le-rn-au-pouvoir-ouvrirait-une-crise-majeure"
+   },
+   "source": {
+    "t": "Programme de Marine Le Pen",
+    "url": "https://rassemblementnational.fr/22-mesures"
+   }
+  },
+  "mesures": [
+   "rn-10-1",
+   "rn-7-2",
+   "rn-4",
+   "rn-6",
+   "rn-1-4"
+  ],
+  "prog": "RN"
+ },
+ {
+  "id": "mystere-05",
+  "manche": "mystere",
+  "niveau": 1,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Créer un ministère d'État de la Mer et de l'Outre-mer.",
+   "Supprimer l'IFI et créer un impôt sur la fortune financière.",
+   "Arrêter les projets éoliens et démanteler progressivement les parcs existants.",
+   "Plafonner la contribution de la France au budget européen à 5 milliards d'euros.",
+   "Interdire le voile islamique dans l'espace public."
+  ],
+  "choix": [
+   {
+    "t": "Marine Le Pen",
+    "prog": "RN"
+   },
+   {
+    "t": "Éric Zemmour",
+    "prog": "ZEMMOUR"
+   },
+   {
+    "t": "Florian Philippot",
+    "prog": "PHILIPPOT"
+   },
+   {
+    "t": "Bruno Retailleau",
+    "prog": "RETAILLEAU"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Marine Le Pen (Rassemblement national)",
+   "explication": "Démonter les éoliennes, taxer la fortune « financière » plutôt que l'immobilier : le programme mêle des idées classées à droite et à gauche. L'interdiction du voile dans l'espace public est une annonce de 2026.",
+   "critique": {
+    "qui": "Serge Slama, professeur de droit public (Grenoble-Alpes)",
+    "camp": "Experts",
+    "texte": "La laïcité s'impose à l'État, pas à l'espace public : elle ne peut donc pas fonder une telle interdiction.",
+    "media": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/interdiction-du-voile-en-envisageant-la-piste-dun-referendum-marine-le-pen-met-la-pression-sur-le-conseil-constitutionnel"
+   },
+   "reponse": {
+    "qui": "Jordan Bardella, président du RN",
+    "texte": "Il écarte toute « police du vêtement » et veut d'abord soumettre la question aux Français par référendum.",
+    "media": "Euronews",
+    "url": "https://fr.euronews.com/2026/08/31/port-du-voile-dans-lespace-public-jordan-bardella-propose-un-referendum-sur-lideologie-isl"
+   },
+   "source": {
+    "t": "Programme de Marine Le Pen",
+    "url": "https://www.parlons-politique.fr/elections/marine-le-pen-impose-sa-ligne-au-rn-avant-2027-entre-interdiction-du-voile-et-promesse-de-retraite-a-60-ans_26214/"
+   }
+  },
+  "mesures": [
+   "rn-21",
+   "rn-16",
+   "rn-12-2",
+   "rn-cb-3",
+   "rn-x7-1"
+  ],
+  "prog": "RN"
+ },
+ {
+  "id": "mystere-06",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Reconnaître l'endométriose comme affection de longue durée.",
+   "Une part fiscale complète dès le deuxième enfant.",
+   "Créer une carte Vitale biométrique.",
+   "Exonérer de cotisations patronales une hausse des salaires de 10 %, jusqu'à 3 Smic.",
+   "Retraite à 60 ans pour qui a commencé avant 20 ans et cotisé 40 annuités."
+  ],
+  "choix": [
+   {
+    "t": "Éric Zemmour",
+    "prog": "ZEMMOUR"
+   },
+   {
+    "t": "Marine Le Pen",
+    "prog": "RN"
+   },
+   {
+    "t": "Nicolas Dupont-Aignan",
+    "prog": "DUPONTAIGNAN"
+   },
+   {
+    "t": "Xavier Bertrand",
+    "prog": "BERTRAND"
+   }
+  ],
+  "bonne": 1,
+  "revele": {
+   "titre": "Marine Le Pen (Rassemblement national)",
+   "explication": "Le programme se veut social sur les retraites et le pouvoir d'achat. Les critiques demandent souvent comment tout cela se finance.",
+   "critique": {
+    "qui": "Parlons Politique",
+    "camp": "Analyse",
+    "texte": "Le coût « inquiète les défenseurs de l'équilibre des comptes sociaux ». Le RN ne publie pas de chiffrage, et les actifs plus jeunes pourraient payer la note sans économies en face.",
+    "media": "Parlons Politique, 2 sept. 2026",
+    "url": "https://www.parlons-politique.fr/elections/marine-le-pen-impose-sa-ligne-au-rn-avant-2027-entre-interdiction-du-voile-et-promesse-de-retraite-a-60-ans_26214/"
+   },
+   "reponse": {
+    "qui": "Marine Le Pen",
+    "texte": "Maintient la ligne de 2022 : la mesure vise d'abord les salariés entrés tôt dans la vie active et les métiers pénibles.",
+    "media": "Parlons Politique",
+    "url": "https://www.parlons-politique.fr/elections/marine-le-pen-impose-sa-ligne-au-rn-avant-2027-entre-interdiction-du-voile-et-promesse-de-retraite-a-60-ans_26214/"
+   },
+   "source": {
+    "t": "Programme de Marine Le Pen",
+    "url": "https://rassemblementnational.fr/22-mesures"
+   }
+  },
+  "mesures": [
+   "rn-x5-2",
+   "rn-8-1",
+   "rn-x5-3",
+   "rn-5",
+   "rn-9-4"
+  ],
+  "prog": "RN"
+ },
+ {
+  "id": "mystere-07",
+  "manche": "mystere",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Garantir 15 jours de répit par an aux proches aidants les plus mobilisés.",
+   "Supprimer les frais de notaire pour le premier achat des moins de 35 ans.",
+   "Une allocation familiale de 350 € par mois dès le premier enfant.",
+   "Rétablir un service national obligatoire, militaire ou civil, et viser 250 000 réservistes.",
+   "Porter l'âge de départ à la retraite à 65 ans et la durée de cotisation à 45 ans."
+  ],
+  "choix": [
+   {
+    "t": "Gabriel Attal",
+    "prog": "ATTAL"
+   },
+   {
+    "t": "Bruno Retailleau",
+    "prog": "RETAILLEAU"
+   },
+   {
+    "t": "Édouard Philippe",
+    "prog": "PHILIPPE"
+   },
+   {
+    "t": "Xavier Bertrand",
+    "prog": "BERTRAND"
+   }
+  ],
+  "bonne": 2,
+  "revele": {
+   "titre": "Édouard Philippe (Horizons)",
+   "explication": "Un programme qui assume de demander des efforts. La retraite à 65 ans est la mesure qui lui vaut le plus de critiques.",
+   "critique": {
+    "qui": "Concerto RH",
+    "camp": "Analyse de presse (RH)",
+    "texte": "Le média calcule qu'une personne née en 1980 et entrée sur le marché du travail à 22 ans devrait cotiser jusqu'à 67 ans pour valider 45 annuités. Il note aussi qu'aucun chiffrage du rendement n'a été rendu public.",
+    "media": "Concerto RH",
+    "url": "https://www.concerto-rh.fr/retraite-65-ans-45-annuites-edouard-philippe/"
+   },
+   "source": {
+    "t": "Programme de Édouard Philippe",
+    "url": "https://www.edouardphilippe.fr/programme/retraites"
+   }
+  },
+  "mesures": [
+   "philippe-186-2",
+   "philippe-185-2",
+   "philippe-5-1",
+   "philippe-178-2",
+   "philippe-1-1"
+  ],
+  "prog": "PHILIPPE"
+ },
+ {
+  "id": "mystere-08",
+  "manche": "mystere",
+  "niveau": 1,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Une nouvelle piste d'aéroport en Grande-Terre et un deuxième hôpital à Mayotte.",
+   "Faire de la France le leader européen des data centers, avec des « zones d'accélération de l'IA ».",
+   "Poursuivre les crimes sur mineurs sans limite de temps.",
+   "50 milliards d'impôts de production en moins contre 50 milliards d'aides en moins.",
+   "Un Français sur trois pourra partir avant 65 ans, et l'âge ne bougera pas pour les personnes en mauvaise santé."
+  ],
+  "choix": [
+   {
+    "t": "Gabriel Attal",
+    "prog": "ATTAL"
+   },
+   {
+    "t": "David Lisnard",
+    "prog": "LISNARD"
+   },
+   {
+    "t": "Xavier Bertrand",
+    "prog": "BERTRAND"
+   },
+   {
+    "t": "Édouard Philippe",
+    "prog": "PHILIPPE"
+   }
+  ],
+  "bonne": 3,
+  "revele": {
+   "titre": "Édouard Philippe (Horizons)",
+   "explication": "Moins d'impôts contre moins d'aides : ce programme aime les échanges donnant-donnant. Les 65 ans restent son marqueur.",
+   "source": {
+    "t": "Programme de Édouard Philippe",
+    "url": "https://www.edouardphilippe.fr/programme/retraites"
+   }
+  },
+  "mesures": [
+   "philippe-190-2",
+   "philippe-187-2",
+   "philippe-184-2",
+   "philippe-180-1",
+   "philippe-0-2"
+  ],
+  "prog": "PHILIPPE"
+ },
+ {
+  "id": "mystere-09",
+  "manche": "mystere",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Un assistant médical par intelligence artificielle pour chaque Français, en appui des médecins.",
+   "Créer un ministère de l'Eau, qui réparera les 500 réseaux les plus vétustes.",
+   "Ramener le nombre de députés à 350 et celui des sénateurs à 200.",
+   "Remplacer le Code du travail par une « Constitution du travail » d'une cinquantaine de pages.",
+   "Rétablir les groupes de niveau dès 2027 et les généraliser en maths et en français au collège."
+  ],
+  "choix": [
+   {
+    "t": "Gabriel Attal",
+    "prog": "ATTAL"
+   },
+   {
+    "t": "Édouard Philippe",
+    "prog": "PHILIPPE"
+   },
+   {
+    "t": "Olivier Becht",
+    "prog": "BECHT"
+   },
+   {
+    "t": "Raphaël Glucksmann",
+    "prog": "GLUCKSMANN"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Gabriel Attal (Renaissance)",
+   "explication": "Groupes de niveau, certificat d'études, barème national des sanctions : l'école tient une grande place dans ce programme. Les groupes de niveau sont à « rétablir », preuve qu'ils ont déjà existé.",
+   "critique": {
+    "qui": "Force ouvrière (FO), confédération syndicale",
+    "camp": "Syndicats",
+    "texte": "Face aux simplifications annoncées par Attal Premier ministre en 2024, FO redoutait une « déréglementation à tous les niveaux ».",
+    "media": "Force ouvrière",
+    "url": "https://www.force-ouvriere.fr/projet-de-simplification-fo-s-opposera-a-toute-regression"
+   },
+   "source": {
+    "t": "Programme de Gabriel Attal",
+    "url": "https://attalpresident.fr/programme"
+   }
+  },
+  "mesures": [
+   "attal-325-1",
+   "attal-322-3",
+   "attal-326-1",
+   "attal-321-4",
+   "attal-15-5"
+  ],
+  "prog": "ATTAL"
+ },
+ {
+  "id": "mystere-10",
+  "manche": "mystere",
+  "niveau": 1,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Un plan « Messmer II » : 10 % d'électricité en plus d'ici 2028, à la place du pétrole et du gaz.",
+   "Une immigration choisie par un système à points, inspiré du Canada.",
+   "Taxer à l'importation les produits chinois vendus à perte : acier, voitures électriques, panneaux solaires.",
+   "Créer des « États-Unis d'Europe » par un premier référendum européen simultané.",
+   "Soumettre à référendum l'interdiction des réseaux sociaux pour les moins de 15 ans."
+  ],
+  "choix": [
+   {
+    "t": "Édouard Philippe",
+    "prog": "PHILIPPE"
+   },
+   {
+    "t": "Gabriel Attal",
+    "prog": "ATTAL"
+   },
+   {
+    "t": "Xavier Bertrand",
+    "prog": "BERTRAND"
+   },
+   {
+    "t": "Dominique de Villepin",
+    "prog": "VILLEPIN"
+   }
+  ],
+  "bonne": 1,
+  "revele": {
+   "titre": "Gabriel Attal (Renaissance)",
+   "explication": "Référendum européen, référendum sur les réseaux sociaux, et même une journée référendaire annuelle : ce programme consulte beaucoup.",
+   "critique": {
+    "qui": "Philippe Le Corre, Center for China Analysis (Asia Society Policy Institute)",
+    "camp": "Analyste spécialiste de la Chine",
+    "texte": "Les mesures défensives « peuvent permettre de gagner du temps, mais elles ne suffiront pas ». L'Europe doit aussi traiter sa productivité, son énergie et le financement de l'innovation.",
+    "media": "Le Grand Continent",
+    "url": "https://legrandcontinent.eu/fr/2026/07/09/le-nouveau-choc-chinois-oblige-leurope-a-se-reinventer-plus-qua-se-proteger/"
+   },
+   "reponse": {
+    "qui": "Stéphane Séjourné, commissaire européen à la stratégie industrielle (camp présidentiel)",
+    "texte": "Il juge les dépendances aux produits chinois « pas acceptables » mais précise que la démarche n'est pas dirigée contre la Chine : il s'agit de rétablir un équilibre.",
+    "media": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/stephane-sejourne-denonce-des-dependances-aux-produits-chinois-qui-ne-sont-pas-acceptables"
+   },
+   "source": {
+    "t": "Programme de Gabriel Attal",
+    "url": "https://attalpresident.fr/programme"
+   }
+  },
+  "mesures": [
+   "attal-322-4",
+   "attal-9-3",
+   "attal-321-1",
+   "attal-324-1",
+   "attal-15-2"
+  ],
+  "prog": "ATTAL"
+ },
+ {
+  "id": "mystere-11",
+  "manche": "mystere",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Rénover 4 000 écoles primaires par an, et plus de 2 800 collèges et lycées.",
+   "Fusionner livret A et LDDS dans un « Livret de souveraineté écologique et sociale » à 2,5 %.",
+   "Un million de voitures électriques en leasing social, à 100 € par mois sans apport.",
+   "Conforter le nucléaire et construire à temps de nouveaux réacteurs.",
+   "Étendre la dissuasion nucléaire française aux autres pays de l'Union européenne."
+  ],
+  "choix": [
+   {
+    "t": "Marine Tondelier",
+    "prog": "TONDELIER"
+   },
+   {
+    "t": "Fabien Roussel",
+    "prog": "ROUSSEL"
+   },
+   {
+    "t": "Raphaël Glucksmann",
+    "prog": "GLUCKSMANN"
+   },
+   {
+    "t": "Jean-Luc Mélenchon",
+    "prog": "LFI"
+   }
+  ],
+  "bonne": 2,
+  "revele": {
+   "titre": "Raphaël Glucksmann (PS / Place publique)",
+   "explication": "Une gauche pro-européenne et favorable au nucléaire, quand les insoumis visent 100 % d'énergies renouvelables. Partager la dissuasion avec l'Europe en est un marqueur.",
+   "source": {
+    "t": "Programme de Raphaël Glucksmann",
+    "url": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i"
+   }
+  },
+  "mesures": [
+   "glucksmann-294-6",
+   "glucksmann-296-3",
+   "glucksmann-298-3",
+   "glucksmann-291-1",
+   "glucksmann-25-2"
+  ],
+  "prog": "GLUCKSMANN"
+ },
+ {
+  "id": "mystere-12",
+  "manche": "mystere",
+  "niveau": 1,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Ouvrir 5 000 lignes de covoiturage et créer un pass mobilité jeunes à 1 € par jour.",
+   "Un chèque énergie de 500 € à six millions de familles dès l'élection.",
+   "Une convention citoyenne sur les drogues, dont la légalisation du cannabis.",
+   "Porter le Smic à 1 700 € net, avec une CSG progressive.",
+   "Augmenter drastiquement l'aide militaire à l'Ukraine, « notre première ligne de défense »."
+  ],
+  "choix": [
+   {
+    "t": "Jean-Luc Mélenchon",
+    "prog": "LFI"
+   },
+   {
+    "t": "Marine Tondelier",
+    "prog": "TONDELIER"
+   },
+   {
+    "t": "Fabien Roussel",
+    "prog": "ROUSSEL"
+   },
+   {
+    "t": "Raphaël Glucksmann",
+    "prog": "GLUCKSMANN"
+   }
+  ],
+  "bonne": 3,
+  "revele": {
+   "titre": "Raphaël Glucksmann (PS / Place publique)",
+   "explication": "Le soutien à l'Ukraine traverse tout le programme. Sur le Smic, il rejoint le chiffre des insoumis : 1 700 € net.",
+   "critique": {
+    "qui": "Jean-Pierre Farandou, ministre du Travail",
+    "camp": "Gouvernement",
+    "texte": "Un Smic à 1 700 € net serait « une fausse bonne idée » qui détruirait environ 230 000 à 250 000 emplois, selon lui. Franceinfo note qu'il n'a pas produit de chiffrage à l'appui.",
+    "media": "Time France / franceinfo",
+    "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-une-hausse-du-smic-a-1-700-euros-entrainerait-elle-la-destruction-de-230-000-emplois-comme-l-affirme-le-gouvernement_8274335.html"
+   },
+   "reponse": {
+    "qui": "Éric Heyer (OFCE)",
+    "texte": "Il obtient d'abord près de -217 500 emplois (-390 000 par le coût du travail, +172 000 par la demande). En ajoutant l'indexation des allègements de cotisations (+183 000), le bilan tombe à environ -34 500 emplois.",
+    "media": "franceinfo",
+    "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-une-hausse-du-smic-a-1-700-euros-entrainerait-elle-la-destruction-de-230-000-emplois-comme-l-affirme-le-gouvernement_8274335.html"
+   },
+   "source": {
+    "t": "Programme de Raphaël Glucksmann",
+    "url": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i"
+   }
+  },
+  "mesures": [
+   "glucksmann-298-5",
+   "glucksmann-298-2",
+   "glucksmann-292-3",
+   "glucksmann-19-1",
+   "glucksmann-25-3"
+  ],
+  "prog": "GLUCKSMANN"
+ },
+ {
+  "id": "mystere-13",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Supprimer dès les 100 premiers jours les exonérations fiscales sur le carburant des vols intérieurs.",
+   "Des guichets uniques pour les primo-arrivants, sur le modèle portugais.",
+   "Supprimer l'article 16 de la Constitution, qui donne des pouvoirs exceptionnels au Président.",
+   "Un fonds européen de défense de 500 milliards d'euros, financé par un emprunt commun.",
+   "Un grand traité de réunification européenne d'ici 2030."
+  ],
+  "choix": [
+   {
+    "t": "Raphaël Glucksmann",
+    "prog": "GLUCKSMANN"
+   },
+   {
+    "t": "Gabriel Attal",
+    "prog": "ATTAL"
+   },
+   {
+    "t": "Marine Tondelier",
+    "prog": "TONDELIER"
+   },
+   {
+    "t": "Jean-Luc Mélenchon",
+    "prog": "LFI"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Raphaël Glucksmann (PS / Place publique)",
+   "explication": "L'Europe est partout dans ce programme, de la défense commune à la refonte des traités.",
+   "source": {
+    "t": "Programme de Raphaël Glucksmann",
+    "url": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i"
+   }
+  },
+  "mesures": [
+   "glucksmann-296-2",
+   "glucksmann-21-5",
+   "glucksmann-295-4",
+   "glucksmann-25-1",
+   "glucksmann-25-4"
+  ],
+  "prog": "GLUCKSMANN"
+ },
+ {
+  "id": "mystere-14",
+  "manche": "mystere",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Prévoir d'emblée 80 ans de vie pour les centrales nucléaires.",
+   "Un compte social unique : les aides plafonnées à 70 % du Smic net par adulte.",
+   "Un internat disciplinaire par académie, imposé après des exclusions répétées.",
+   "Plus aucune cotisation sociale au-delà de 1 623 heures travaillées par an.",
+   "Supprimer le droit du sol sous toutes ses formes et durcir la naturalisation."
+  ],
+  "choix": [
+   {
+    "t": "David Lisnard",
+    "prog": "LISNARD"
+   },
+   {
+    "t": "Bruno Retailleau",
+    "prog": "RETAILLEAU"
+   },
+   {
+    "t": "Xavier Bertrand",
+    "prog": "BERTRAND"
+   },
+   {
+    "t": "Édouard Philippe",
+    "prog": "PHILIPPE"
+   }
+  ],
+  "bonne": 1,
+  "revele": {
+   "titre": "Bruno Retailleau (LR)",
+   "explication": "Une droite qui veut alléger le coût du travail et durcir l'accès à la nationalité. La fin du droit du sol « sous toutes ses formes » est l'une de ses mesures les plus critiquées.",
+   "critique": {
+    "qui": "Députés écologistes (amendement de 2023 sur une proposition de loi sur la nationalité)",
+    "camp": "Gauche écologiste",
+    "texte": "Dans un amendement de 2023, ils jugent que supprimer le droit du sol sur une partie du territoire est une pratique brutalement discriminatoire, qui ne règle pas la crise de l'accueil. Ce texte porte sur Mayotte et non sur Retailleau, mais l'argument vise le principe même d'une remise en cause du droit du sol.",
+    "media": "Assemblée nationale",
+    "url": "https://www.assemblee-nationale.fr/dyn/16/amendements/1322/AN/63.pdf"
+   },
+   "reponse": {
+    "qui": "Bruno Retailleau",
+    "texte": "Sur l'argument de la rupture d'égalité, il cite Mayotte et demande pourquoi ce qui est bon à Mayotte ne le serait pas dans l'Hexagone.",
+    "media": "Epoch Times (média classé à droite)",
+    "url": "https://www.epochtimes.fr/on-ne-peut-pas-devenir-francais-par-hasard-bruno-retailleau-propose-de-supprimer-le-droit-du-sol-par-referendum-3344040.html"
+   },
+   "source": {
+    "t": "Programme de Bruno Retailleau",
+    "url": "https://www.avecretailleau.fr/projet"
+   }
+  },
+  "mesures": [
+   "retailleau-356-2",
+   "retailleau-30-3",
+   "retailleau-359-3",
+   "retailleau-29-1",
+   "retailleau-27-1"
+  ],
+  "prog": "RETAILLEAU"
+ },
+ {
+  "id": "mystere-15",
+  "manche": "mystere",
+  "niveau": 1,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Inscrire dans la Constitution un droit à la sécurité, à égalité avec les libertés.",
+   "Supprimer la carte scolaire et la règle du « 80-20 » entre public et privé.",
+   "Un revenu familial de 240 € par enfant, réservé à qui travaille depuis au moins cinq ans.",
+   "Un « dernier mot démocratique » : le peuple pourrait passer outre une censure du Conseil constitutionnel.",
+   "Doubler le prix du titre de séjour et porter la taxe de naturalisation à 1 000 €."
+  ],
+  "choix": [
+   {
+    "t": "Xavier Bertrand",
+    "prog": "BERTRAND"
+   },
+   {
+    "t": "Édouard Philippe",
+    "prog": "PHILIPPE"
+   },
+   {
+    "t": "Bruno Retailleau",
+    "prog": "RETAILLEAU"
+   },
+   {
+    "t": "Éric Zemmour",
+    "prog": "ZEMMOUR"
+   }
+  ],
+  "bonne": 2,
+  "revele": {
+   "titre": "Bruno Retailleau (LR)",
+   "explication": "Le programme veut reprendre la main sur les juges, constitutionnels comme européens. L'immigration y a un prix, au sens propre.",
+   "critique": {
+    "qui": "Charles de Courson, député",
+    "camp": "Centre",
+    "texte": "Sur une mesure similaire en 2023 : « Les enfants ne sont pas responsables de la situation de leurs parents ».",
+    "media": "Politis",
+    "url": "https://www.politis.fr/articles/2023/12/loi-immigration-le-gouvernement-borne-court-derriere-le-rn-le-pen-sur-les-allocations/"
+   },
+   "reponse": {
+    "qui": "Bruno Retailleau",
+    "texte": "Il présente la mesure comme autofinancée par la fusion des aides existantes et comme un droit lié au travail.",
+    "media": "info.fr",
+    "url": "https://info.fr/versement-familial-unique-retailleau-rejoint-mesure-philippe/"
+   },
+   "source": {
+    "t": "Programme de Bruno Retailleau",
+    "url": "https://www.avecretailleau.fr/projet"
+   }
+  },
+  "mesures": [
+   "retailleau-357-1",
+   "retailleau-358-9",
+   "retailleau-30-4",
+   "retailleau-358-6",
+   "retailleau-26-1"
+  ],
+  "prog": "RETAILLEAU"
+ },
+ {
+  "id": "mystere-16",
+  "manche": "mystere",
+  "niveau": 1,
+  "enfants": true,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Faire revenir 100 000 médecins retraités, avec des revenus exonérés d'impôt.",
+   "Ne pas remplacer 800 000 fonctionnaires partant à la retraite.",
+   "L'uniforme à l'école et la fin du collège unique.",
+   "Expulser les étrangers au chômage depuis plus de six mois, même en situation régulière.",
+   "Réduire de deux millions le nombre d'immigrés en France sur le quinquennat."
+  ],
+  "choix": [
+   {
+    "t": "Marine Le Pen",
+    "prog": "RN"
+   },
+   {
+    "t": "Bruno Retailleau",
+    "prog": "RETAILLEAU"
+   },
+   {
+    "t": "David Lisnard",
+    "prog": "LISNARD"
+   },
+   {
+    "t": "Éric Zemmour",
+    "prog": "ZEMMOUR"
+   }
+  ],
+  "bonne": 3,
+  "revele": {
+   "titre": "Éric Zemmour (Reconquête)",
+   "explication": "Deux millions d'immigrés en moins : ce chiffre est la signature du programme. Le reste suit la même ligne : uniforme, fin du collège unique, moins de fonctionnaires.",
+   "critique": {
+    "qui": "Philippe Meirieu, professeur en sciences de l'éducation",
+    "camp": "Experts de l'éducation",
+    "texte": "Il voit dans l'uniforme un « cache misère » qui flatte une opinion nostalgique. Les résultats scolaires dépendent selon lui de l'origine sociale, pas de la tenue.",
+    "media": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/societe/gadget-cache-misere-lexperimentation-de-luniforme-a-lecole-loin-de-convaincre-les-specialistes-de-leducation"
+   },
+   "reponse": {
+    "qui": "Youenn Michel, historien de l'éducation",
+    "texte": "Sans soutenir pleinement la mesure, il reconnaît à l'uniforme des atouts : réduire les inégalités vestimentaires et appuyer la laïcité. Il le juge toutefois moins important que la formation des enseignants.",
+    "media": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/societe/gadget-cache-misere-lexperimentation-de-luniforme-a-lecole-loin-de-convaincre-les-specialistes-de-leducation"
+   },
+   "source": {
+    "t": "Programme de Éric Zemmour",
+    "url": "https://www.politiquematin.fr/zemmour-presidentielle-2027-confirme-candidature-tf1-programme-101126-2055"
+   }
+  },
+  "mesures": [
+   "zemmour-42-2",
+   "zemmour-171-1",
+   "zemmour-42-1",
+   "zemmour-34-5",
+   "zemmour-34-3"
+  ],
+  "prog": "ZEMMOUR"
+ },
+ {
+  "id": "mystere-17",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Recruter 40 000 soignants.",
+   "Pas de hausse du Smic, mais une baisse de la CSG pour les travailleurs modestes.",
+   "Une nouvelle génération de réacteurs nucléaires, et non au développement de l'éolien.",
+   "Abaisser la majorité pénale à 16 ans.",
+   "Réserver les prestations non contributives aux Français et appliquer la préférence nationale."
+  ],
+  "choix": [
+   {
+    "t": "Éric Zemmour",
+    "prog": "ZEMMOUR"
+   },
+   {
+    "t": "Bruno Retailleau",
+    "prog": "RETAILLEAU"
+   },
+   {
+    "t": "David Lisnard",
+    "prog": "LISNARD"
+   },
+   {
+    "t": "Florian Philippot",
+    "prog": "PHILIPPOT"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Éric Zemmour (Reconquête)",
+   "explication": "La préférence nationale, partagée avec le RN, est au centre du projet. Plusieurs mesures reprennent le programme de 2022.",
+   "critique": {
+    "qui": "Institut Montaigne",
+    "camp": "Think tank libéral (centre)",
+    "texte": "Il estime l'économie à 6,7 Md€ au maximum, car les étrangers perçoivent moins d'aides que ce que suppose le chiffre de 20 Md€. L'équipe de campagne a maintenu ses 20 Md€.",
+    "media": "Institut Montaigne",
+    "url": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/retirer-les-aides-sociales-non-contributives-aux-etrangers-extra-europeens/"
+   },
+   "reponse": {
+    "qui": "Équipe de campagne d'Éric Zemmour (2022)",
+    "texte": "Contactée par l'Institut Montaigne, l'équipe a maintenu son chiffrage de 20 Md€ d'économies par an malgré l'estimation plus basse.",
+    "media": "Institut Montaigne",
+    "url": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/retirer-les-aides-sociales-non-contributives-aux-etrangers-extra-europeens/"
+   },
+   "source": {
+    "t": "Programme de Éric Zemmour",
+    "url": "https://www.france-vote.fr/candidats/eric-zemmour"
+   }
+  },
+  "mesures": [
+   "zemmour-43-1",
+   "zemmour-38-1",
+   "zemmour-39-1",
+   "zemmour-36-2",
+   "zemmour-35-2"
+  ],
+  "prog": "ZEMMOUR"
+ },
+ {
+  "id": "mystere-18",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": true,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Augmenter de 250 € l'Allocation aux adultes handicapés.",
+   "Utiliser les 140 milliards d'avoirs russes gelés pour des réparations de guerre.",
+   "Une loi anti-concentration des médias sur le modèle norvégien.",
+   "Limiter à 110 km/h sur autoroute la vitesse des voitures thermiques.",
+   "Un moratoire sur tous les projets de mégabassines."
+  ],
+  "choix": [
+   {
+    "t": "Raphaël Glucksmann",
+    "prog": "GLUCKSMANN"
+   },
+   {
+    "t": "Marine Tondelier",
+    "prog": "TONDELIER"
+   },
+   {
+    "t": "Jean-Luc Mélenchon",
+    "prog": "LFI"
+   },
+   {
+    "t": "Delphine Batho",
+    "prog": "BATHO"
+   }
+  ],
+  "bonne": 1,
+  "revele": {
+   "titre": "Marine Tondelier (Les Écologistes)",
+   "explication": "L'écologie politique dans le texte : rouler moins vite, moins bétonner, partager l'eau. Les mégabassines sont l'un des symboles de ces combats.",
+   "source": {
+    "t": "Programme de Marine Tondelier",
+    "url": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027"
+   }
+  },
+  "mesures": [
+   "tondelier-366-2",
+   "tondelier-91-6",
+   "tondelier-366-5",
+   "tondelier-362-3",
+   "tondelier-362-2"
+  ],
+  "prog": "TONDELIER"
+ },
+ {
+  "id": "mystere-19",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Des classes de 19 élèves en primaire en 2032, et 12 en éducation prioritaire.",
+   "Interdire les produits ultra-transformés dans les cantines.",
+   "Un salaire minimum à 2 000 € brut par mois dès 2027.",
+   "Doubler les pistes cyclables en trois ans, pour atteindre 120 000 km.",
+   "Un moratoire sur les « grands projets inutiles » : A69, Lyon-Turin, extensions d'aéroport."
+  ],
+  "choix": [
+   {
+    "t": "Raphaël Glucksmann",
+    "prog": "GLUCKSMANN"
+   },
+   {
+    "t": "Jean-Luc Mélenchon",
+    "prog": "LFI"
+   },
+   {
+    "t": "Marine Tondelier",
+    "prog": "TONDELIER"
+   },
+   {
+    "t": "Antoine Mikolajczak",
+    "prog": "MIKOLAJCZAK"
+   }
+  ],
+  "bonne": 2,
+  "revele": {
+   "titre": "Marine Tondelier (Les Écologistes)",
+   "explication": "L'A69 et le Lyon-Turin sont cités nommément parmi les « grands projets inutiles ». Le vélo, lui, a droit à 120 000 km de pistes.",
+   "critique": {
+    "qui": "Institut de l'entreprise, note de mai 2026",
+    "camp": "Patronat (think tank)",
+    "texte": "Selon le modèle Mésange (Trésor-Insee), 1 Md€ de coût du travail en plus détruit environ 12 500 emplois, davantage près du Smic. Le Smic a « tassé » la grille des salaires plutôt que de la tirer vers le haut.",
+    "media": "Institut de l'entreprise",
+    "url": "https://www.institut-entreprise.fr/wp-content/uploads/2026/06/Effet-dune-hausse-du-SMIC-et-du-cout-du-travail-Note-de-contexte-IDEP.pdf"
+   },
+   "source": {
+    "t": "Programme de Marine Tondelier",
+    "url": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027"
+   }
+  },
+  "mesures": [
+   "tondelier-365-1",
+   "tondelier-364-4",
+   "tondelier-87-1",
+   "tondelier-362-5",
+   "tondelier-362-6"
+  ],
+  "prog": "TONDELIER"
+ },
+ {
+  "id": "mystere-20",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": true,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Relocaliser la production en mobilisant les marchés publics.",
+   "Recruter 500 000 personnes dans les services publics.",
+   "Passer à la semaine de 32 heures.",
+   "« 100 % Sécu » : rembourser tous les soins prescrits, à la place des mutuelles.",
+   "Construire une nouvelle génération de réacteurs nucléaires publics."
+  ],
+  "choix": [
+   {
+    "t": "Jean-Luc Mélenchon",
+    "prog": "LFI"
+   },
+   {
+    "t": "Marine Tondelier",
+    "prog": "TONDELIER"
+   },
+   {
+    "t": "Nathalie Arthaud",
+    "prog": "ARTHAUD"
+   },
+   {
+    "t": "Fabien Roussel",
+    "prog": "ROUSSEL"
+   }
+  ],
+  "bonne": 3,
+  "revele": {
+   "titre": "Fabien Roussel (PCF)",
+   "explication": "Un communiste qui veut de nouveaux réacteurs nucléaires publics : c'est ce qui le distingue à gauche. Le reste est un classique : services publics, 32 heures, 100 % Sécu.",
+   "critique": {
+    "qui": "Programme de La France insoumise (novembre 2026)",
+    "camp": "LFI",
+    "texte": "LFI veut arrêter le programme EPR2 et viser 100 % d'énergies renouvelables en 2060, en invoquant la dépendance à l'uranium importé, les déchets et le risque d'accident.",
+    "media": "Les Énergies renouvelables",
+    "url": "https://www.les-energies-renouvelables.eu/article/actualites/energies/100-renouvelables-en-2060-fin-des-epr2-ce-que-lfi-prevoit-pour-lenergie-2523/"
+   },
+   "reponse": {
+    "qui": "Fabien Roussel",
+    "texte": "Il estime que les partisans de la sortie du nucléaire « ne vivent pas dans le même monde » que les Français, et rappelle qu'il soutient aussi les renouvelables.",
+    "media": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/sortie-du-nucleaire-melenchon-et-jadot-ne-vivent-pas-dans-le-meme-monde-que"
+   },
+   "source": {
+    "t": "Programme de Fabien Roussel",
+    "url": "https://www.france-vote.fr/candidats/fabien-roussel"
+   }
+  },
+  "mesures": [
+   "roussel-48-1",
+   "roussel-175-1",
+   "roussel-47-1",
+   "roussel-49-1",
+   "roussel-51-1"
+  ],
+  "prog": "ROUSSEL"
+ },
+ {
+  "id": "mystere-21",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Sortir du commandement intégré de l'OTAN et rejeter les accords de type UE-Mercosur.",
+   "Conditionner les exonérations de cotisations patronales à des engagements sur l'emploi.",
+   "Rétablir l'impôt sur la fortune.",
+   "Aucune pension inférieure au Smic revalorisé.",
+   "Porter le Smic à 2 200 € brut."
+  ],
+  "choix": [
+   {
+    "t": "Fabien Roussel",
+    "prog": "ROUSSEL"
+   },
+   {
+    "t": "Jean-Luc Mélenchon",
+    "prog": "LFI"
+   },
+   {
+    "t": "Raphaël Glucksmann",
+    "prog": "GLUCKSMANN"
+   },
+   {
+    "t": "Marine Tondelier",
+    "prog": "TONDELIER"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Fabien Roussel (PCF)",
+   "explication": "Un programme court, centré sur les salaires et les pensions. Le Smic à 2 200 € brut a été annoncé en meeting à Avion, le 6 décembre.",
+   "critique": {
+    "qui": "Rexecode (Michel Didier, Gilles Koléda)",
+    "camp": "Droite / libéraux (think tank économique)",
+    "texte": "Dans son bilan de quarante ans d'impôt sur la fortune (janvier 2026), Rexecode juge que l'ISF a rapporté moins que les recettes perdues à cause des départs et de l'optimisation. Le CAE, plus nuancé, retient des effets plus modestes mais négatifs, selon le Journal de l'économie.",
+    "media": "Rexecode",
+    "url": "https://www.rexecode.fr/media/documents/document-de-travail/2026/bilan-d-ensemble-de-l-experience-francaise-d-impot-sur-la-fortune-document-de-travail-n.99-janv.-2026"
+   },
+   "reponse": {
+    "qui": "Fabien Roussel",
+    "texte": "Roussel écarte l'idée que cela soit impossible. Il vise des fortunes de 100 millions d'euros et plus, qui concerneraient 1 800 familles. Il reconnaît que l'ISF ne suffira pas seul pour les investissements écologiques, d'où son Pacte de 500 milliards d'euros.",
+    "media": "Site du PCF (source du parti)",
+    "url": "https://www.pcf.fr/huma_25_discours_fr"
+   },
+   "source": {
+    "t": "Programme de Fabien Roussel",
+    "url": "https://www.ici.fr/hauts-de-france/pas-de-calais-62/avion/fabien-roussel-a-avion-dans-le-pas-de-calais-pour-son-premier-grand-meeting-de-campagne-5237076"
+   }
+  },
+  "mesures": [
+   "roussel-53-1",
+   "roussel-45-1",
+   "roussel-44-1",
+   "roussel-46-2",
+   "roussel-45-3"
+  ],
+  "prog": "ROUSSEL"
+ },
+ {
+  "id": "mystere-22",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Miser sur la télésurveillance et les drones pour repérer les départs de feu.",
+   "Consacrer 1 % du budget de l'État à la culture en 2032.",
+   "Un « passeport républicain » à obtenir avant de rejoindre son conjoint en France.",
+   "Un mandat présidentiel unique de cinq ans.",
+   "Plus de dividendes dans les entreprises de plus de 250 salariés sans un « plus » pour les salariés."
+  ],
+  "choix": [
+   {
+    "t": "Bruno Retailleau",
+    "prog": "RETAILLEAU"
+   },
+   {
+    "t": "Xavier Bertrand",
+    "prog": "BERTRAND"
+   },
+   {
+    "t": "Édouard Philippe",
+    "prog": "PHILIPPE"
+   },
+   {
+    "t": "David Lisnard",
+    "prog": "LISNARD"
+   }
+  ],
+  "bonne": 1,
+  "revele": {
+   "titre": "Xavier Bertrand (LR · Nous France)",
+   "explication": "Partager les profits avec les salariés, mais fermeté sur l'immigration : un programme de droite sociale. Le mandat unique de cinq ans en fait partie.",
+   "source": {
+    "t": "Programme de Xavier Bertrand",
+    "url": "https://www.nousfrance.fr/vision/"
+   }
+  },
+  "mesures": [
+   "bertrand-332-3",
+   "bertrand-336-4",
+   "bertrand-68-2",
+   "bertrand-336-2",
+   "bertrand-65-4"
+  ],
+  "prog": "BERTRAND"
+ },
+ {
+  "id": "mystere-23",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Un assistant administratif payé par le département pour libérer du temps aux médecins.",
+   "Jamais la France ne partagera son siège à l'ONU.",
+   "Aucune taxe sur les voitures électriques.",
+   "Une majorité pénale dès 15 ans, avec les mêmes sanctions que pour un adulte.",
+   "Viser 15 % de salariés actionnaires et plus de salariés dans les conseils d'administration."
+  ],
+  "choix": [
+   {
+    "t": "Bruno Retailleau",
+    "prog": "RETAILLEAU"
+   },
+   {
+    "t": "Édouard Philippe",
+    "prog": "PHILIPPE"
+   },
+   {
+    "t": "Xavier Bertrand",
+    "prog": "BERTRAND"
+   },
+   {
+    "t": "Gabriel Attal",
+    "prog": "ATTAL"
+   }
+  ],
+  "bonne": 2,
+  "revele": {
+   "titre": "Xavier Bertrand (LR · Nous France)",
+   "explication": "La participation et l'actionnariat salarié reviennent souvent dans ce programme de droite sociale.",
+   "critique": {
+    "qui": "Haut-commissariat à la Stratégie et au Plan",
+    "camp": "Experts (évaluation publique)",
+    "texte": "Il n'y a pas de consensus scientifique sur l'effet des salariés au conseil : sur 26 études allemandes, 9 trouvent un effet positif, 9 aucun effet, 4 un effet négatif.",
+    "media": "Note HCSP n°161 (2026)",
+    "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-06-11%20-%20NA%20161%20-%20Comment%20associer%20les%20salari%C3%A9s/HCSP-2026-NA161-Democratie-sociale-10juin19h.pdf"
+   },
+   "reponse": {
+    "qui": "Haut-commissariat à la Stratégie et au Plan",
+    "texte": "Parmi ses pistes : élargir l'obligation aux SAS ou à partir de 50 ou 250 salariés, ou augmenter la part des administrateurs salariés.",
+    "media": "Note HCSP n°161 (2026)",
+    "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-06-11%20-%20NA%20161%20-%20Comment%20associer%20les%20salari%C3%A9s/HCSP-2026-NA161-Democratie-sociale-10juin19h.pdf"
+   },
+   "source": {
+    "t": "Programme de Xavier Bertrand",
+    "url": "https://www.nousfrance.fr/vision/"
+   }
+  },
+  "mesures": [
+   "bertrand-335-2",
+   "bertrand-334-1",
+   "bertrand-65-2",
+   "bertrand-333-1",
+   "bertrand-65-6"
+  ],
+  "prog": "BERTRAND"
+ },
+ {
+  "id": "mystere-24",
+  "manche": "mystere",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Un consortium pharmaceutique européen, sur le modèle d'Airbus.",
+   "Des charges patronales négatives pour embaucher une personne au RSA depuis plus de 2 ans.",
+   "Un contrat de travail unique pour les nouveaux emplois, fusionnant CDI et CDD.",
+   "Toute nouvelle norme imposera d'en supprimer deux.",
+   "Grec, latin et philosophie dès le primaire, « comme à Cannes »."
+  ],
+  "choix": [
+   {
+    "t": "Bruno Retailleau",
+    "prog": "RETAILLEAU"
+   },
+   {
+    "t": "Édouard Philippe",
+    "prog": "PHILIPPE"
+   },
+   {
+    "t": "Xavier Bertrand",
+    "prog": "BERTRAND"
+   },
+   {
+    "t": "David Lisnard",
+    "prog": "LISNARD"
+   }
+  ],
+  "bonne": 3,
+  "revele": {
+   "titre": "David Lisnard (Nouvelle Énergie)",
+   "explication": "Un programme libéral assumé : moins de normes, moins d'État, plus de liberté pour les entreprises. Cannes y sert d'exemple.",
+   "critique": {
+    "qui": "Jacques Barthélémy (avocat en droit social) et Gilbert Cette (économiste)",
+    "camp": "Économistes / juristes",
+    "texte": "Ils jugent le concept mal défini, une « auberge espagnole ». Selon eux, un contrat unique ne permet pas vraiment de réduire les inégalités de statut ni de sécuriser les licenciements, et entraînerait des risques juridiques majeurs.",
+    "media": "OFCE (Revue de l'OFCE, 2015)",
+    "url": "https://www.ofce.sciences-po.fr/blog/standard-contract-france-potluck-approach/?print=pdf"
+   },
+   "reponse": {
+    "qui": "Partisans du contrat unique",
+    "texte": "Ils répondent que le salarié serait mieux protégé car il aurait accès à davantage d'emplois, et que les longues procédures prud'homales pénalisent aussi les salariés.",
+    "media": "Slate (tribune)",
+    "url": "https://www.slate.fr/story/139397/contrat-travail-unique"
+   },
+   "source": {
+    "t": "Programme de David Lisnard",
+    "url": "https://www.unenouvelleenergie.fr/notre-programme/"
+   }
+  },
+  "mesures": [
+   "lisnard-370-3",
+   "lisnard-75-3",
+   "lisnard-75-2",
+   "lisnard-371-6",
+   "lisnard-80-4"
+  ],
+  "prog": "LISNARD"
+ },
+ {
+  "id": "mystere-25",
+  "manche": "mystere",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Permettre aux communes volontaires d'armer leur police municipale.",
+   "Doubler le nombre d'étudiants en médecine d'ici 2030 et supprimer Parcoursup.",
+   "Diviser par huit la délivrance de titres de séjour.",
+   "Supprimer par ordonnances la moitié des 1 200 agences de l'État.",
+   "Dès le premier jour, un gouvernement de douze ministres seulement."
+  ],
+  "choix": [
+   {
+    "t": "David Lisnard",
+    "prog": "LISNARD"
+   },
+   {
+    "t": "Bruno Retailleau",
+    "prog": "RETAILLEAU"
+   },
+   {
+    "t": "Éric Zemmour",
+    "prog": "ZEMMOUR"
+   },
+   {
+    "t": "Édouard Philippe",
+    "prog": "PHILIPPE"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "David Lisnard (Nouvelle Énergie)",
+   "explication": "Ordonnances dès le premier jour, agences supprimées par centaines : ce programme promet d'aller vite et de tailler dans l'État.",
+   "source": {
+    "t": "Programme de David Lisnard",
+    "url": "https://www.unenouvelleenergie.fr/notre-programme/"
+   }
+  },
+  "mesures": [
+   "lisnard-368-3",
+   "lisnard-370-2",
+   "lisnard-81-2",
+   "lisnard-371-5",
+   "lisnard-371-4"
+  ],
+  "prog": "LISNARD"
+ },
+ {
+  "id": "mystere-26",
+  "manche": "mystere",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Sortir des énergies fossiles avec le nucléaire, les renouvelables et les carburants de synthèse.",
+   "Un médecin généraliste à moins de 30 minutes, avec rendez-vous sous 48 heures.",
+   "Juger toutes les affaires en 18 mois maximum.",
+   "Supprimer la moitié des 400 000 normes et baisser le prix de l'électricité.",
+   "Obliger les chômeurs à accepter la première offre d'emploi qui correspond à leur qualification."
+  ],
+  "choix": [
+   {
+    "t": "Gabriel Attal",
+    "prog": "ATTAL"
+   },
+   {
+    "t": "Olivier Becht",
+    "prog": "BECHT"
+   },
+   {
+    "t": "Édouard Philippe",
+    "prog": "PHILIPPE"
+   },
+   {
+    "t": "Xavier Bertrand",
+    "prog": "BERTRAND"
+   }
+  ],
+  "bonne": 1,
+  "revele": {
+   "titre": "Olivier Becht (Sans étiquette (ex-Renaissance))",
+   "explication": "Un programme court, huit mesures, souvent au format « résultat garanti » : 30 minutes, 48 heures, 18 mois.",
+   "critique": {
+    "qui": "OFCE",
+    "camp": "Économistes (OFCE, institut indépendant)",
+    "texte": "L'OFCE juge incohérent d'obliger des chômeurs indemnisés à accepter un emploi qui rapporte moins que leur allocation. Il estime que les chômeurs indemnisés respectent très majoritairement leurs obligations. Ce texte date de 2017 et porte sur le dispositif d'offre raisonnable, pas sur la proposition de Becht.",
+    "media": "OFCE",
+    "url": "https://www.ofce.sciences-po.fr/pdf/pbrief/2017/pbrief21.pdf"
+   },
+   "reponse": {
+    "qui": "Soutiens de la mesure (Ifrap, think tank libéral) – pas une réponse de Becht lui-même",
+    "texte": "Ses soutiens répondent que le système français est peu sévère comparé à ses voisins. Ils notent que ces pays sanctionnent plus tôt sans que le principe soit remis en cause. L'Ifrap demande que la certitude de la sanction prime sur sa sévérité.",
+    "media": "Ifrap",
+    "url": "https://www.ifrap.org/la-revue/pour-le-travail-contre-lassistanat-les-solutions-0"
+   },
+   "source": {
+    "t": "Programme de Olivier Becht",
+    "url": "https://www.france-vote.fr/candidats/olivier-becht"
+   }
+  },
+  "mesures": [
+   "becht-115-1",
+   "becht-112-1",
+   "becht-111-2",
+   "becht-109-1",
+   "becht-110-1"
+  ],
+  "prog": "BECHT"
+ },
+ {
+  "id": "mystere-27",
+  "manche": "mystere",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Une loi de programmation pour les pompiers et un ministère dédié à la sécurité civile.",
+   "Retirer immédiatement les pesticides cancérigènes et les perturbateurs endocriniens.",
+   "Une nouvelle boussole économique : l'empreinte écologique et un indice de santé sociale.",
+   "Remplacer peu à peu les publicités dans l'espace public par des œuvres d'art.",
+   "Créer une sécurité sociale climatique."
+  ],
+  "choix": [
+   {
+    "t": "Marine Tondelier",
+    "prog": "TONDELIER"
+   },
+   {
+    "t": "Antoine Mikolajczak",
+    "prog": "MIKOLAJCZAK"
+   },
+   {
+    "t": "Delphine Batho",
+    "prog": "BATHO"
+   },
+   {
+    "t": "Raphaël Glucksmann",
+    "prog": "GLUCKSMANN"
+   }
+  ],
+  "bonne": 2,
+  "revele": {
+   "titre": "Delphine Batho (Génération écologie)",
+   "explication": "Génération écologie présente sa propre candidate, à côté des Écologistes. Santé environnementale et sécurité civile y tiennent une grande place.",
+   "critique": {
+    "qui": "Éloi Laurent, économiste à l'OFCE",
+    "camp": "Économistes (OFCE)",
+    "texte": "En 2017, il jugeait la mise en œuvre de la loi Sas décevante : un pouvoir des indicateurs sur les décisions « quasi nul » et des rapports jugés partisans.",
+    "media": "OFCE (policy brief, 2017)",
+    "url": "https://www.ofce.fr/pdf/pbrief/2017/pbrief14.pdf"
+   },
+   "reponse": {
+    "qui": "Éloi Laurent, OFCE",
+    "texte": "Il propose de caler ces indicateurs sur le débat budgétaire et d'en confier le suivi à une instance associant parlementaires, experts et citoyens.",
+    "media": "OFCE (policy brief, 2017)",
+    "url": "https://www.ofce.fr/pdf/pbrief/2017/pbrief14.pdf"
+   },
+   "source": {
+    "t": "Programme de Delphine Batho",
+    "url": "https://delphinebatho.fr/priorites/"
+   }
+  },
+  "mesures": [
+   "batho-329-1",
+   "batho-119-1",
+   "batho-327-1",
+   "batho-330-6",
+   "batho-328-5"
+  ],
+  "prog": "BATHO"
+ },
+ {
+  "id": "mystere-28",
+  "manche": "mystere",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Une « règle d'or de la constance » : des normes qui ne changent pas sans cesse.",
+   "Des grands travaux conçus comme un plan d'embellissement de la France « devenue moche ».",
+   "Une loi pour réguler l'installation des médecins et créer des centres de santé.",
+   "Un Défenseur de la santé humaine et animale, saisissable par les citoyens.",
+   "Conditionner les aides agricoles au bio et à l'agroécologie d'ici la fin du quinquennat."
+  ],
+  "choix": [
+   {
+    "t": "Marine Tondelier",
+    "prog": "TONDELIER"
+   },
+   {
+    "t": "Jean-Luc Mélenchon",
+    "prog": "LFI"
+   },
+   {
+    "t": "Raphaël Glucksmann",
+    "prog": "GLUCKSMANN"
+   },
+   {
+    "t": "Delphine Batho",
+    "prog": "BATHO"
+   }
+  ],
+  "bonne": 3,
+  "revele": {
+   "titre": "Delphine Batho (Génération écologie)",
+   "explication": "Réparer la France « devenue moche » : l'écologie de ce programme parle aussi de beauté. Les aides agricoles y basculent vers le bio.",
+   "source": {
+    "t": "Programme de Delphine Batho",
+    "url": "https://delphinebatho.fr/priorites/"
+   }
+  },
+  "mesures": [
+   "batho-331-5",
+   "batho-328-6",
+   "batho-330-3",
+   "batho-330-4",
+   "batho-328-1"
+  ],
+  "prog": "BATHO"
+ },
+ {
+  "id": "mystere-29",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Interdire toute publicité pour l'alcool.",
+   "Autoriser le suicide assisté, avec le maximum de garde-fous.",
+   "Troupes françaises hors d'Afrique !",
+   "Supprimer le secret commercial et bancaire.",
+   "Exproprier sans indemnité les actionnaires, en commençant par le pétrole et l'armement."
+  ],
+  "choix": [
+   {
+    "t": "Nathalie Arthaud",
+    "prog": "ARTHAUD"
+   },
+   {
+    "t": "Jean-Luc Mélenchon",
+    "prog": "LFI"
+   },
+   {
+    "t": "Fabien Roussel",
+    "prog": "ROUSSEL"
+   },
+   {
+    "t": "Raphaël Glucksmann",
+    "prog": "GLUCKSMANN"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Nathalie Arthaud (Lutte ouvrière)",
+   "explication": "Le programme s'adresse aux « travailleurs » et veut leur faire contrôler l'économie. Exproprier les grands groupes en est le refrain.",
+   "source": {
+    "t": "Programme de Nathalie Arthaud",
+    "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf"
+   }
+  },
+  "mesures": [
+   "arthaud-315-3",
+   "arthaud-315-4",
+   "arthaud-314-2",
+   "arthaud-311-15",
+   "arthaud-311-2"
+  ],
+  "prog": "ARTHAUD"
+ },
+ {
+  "id": "mystere-30",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Dépénaliser le cannabis.",
+   "Lever les brevets sur les vaccins pour les pays les plus pauvres.",
+   "Supprimer la TVA et ne taxer que les riches et les profits.",
+   "Rendre publiques les comptabilités des entreprises et des fortunes privées.",
+   "Augmenter salaires et pensions, Smic à 2 200 €, et les indexer sur l'inflation."
+  ],
+  "choix": [
+   {
+    "t": "Jean-Luc Mélenchon",
+    "prog": "LFI"
+   },
+   {
+    "t": "Nathalie Arthaud",
+    "prog": "ARTHAUD"
+   },
+   {
+    "t": "Marine Tondelier",
+    "prog": "TONDELIER"
+   },
+   {
+    "t": "Raphaël Glucksmann",
+    "prog": "GLUCKSMANN"
+   }
+  ],
+  "bonne": 1,
+  "revele": {
+   "titre": "Nathalie Arthaud (Lutte ouvrière)",
+   "explication": "Lutte ouvrière écrit certaines revendications en MAJUSCULES, comme « L'AUGMENTATION des salaires ». Le contrôle des comptes par les travailleurs revient sans cesse.",
+   "critique": {
+    "qui": "Patrick Martin, président du Medef",
+    "camp": "Patronat",
+    "texte": "Face au coup de pouce de 2026, il estime que les branches vont devoir « négocier à l'aveugle » ; le patronat dit ne pas pouvoir supporter à la fois des hausses de salaires et moins d'allègements de cotisations.",
+    "media": "DH / AFP",
+    "url": "https://www.dhnet.be/dernieres-depeches/2026/11/09/sans-latitude-lecornu-tente-de-repondre-a-la-colere-sociale-KWCY3XBQXBFR3JX7E55UFVXLVQ/"
+   },
+   "source": {
+    "t": "Programme de Nathalie Arthaud",
+    "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf"
+   }
+  },
+  "mesures": [
+   "arthaud-315-2",
+   "arthaud-315-1",
+   "arthaud-311-12",
+   "arthaud-311-6",
+   "arthaud-311-5"
+  ],
+  "prog": "ARTHAUD"
+ },
+ {
+  "id": "mystere-31",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Renforcer la recherche et le diagnostic des maladies rares.",
+   "Revenir à la méthode syllabique pour apprendre à lire.",
+   "Un capital de 10 000 € pour chaque nouveau-né, bloqué jusqu'à sa retraite.",
+   "Revenir au septennat, avec un référendum révocatoire à mi-mandat.",
+   "Inscrire l'argent liquide dans la Constitution."
+  ],
+  "choix": [
+   {
+    "t": "Marine Le Pen",
+    "prog": "RN"
+   },
+   {
+    "t": "Éric Zemmour",
+    "prog": "ZEMMOUR"
+   },
+   {
+    "t": "Nicolas Dupont-Aignan",
+    "prog": "DUPONTAIGNAN"
+   },
+   {
+    "t": "David Lisnard",
+    "prog": "LISNARD"
+   }
+  ],
+  "bonne": 2,
+  "revele": {
+   "titre": "Nicolas Dupont-Aignan (Debout la France)",
+   "explication": "Plus de 550 mesures : c'est l'un des programmes les plus fournis. Défendre l'argent liquide jusque dans la Constitution en dit long sur ce souverainisme.",
+   "critique": {
+    "qui": "24matins (analyse de la proposition Midy, proche)",
+    "camp": "Presse",
+    "texte": "Même dans un fonds présenté comme sécurisé, les placements restent exposés aux fluctuations boursières ; une crise peut faire perdre une partie des sommes.",
+    "media": "24matins",
+    "url": "https://www.24matins.fr/gabriel-attal-envisage-un-capital-de-1000-euros-a-la-naissance-pour-financer-les-retraites-1398384"
+   },
+   "source": {
+    "t": "Programme de Nicolas Dupont-Aignan",
+    "url": "https://www.debout-la-france.fr/notre-projet/"
+   }
+  },
+  "mesures": [
+   "dupontaignan-347-6",
+   "dupontaignan-348-3",
+   "dupontaignan-344-4",
+   "dupontaignan-349-2",
+   "dupontaignan-349-4"
+  ],
+  "prog": "DUPONTAIGNAN"
+ },
+ {
+  "id": "mystere-32",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Protéger 30 % des eaux françaises en aires marines.",
+   "Baisser de 40 centimes le prix des carburants.",
+   "Uniforme obligatoire, vouvoiement et niveau de langage minimum à l'école.",
+   "La perpétuité réelle, et un référendum sur la peine de mort pour les meurtres d'enfants.",
+   "Payer la moitié du permis de conduire contre des travaux d'intérêt général, « comme à Yerres »."
+  ],
+  "choix": [
+   {
+    "t": "Marine Le Pen",
+    "prog": "RN"
+   },
+   {
+    "t": "Florian Philippot",
+    "prog": "PHILIPPOT"
+   },
+   {
+    "t": "Éric Zemmour",
+    "prog": "ZEMMOUR"
+   },
+   {
+    "t": "Nicolas Dupont-Aignan",
+    "prog": "DUPONTAIGNAN"
+   }
+  ],
+  "bonne": 3,
+  "revele": {
+   "titre": "Nicolas Dupont-Aignan (Debout la France)",
+   "explication": "Yerres, dans l'Essonne, sert de vitrine : le programme y renvoie plusieurs fois.",
+   "critique": {
+    "qui": "Réponse du gouvernement à une question écrite (juillet 2026)",
+    "camp": "Gouvernement",
+    "texte": "Une baisse de la TVA sur les carburants « coûterait plusieurs milliards d'euros » et profiterait surtout aux ménages aisés. Les CEE sont défendus comme un levier contre la dépendance aux énergies fossiles.",
+    "media": "Assemblée nationale",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE15193.pdf"
+   },
+   "reponse": {
+    "qui": "Gérault Verny, député UDR",
+    "texte": "Il estime que la hausse du prix du carburant s'explique « surtout par la hausse des taxes » et cite un surplus de TVA de 270 M€ en mars 2026.",
+    "media": "Assemblée nationale",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QG1436.pdf"
+   },
+   "source": {
+    "t": "Programme de Nicolas Dupont-Aignan",
+    "url": "https://www.debout-la-france.fr/notre-projet/"
+   }
+  },
+  "mesures": [
+   "dupontaignan-345-5",
+   "dupontaignan-344-2",
+   "dupontaignan-348-1",
+   "dupontaignan-346-4",
+   "dupontaignan-344-9"
+  ],
+  "prog": "DUPONTAIGNAN"
+ },
+ {
+  "id": "mystere-33",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Un grand plan national de protection de la faune et de la flore.",
+   "L'école doit rester un sanctuaire sans intelligence artificielle.",
+   "Garantir l'argent liquide et refuser l'euro numérique.",
+   "Sortir de l'OMS et dénoncer le traité mondial sur les pandémies.",
+   "La liberté vaccinale pour tous les citoyens et les soignants."
+  ],
+  "choix": [
+   {
+    "t": "Florian Philippot",
+    "prog": "PHILIPPOT"
+   },
+   {
+    "t": "François Asselineau",
+    "prog": "ASSELINEAU"
+   },
+   {
+    "t": "Marine Le Pen",
+    "prog": "RN"
+   },
+   {
+    "t": "Éric Zemmour",
+    "prog": "ZEMMOUR"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Florian Philippot (Les Patriotes)",
+   "explication": "Sortir de tout, de l'Union européenne à l'OMS, est le fil du programme. La liberté vaccinale en est l'un des marqueurs.",
+   "source": {
+    "t": "Programme de Florian Philippot",
+    "url": "https://les-patriotes.fr/projetpourlafrance/"
+   }
+  },
+  "mesures": [
+   "philippot-350-5",
+   "philippot-353-4",
+   "philippot-137-6",
+   "philippot-352-4",
+   "philippot-352-3"
+  ],
+  "prog": "PHILIPPOT"
+ },
+ {
+  "id": "mystere-34",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Rééquilibrer les budgets culturels au profit du patrimoine bâti menacé.",
+   "Proposer la départementalisation aux territoires d'outre-mer qui le souhaitent.",
+   "En finir avec les éoliennes, sur terre et en mer.",
+   "Quitter la Cour européenne des droits de l'homme.",
+   "Économiser 20 milliards d'euros par an grâce au Frexit."
+  ],
+  "choix": [
+   {
+    "t": "Marine Le Pen",
+    "prog": "RN"
+   },
+   {
+    "t": "Florian Philippot",
+    "prog": "PHILIPPOT"
+   },
+   {
+    "t": "Éric Zemmour",
+    "prog": "ZEMMOUR"
+   },
+   {
+    "t": "Bruno Retailleau",
+    "prog": "RETAILLEAU"
+   }
+  ],
+  "bonne": 1,
+  "revele": {
+   "titre": "Florian Philippot (Les Patriotes)",
+   "explication": "Le Frexit est la clé de voûte : il doit tout financer, de la retraite aux budgets publics.",
+   "critique": {
+    "qui": "Benjamin Haddad, membre du gouvernement chargé de l'Europe",
+    "camp": "Gouvernement",
+    "texte": "Il assimile même les propositions de rabais du RN à une sortie : « c'est un Frexit ». Il met en avant les retours, dont environ 9,5 Md€ par an de PAC.",
+    "media": "LCP",
+    "url": "https://lcp.fr/actualites/budget-2027-qu-est-ce-que-la-contribution-francaise-au-budget-de-l-union-europeenne-qui"
+   },
+   "reponse": {
+    "qui": "Florian Philippot",
+    "texte": "Il maintient que l'UE est irréformable et que seule une sortie permet de récupérer ces sommes.",
+    "media": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/europeennes-je-veux-detruire-lue-avant-quelle-nous-detruise-explique-florian-philippot-les-patriotes"
+   },
+   "source": {
+    "t": "Programme de Florian Philippot",
+    "url": "https://les-patriotes.fr/projetpourlafrance/"
+   }
+  },
+  "mesures": [
+   "philippot-355-6",
+   "philippot-355-4",
+   "philippot-350-3",
+   "philippot-354-4",
+   "philippot-137-4"
+  ],
+  "prog": "PHILIPPOT"
+ },
+ {
+  "id": "mystere-35",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Un « plan crèches » : 150 000 places en cinq ans.",
+   "Interdire les élevages industriels de type « ferme des 1 000 vaches ».",
+   "Augmenter le Smic brut de 24 % sur le quinquennat.",
+   "Supprimer le coût de l'appartenance à l'Union européenne : 12 milliards par an.",
+   "Le Frexit : sortir de l'UE, de l'euro et de l'OTAN en activant l'article 50."
+  ],
+  "choix": [
+   {
+    "t": "Marine Le Pen",
+    "prog": "RN"
+   },
+   {
+    "t": "Éric Zemmour",
+    "prog": "ZEMMOUR"
+   },
+   {
+    "t": "François Asselineau",
+    "prog": "ASSELINEAU"
+   },
+   {
+    "t": "Bruno Retailleau",
+    "prog": "RETAILLEAU"
+   }
+  ],
+  "bonne": 2,
+  "revele": {
+   "titre": "François Asselineau (UPR)",
+   "explication": "Le Frexit par l'article 50 est la clé de voûte du programme. La sortie de l'UE doit aussi financer le reste.",
+   "critique": {
+    "qui": "François Villeroy de Galhau, gouverneur de la Banque de France",
+    "camp": "Institution monétaire",
+    "texte": "Un retour au franc ferait remonter les taux d'intérêt de la France. Il chiffrait en 2017 la charge à environ 30 Md€ de plus par an, comme facture minimale.",
+    "media": "CNews",
+    "url": "https://www.cnews.fr/economie/2017-02-13/un-frexit-couterait-30-milliards-deuros-par-748827"
+   },
+   "source": {
+    "t": "Programme de François Asselineau",
+    "url": "https://upr.fr/notre-programme"
+   }
+  },
+  "mesures": [
+   "asselineau-318-6",
+   "asselineau-316-6",
+   "asselineau-144-1",
+   "asselineau-140-5",
+   "asselineau-141-1"
+  ],
+  "prog": "ASSELINEAU"
+ },
+ {
+  "id": "mystere-36",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Aucune TVA sur les aliments vendus en circuit court et sur le bio français.",
+   "Rouvrir 30 000 lits dans l'hôpital public.",
+   "Remplacer le Conseil constitutionnel par une Cour de juristes élus par les parlementaires.",
+   "Inscrire dans la Constitution que le siège de la France au Conseil de sécurité de l'ONU est incessible.",
+   "Rapprocher la France des BRICS, en demandant d'abord un siège d'observateur."
+  ],
+  "choix": [
+   {
+    "t": "Florian Philippot",
+    "prog": "PHILIPPOT"
+   },
+   {
+    "t": "Nicolas Dupont-Aignan",
+    "prog": "DUPONTAIGNAN"
+   },
+   {
+    "t": "Marine Le Pen",
+    "prog": "RN"
+   },
+   {
+    "t": "François Asselineau",
+    "prog": "ASSELINEAU"
+   }
+  ],
+  "bonne": 3,
+  "revele": {
+   "titre": "François Asselineau (UPR)",
+   "explication": "Quitter l'UE et l'OTAN, puis se tourner vers les BRICS : la diplomatie de ce programme change de boussole.",
+   "source": {
+    "t": "Programme de François Asselineau",
+    "url": "https://upr.fr/notre-programme"
+   }
+  },
+  "mesures": [
+   "asselineau-316-2",
+   "asselineau-318-1",
+   "asselineau-320-4",
+   "asselineau-140-4",
+   "asselineau-140-3"
+  ],
+  "prog": "ASSELINEAU"
+ },
+ {
+  "id": "mystere-37",
+  "manche": "mystere",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Avortement, PMA et transitions libres et gratuits.",
+   "Un revenu étudiant au niveau du Smic, payé par le patronat.",
+   "La semaine de 28 heures sans baisse de salaire.",
+   "L'élection directe des juges.",
+   "Smic à 2 000 € net et 500 € de plus sur tous les salaires."
+  ],
+  "choix": [
+   {
+    "t": "Anasse Kazib",
+    "prog": "KAZIB"
+   },
+   {
+    "t": "Nathalie Arthaud",
+    "prog": "ARTHAUD"
+   },
+   {
+    "t": "Jean-Luc Mélenchon",
+    "prog": "LFI"
+   },
+   {
+    "t": "Fabien Roussel",
+    "prog": "ROUSSEL"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Anasse Kazib (Révolution permanente)",
+   "explication": "Révolution permanente place ses chiffres un cran au-dessus des autres : 28 heures, 2 000 € net, 500 € de plus pour tous.",
+   "critique": {
+    "qui": "Institut Montaigne",
+    "camp": "Think tank libéral",
+    "texte": "Pour un Smic à 1 600 € net, il estimait entre 230 000 et 380 000 emplois perdus, surtout chez les jeunes et les précaires. Il signalait aussi un risque pour la rentabilité des TPE et PME et un effet inflationniste. Une hausse à 2 000 € serait plus forte.",
+    "media": "Institut Montaigne",
+    "url": "https://www.institutmontaigne.org/legislatives-2024/nouveau-front-populaire/augmenter-le-smic-a-1600-e-net"
+   },
+   "reponse": {
+    "qui": "CGT",
+    "texte": "Elle répond que la hausse des salaires est bonne pour l'économie car elle stimule la demande, donc l'emploi.",
+    "media": "CGT (mémo économique, 2022)",
+    "url": "https://analyses-propositions.cgt.fr/sites/analyses-propositions.cgt.fr/files/2022-08/Me%CC%81mo%20e%CC%81co_%20Salaires%20-%20L%27urgence%20des%20revalorisations%20et%20de%20l%27indexation.pdf"
+   },
+   "source": {
+    "t": "Programme de Anasse Kazib",
+    "url": "https://anasse2027.fr/programme"
+   }
+  },
+  "mesures": [
+   "kazib-382-1",
+   "kazib-149-7",
+   "kazib-149-6",
+   "kazib-384-3",
+   "kazib-149-1"
+  ],
+  "prog": "KAZIB"
+ },
+ {
+  "id": "mystere-38",
+  "manche": "mystere",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Interdire le travail de nuit et du dimanche dans les secteurs non essentiels.",
+   "Dissoudre les corps spéciaux de police.",
+   "Exproprier les banques, prêts à taux zéro et fin des agios.",
+   "Une assemblée unique qui concentre les pouvoirs législatif et exécutif.",
+   "En finir avec la 5e République, le Sénat et la figure du président."
+  ],
+  "choix": [
+   {
+    "t": "Nathalie Arthaud",
+    "prog": "ARTHAUD"
+   },
+   {
+    "t": "Anasse Kazib",
+    "prog": "KAZIB"
+   },
+   {
+    "t": "Jean-Luc Mélenchon",
+    "prog": "LFI"
+   },
+   {
+    "t": "Selma Labib",
+    "prog": "LABIB"
+   }
+  ],
+  "bonne": 1,
+  "revele": {
+   "titre": "Anasse Kazib (Révolution permanente)",
+   "explication": "Supprimer la fonction présidentielle en se présentant à la présidentielle : le paradoxe est assumé.",
+   "critique": {
+    "qui": "David Cobham, économiste (1984)",
+    "camp": "Économiste universitaire",
+    "texte": "À propos des nationalisations bancaires de 1982, il concluait que la décision relevait davantage de raisons électorales que d'un raisonnement économique.",
+    "media": "Journal of Public Policy",
+    "url": "https://www.cambridge.org/core/journals/journal-of-public-policy/article/abs/nationalisation-of-the-banks-in-mitterands-france-rationalisations-and-reasons/4145B318D64A8BBE2789A347E5C469B3"
+   },
+   "source": {
+    "t": "Programme de Anasse Kazib",
+    "url": "https://anasse2027.fr/programme"
+   }
+  },
+  "mesures": [
+   "kazib-149-18",
+   "kazib-380-4",
+   "kazib-149-4",
+   "kazib-384-2",
+   "kazib-384-1"
+  ],
+  "prog": "KAZIB"
+ },
+ {
+  "id": "mystere-39",
+  "manche": "mystere",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Arrêter le fichage et les technologies de surveillance comme les drones.",
+   "Annuler la dette pour mettre fin à la rente des financiers.",
+   "Supprimer la TVA et les taxes sur les carburants.",
+   "Contrôler les marges de Total, Carrefour, Leclerc et de la grande distribution.",
+   "Augmenter tous les salaires et pensions de 400 € par mois."
+  ],
+  "choix": [
+   {
+    "t": "Nathalie Arthaud",
+    "prog": "ARTHAUD"
+   },
+   {
+    "t": "Anasse Kazib",
+    "prog": "KAZIB"
+   },
+   {
+    "t": "Selma Labib",
+    "prog": "LABIB"
+   },
+   {
+    "t": "Jean-Luc Mélenchon",
+    "prog": "LFI"
+   }
+  ],
+  "bonne": 2,
+  "revele": {
+   "titre": "Selma Labib (NPA-Révolutionnaires)",
+   "explication": "Le NPA-Révolutionnaires présente un programme court et anticapitaliste. Les 400 € de plus pour tous en sont la revendication phare.",
+   "critique": {
+    "qui": "Bertrand Martineau, économiste cité par Europe 1",
+    "camp": "Patronat / petites entreprises",
+    "texte": "À propos de la hausse du Smic en général, il explique que les salariés au Smic sont concentrés dans les très petites entreprises et les PME. Ce sont elles qui absorberaient le surcoût, alors que leur rentabilité baisse et que les faillites sont à un niveau historiquement élevé. Une hausse de 400 € pour tous toucherait ces entreprises encore plus fort.",
+    "media": "Europe 1",
+    "url": "https://www.europe1.fr/economie/hausse-du-smic-les-petites-entreprises-en-premiere-ligne-face-a-laugmentation-du-salaire-minimum-1220558"
+   },
+   "reponse": {
+    "qui": "Selma Labib (NPA-R)",
+    "texte": "Elle reconnaît que la mesure coûtera cher au patronat et juge que c'est justice. Pour elle, les profits doivent financer les salaires, et le brut et le super-brut doivent monter en conséquence.",
+    "media": "NPA-Révolutionnaires (source primaire)",
+    "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026"
+   },
+   "source": {
+    "t": "Programme de Selma Labib",
+    "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026"
+   }
+  },
+  "mesures": [
+   "labib-386-3",
+   "labib-385-7",
+   "labib-385-6",
+   "labib-385-4",
+   "labib-164-1"
+  ],
+  "prog": "LABIB"
+ },
+ {
+  "id": "mystere-40",
+  "manche": "mystere",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Contrôler les capitaux pour en finir avec l'évasion fiscale.",
+   "Supprimer les allègements de cotisations et les niches fiscales des entreprises.",
+   "Pas un seul revenu sous les 2 000 € net.",
+   "S'opposer à Frontex et défendre l'ouverture des frontières.",
+   "Socialiser les grandes entreprises, sans indemnité ni rachat."
+  ],
+  "choix": [
+   {
+    "t": "Jean-Luc Mélenchon",
+    "prog": "LFI"
+   },
+   {
+    "t": "Fabien Roussel",
+    "prog": "ROUSSEL"
+   },
+   {
+    "t": "Raphaël Glucksmann",
+    "prog": "GLUCKSMANN"
+   },
+   {
+    "t": "Selma Labib",
+    "prog": "LABIB"
+   }
+  ],
+  "bonne": 3,
+  "revele": {
+   "titre": "Selma Labib (NPA-Révolutionnaires)",
+   "explication": "L'un des trois programmes d'extrême gauche, avec Lutte ouvrière et Révolution permanente. Celui-ci défend aussi l'ouverture des frontières.",
+   "critique": {
+    "qui": "Institut Montaigne",
+    "camp": "Think tank libéral",
+    "texte": "Sur une hausse bien plus faible (Smic à 1 600 € net du NFP en 2024), l'institut estimait qu'elle « pourrait causer des pertes d'emploi entre 230 000 et 380 000 ».",
+    "media": "Institut Montaigne",
+    "url": "https://www.institutmontaigne.org/legislatives-2024/nouveau-front-populaire/augmenter-le-smic-a-1600-e-net"
+   },
+   "reponse": {
+    "qui": "NPA-Révolutionnaires",
+    "texte": "Le parti estime que les richesses existent mais sont captées par le patronat et les plus riches, et que ce sont leurs profits et les aides publiques qu'ils reçoivent qui doivent financer les hausses.",
+    "media": "Speak Out Socialists (site militant soutenant la candidature)",
+    "url": "https://speakoutsocialists.org/?p=31844"
+   },
+   "source": {
+    "t": "Programme de Selma Labib",
+    "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026"
+   }
+  },
+  "mesures": [
+   "labib-385-10",
+   "labib-385-9",
+   "labib-385-2",
+   "labib-386-1",
+   "labib-385-5"
+  ],
+  "prog": "LABIB"
+ },
+ {
+  "id": "mystere-41",
+  "manche": "mystere",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Doubler le nombre d'agents des douanes.",
+   "Rembourser intégralement les soins dentaires.",
+   "Un Smic « déconcentré », avec un plancher national relevé à 1 500 € net.",
+   "Confier la police nationale aux communes, sauf police judiciaire et maintien de l'ordre.",
+   "Supprimer le poste de Premier ministre."
+  ],
+  "choix": [
+   {
+    "t": "Juan Branco",
+    "prog": "BRANCO"
+   },
+   {
+    "t": "Jean-Luc Mélenchon",
+    "prog": "LFI"
+   },
+   {
+    "t": "François Asselineau",
+    "prog": "ASSELINEAU"
+   },
+   {
+    "t": "Florian Philippot",
+    "prog": "PHILIPPOT"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Juan Branco (Les Ruches)",
+   "explication": "Un programme qui veut tout refaire, des institutions à la police, en passant par le Smic.",
+   "source": {
+    "t": "Programme de Juan Branco",
+    "url": "https://ruches.org/le-projet"
+   }
+  },
+  "mesures": [
+   "branco-339-4",
+   "branco-341-6",
+   "branco-337-5",
+   "branco-339-1",
+   "branco-343-4"
+  ],
+  "prog": "BRANCO"
+ },
+ {
+  "id": "mystere-42",
+  "manche": "mystere",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Pouvoir produire un million de drones par an.",
+   "Élire le gouverneur de la Banque de France.",
+   "Une Union des pays francophones, sur le modèle du Commonwealth.",
+   "Supprimer les mutuelles et complémentaires santé, absorbées par la Sécu.",
+   "Des mandats révocables, et même impératifs, à toutes les échelles."
+  ],
+  "choix": [
+   {
+    "t": "François Asselineau",
+    "prog": "ASSELINEAU"
+   },
+   {
+    "t": "Juan Branco",
+    "prog": "BRANCO"
+   },
+   {
+    "t": "Florian Philippot",
+    "prog": "PHILIPPOT"
+   },
+   {
+    "t": "Anasse Kazib",
+    "prog": "KAZIB"
+   }
+  ],
+  "bonne": 1,
+  "revele": {
+   "titre": "Juan Branco (Les Ruches)",
+   "explication": "Près de 300 mesures pour une démocratie directe radicale : RIC en toutes matières, mandats révocables, ministres révocables par référendum.",
+   "critique": {
+    "qui": "iFRAP",
+    "camp": "Think tank libéral",
+    "texte": "Il rappelle que l'article 123 du TFUE « interdit formellement le financement monétaire des déficits publics ». Selon lui, un financement par la banque centrale encouragerait des déficits élevés et risquerait de « nourrir l'inflation ».",
+    "media": "iFRAP",
+    "url": "https://www.ifrap.org/budget-et-fiscalite/annuler-la-dette-pourquoi-cest-impossible-et-dangereux"
+   },
+   "reponse": {
+    "qui": "Les Ruches",
+    "texte": "Le programme prévoit un contrôle des changes et des capitaux pour éviter la fuite des capitaux, et des dispositifs de conversion des actifs des épargnants.",
+    "media": "Programme des Ruches",
+    "url": "https://ruches.org/le-projet"
+   },
+   "source": {
+    "t": "Programme de Juan Branco",
+    "url": "https://ruches.org/le-projet"
+   }
+  },
+  "mesures": [
+   "branco-340-5",
+   "branco-337-1",
+   "branco-340-3",
+   "branco-341-3",
+   "branco-343-2"
+  ],
+  "prog": "BRANCO"
+ },
+ {
+  "id": "mystere-43",
+  "manche": "mystere",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Aucun parent ne doit pouvoir contester la décision d'un professeur.",
+   "Des centres éducatifs fermés qui fonctionnent vraiment, pour les jeunes qui dérivent.",
+   "Fermer les bacs pro du tertiaire qui ne mènent à aucun emploi.",
+   "Augmenter les profs de 20 à 30 %, en comptant plus que leurs heures de cours.",
+   "Renationaliser EDF et dire non à la privatisation des barrages."
+  ],
+  "choix": [
+   {
+    "t": "Éric Zemmour",
+    "prog": "ZEMMOUR"
+   },
+   {
+    "t": "Fabien Roussel",
+    "prog": "ROUSSEL"
+   },
+   {
+    "t": "Natacha Polony",
+    "prog": "POLONY"
+   },
+   {
+    "t": "Xavier Bertrand",
+    "prog": "BERTRAND"
+   }
+  ],
+  "bonne": 2,
+  "revele": {
+   "titre": "Natacha Polony (Nous sommes la France)",
+   "explication": "Un souverainisme qui défend l'État stratège, EDF publique et l'autorité des professeurs.",
+   "critique": {
+    "qui": "iFRAP (think tank)",
+    "camp": "Libéraux",
+    "texte": "En 2022, l'iFRAP jugeait que « la prise en main totale par l'Etat » d'EDF ne réglerait aucun de ses dysfonctionnements, et pointait l'absence de contre-pouvoirs au conseil d'administration.",
+    "media": "iFRAP",
+    "url": "https://www.ifrap.org/agriculture-et-energie/edf-vers-le-blackout"
+   },
+   "reponse": {
+    "qui": "Natacha Polony",
+    "texte": "Elle juge que la France doit dire « non » à la privatisation des barrages et produire sans rémunérer des intermédiaires.",
+    "media": "Site de campagne de Natacha Polony",
+    "url": "https://natachapolony2027.fr/natacha-polony/ma-vision"
+   },
+   "source": {
+    "t": "Programme de Natacha Polony",
+    "url": "https://natachapolony2027.fr/natacha-polony/ma-vision"
+   }
+  },
+  "mesures": [
+   "polony-408-4",
+   "polony-406-1",
+   "polony-408-1",
+   "polony-160-1",
+   "polony-405-1"
+  ],
+  "prog": "POLONY"
+ },
+ {
+  "id": "mystere-44",
+  "manche": "mystere",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Consulter régulièrement le peuple par référendum.",
+   "Punir ceux qui enfreignent les règles et, s'ils ne sont pas Français, les inviter à partir.",
+   "Ne pas revenir sur les normes environnementales, mais les imposer à tous.",
+   "Une taxe flottante sur l'essence : quand les prix montent, les taxes baissent.",
+   "Maîtriser notre alimentation : la commande publique doit acheter à nos agriculteurs."
+  ],
+  "choix": [
+   {
+    "t": "David Lisnard",
+    "prog": "LISNARD"
+   },
+   {
+    "t": "François Asselineau",
+    "prog": "ASSELINEAU"
+   },
+   {
+    "t": "Xavier Bertrand",
+    "prog": "BERTRAND"
+   },
+   {
+    "t": "Natacha Polony",
+    "prog": "POLONY"
+   }
+  ],
+  "bonne": 3,
+  "revele": {
+   "titre": "Natacha Polony (Nous sommes la France)",
+   "explication": "Souveraineté alimentaire, énergie, État stratège : un souverainisme de gauche et de droite à la fois.",
+   "critique": {
+    "qui": "Weka (presse spécialisée)",
+    "camp": "Juristes de la commande publique",
+    "texte": "Le droit européen interdit le critère du localisme géographique ; une exclusion totale de certains produits importés risquerait de lui contrevenir.",
+    "media": "Weka",
+    "url": "https://www.weka.fr/actualite/commande-publique/article/la-commande-publique-doit-etre-au-service-de-la-souverainete-agricole-francaise-210545/"
+   },
+   "reponse": {
+    "qui": "Natacha Polony",
+    "texte": "Elle assume d'engager un « rapport de force » avec l'Union européenne sur ce point, qu'elle juge non négociable.",
+    "media": "Pleinchamp",
+    "url": "https://www.pleinchamp.com/actualite/natacha-polony-candidate-a-l-elysee-avec-l-agriculture-comme-champ-de-bataille"
+   },
+   "source": {
+    "t": "Programme de Natacha Polony",
+    "url": "https://natachapolony2027.fr/natacha-polony/ma-vision"
+   }
+  },
+  "mesures": [
+   "polony-408-8",
+   "polony-408-5",
+   "polony-405-2",
+   "polony-158-2",
+   "polony-158-1"
+  ],
+  "prog": "POLONY"
+ },
+ {
+  "id": "mystere-45",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Obliger les fournisseurs d'IA à offrir à tous une allocation universelle de « tokens ».",
+   "Un revenu garanti de 1 000 € par mois pour les artistes.",
+   "Le droit de vote à 16 ans.",
+   "Un conseil de sécurité européen avec l'Allemagne, l'Espagne, l'Italie et la Pologne.",
+   "Dès 2027, une conférence pour mettre en œuvre la paix en Palestine."
+  ],
+  "choix": [
+   {
+    "t": "Dominique de Villepin",
+    "prog": "VILLEPIN"
+   },
+   {
+    "t": "Édouard Philippe",
+    "prog": "PHILIPPE"
+   },
+   {
+    "t": "Olivier Becht",
+    "prog": "BECHT"
+   },
+   {
+    "t": "Gabriel Attal",
+    "prog": "ATTAL"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Dominique de Villepin (La France humaniste)",
+   "explication": "Un programme très tourné vers le monde : conseil de sécurité européen, traités à l'ONU, paix en Palestine. L'IA y prend aussi une place inattendue.",
+   "source": {
+    "t": "Programme de Dominique de Villepin",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html"
+   }
+  },
+  "mesures": [
+   "villepin-208-2",
+   "villepin-283-1",
+   "villepin-222-2",
+   "villepin-227-1",
+   "villepin-232-1"
+  ],
+  "prog": "VILLEPIN"
+ },
+ {
+  "id": "mystere-46",
+  "manche": "mystere",
+  "niveau": 2,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Soumettre à la CSG la consommation de « tokens » d'IA des entreprises.",
+   "Nationaliser les autoroutes à la fin des concessions.",
+   "Un « Fonds France » qui réunit 1 200 à 1 600 milliards d'actifs publics.",
+   "Soumettre aux Nations unies un traité universel de sécurité de l'IA.",
+   "Rétablir l'ENA."
+  ],
+  "choix": [
+   {
+    "t": "Gabriel Attal",
+    "prog": "ATTAL"
+   },
+   {
+    "t": "Dominique de Villepin",
+    "prog": "VILLEPIN"
+   },
+   {
+    "t": "Xavier Bertrand",
+    "prog": "BERTRAND"
+   },
+   {
+    "t": "Olivier Becht",
+    "prog": "BECHT"
+   }
+  ],
+  "bonne": 1,
+  "revele": {
+   "titre": "Dominique de Villepin (La France humaniste)",
+   "explication": "Tokens d'IA, Fonds France, retour de l'ENA : ce programme d'un ancien Premier ministre veut réarmer l'État.",
+   "source": {
+    "t": "Programme de Dominique de Villepin",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html"
+   }
+  },
+  "mesures": [
+   "villepin-258-4",
+   "villepin-278-1",
+   "villepin-267-1",
+   "villepin-231-1",
+   "villepin-215-1"
+  ],
+  "prog": "VILLEPIN"
+ },
+ {
+  "id": "mystere-47",
+  "manche": "mystere",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Une « heure du territoire » au collège et au lycée.",
+   "Un prix minimum de 0,50 € pour 10 grammes d'alcool pur.",
+   "Rendre 80 % de la taxe carbone aux ménages, en « revenu carbone » mensuel.",
+   "Un Sénat tiré au sort parmi les élus locaux.",
+   "Remplacer les départements par 350 « pays de France »."
+  ],
+  "choix": [
+   {
+    "t": "Marine Tondelier",
+    "prog": "TONDELIER"
+   },
+   {
+    "t": "Delphine Batho",
+    "prog": "BATHO"
+   },
+   {
+    "t": "Antoine Mikolajczak",
+    "prog": "MIKOLAJCZAK"
+   },
+   {
+    "t": "Olivier Becht",
+    "prog": "BECHT"
+   }
+  ],
+  "bonne": 2,
+  "revele": {
+   "titre": "Antoine Mikolajczak (Équinoxe)",
+   "explication": "Équinoxe veut redessiner la carte de France : 350 « pays » à la place des départements, et un Sénat tiré au sort.",
+   "source": {
+    "t": "Programme de Antoine Mikolajczak",
+    "url": "https://parti-equinoxe.fr/programme-2027/"
+   }
+  },
+  "mesures": [
+   "mikolajczak-389-8",
+   "mikolajczak-389-5",
+   "mikolajczak-388-6",
+   "mikolajczak-389-15",
+   "mikolajczak-389-16"
+  ],
+  "prog": "MIKOLAJCZAK"
+ },
+ {
+  "id": "mystere-48",
+  "manche": "mystere",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Autorisation parentale pour les « compagnons IA » avant 16 ans.",
+   "Une « taxe Territoire » unique à la place des taxes d'habitation et foncière.",
+   "Remplacer « L'abus d'alcool est dangereux » par « L'alcool est dangereux pour la santé ».",
+   "Des sièges de députés tirés au sort, en proportion des votes blancs.",
+   "Une Chambre citoyenne pour l'écologie, avec un droit de veto sur les lois."
+  ],
+  "choix": [
+   {
+    "t": "Marine Tondelier",
+    "prog": "TONDELIER"
+   },
+   {
+    "t": "Olivier Becht",
+    "prog": "BECHT"
+   },
+   {
+    "t": "Dominique de Villepin",
+    "prog": "VILLEPIN"
+   },
+   {
+    "t": "Antoine Mikolajczak",
+    "prog": "MIKOLAJCZAK"
+   }
+  ],
+  "bonne": 3,
+  "revele": {
+   "titre": "Antoine Mikolajczak (Équinoxe)",
+   "explication": "Tirage au sort, Chambre citoyenne, vote blanc qui compte : ce programme fait confiance au hasard pour soigner la démocratie.",
+   "source": {
+    "t": "Programme de Antoine Mikolajczak",
+    "url": "https://parti-equinoxe.fr/programme-2027/"
+   }
+  },
+  "mesures": [
+   "mikolajczak-390-18",
+   "mikolajczak-389-17",
+   "mikolajczak-390-5",
+   "mikolajczak-392-4",
+   "mikolajczak-388-2"
+  ],
+  "prog": "MIKOLAJCZAK"
+ },
+ {
+  "id": "mystere-49",
+  "manche": "mystere",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Des ports mieux surveillés.",
+   "Supprimer la TVA payée par les communes sur leurs achats éligibles.",
+   "Un parquet national de probité publique.",
+   "Réserver l'avion gouvernemental aux urgences et aux contraintes majeures.",
+   "Remettre la haute trahison parmi les sanctions possibles pour ceux qui représentent la France."
+  ],
+  "choix": [
+   {
+    "t": "Emmanuel Dubuisson",
+    "prog": "DUBUISSON"
+   },
+   {
+    "t": "Olivier Becht",
+    "prog": "BECHT"
+   },
+   {
+    "t": "Teddy Riner",
+    "prog": "RINER"
+   },
+   {
+    "t": "Natacha Polony",
+    "prog": "POLONY"
+   }
+  ],
+  "bonne": 0,
+  "revele": {
+   "titre": "Emmanuel Dubuisson (Les Gaulois)",
+   "explication": "Le candidat des Gaulois promet une campagne « sobre » et une probité sans faille. Son programme parle de principes plus que de chiffres.",
+   "source": {
+    "t": "Programme de Emmanuel Dubuisson",
+    "url": "https://dubuisson2027.fr/projet"
+   }
+  },
+  "mesures": [
+   "dubuisson-402-2",
+   "dubuisson-400-6",
+   "dubuisson-403-6",
+   "dubuisson-400-8",
+   "dubuisson-403-7"
+  ],
+  "prog": "DUBUISSON"
+ },
+ {
+  "id": "mystere-50",
+  "manche": "mystere",
+  "niveau": 3,
+  "enfants": false,
+  "q": "Quel programme se cache derrière ces indices ?",
+  "texte": "",
+  "contexte": "",
+  "indices": [
+   "Une meilleure protection des témoins.",
+   "Hausser nettement le salaire net, avec une participation étendue à tous les salariés.",
+   "Votre demande, une réponse : une information saisie une fois, un responsable, un calendrier.",
+   "Voyager en ligne commerciale plutôt qu'en avion officiel quand c'est possible.",
+   "Faire signer à toute son équipe un engagement contractuel d'éthique et de probité."
+  ],
+  "choix": [
+   {
+    "t": "Antoine Mikolajczak",
+    "prog": "MIKOLAJCZAK"
+   },
+   {
+    "t": "Emmanuel Dubuisson",
+    "prog": "DUBUISSON"
+   },
+   {
+    "t": "Francis Lalanne",
+    "prog": "LALANNE"
+   },
+   {
+    "t": "Olivier Becht",
+    "prog": "BECHT"
+   }
+  ],
+  "bonne": 1,
+  "revele": {
+   "titre": "Emmanuel Dubuisson (Les Gaulois)",
+   "explication": "Un programme qui parle beaucoup de méthode et d'exemplarité, jusqu'aux déplacements du président.",
+   "source": {
+    "t": "Programme de Emmanuel Dubuisson",
+    "url": "https://dubuisson2027.fr/projet"
+   }
+  },
+  "mesures": [
+   "dubuisson-402-3",
+   "dubuisson-400-1",
+   "dubuisson-404-1",
+   "dubuisson-400-16",
+   "dubuisson-404-2"
+  ],
+  "prog": "DUBUISSON"
+ }
+]
