@@ -223,7 +223,12 @@
      "url": "https://www.timefrance.fr/politique/tondelier-prete-a-soutenir-melenchon-les-compromis-de-laccord-entre-lfi-et-les-ecologistes/"
     }
    ],
-   "complet": true
+   "complet": true,
+   "retrait": {
+    "date": "2026-12-13",
+    "texte": "Ne se présente plus : le 13 décembre 2026, 67 % des militants des Écologistes ont approuvé l'accord de coalition avec La France insoumise, qui soutient Jean-Luc Mélenchon. « Je quitte la course à l'Elysée, mais sûrement pas le débat présidentiel. »",
+    "url": "https://www.brut.media/fr/articles/presidentielle-2027-les-ecologistes-rallient-officiellement-jean-luc-melenchon"
+   }
   },
   "CAZENEUVE": {
    "nom": "La Convention",
@@ -3076,6 +3081,14 @@
    "intro": "",
    "url": "https://natachapolony2027.fr/natacha-polony/ma-vision",
    "prog": "POLONY"
+  },
+  {
+   "partie": "Positions de campagne",
+   "chapitre": "Retraites",
+   "section": "Retraites",
+   "intro": "",
+   "url": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
+   "prog": "ZEMMOUR"
   }
  ],
  "mesures": [
@@ -31777,6 +31790,15 @@
    "sous": [],
    "page": null,
    "src": "https://www.horizonactu.fr/actualite-50779-presidentielle-2027-a-avion-fabien-roussel-veut-relancer-sa-campagne-en-promettant-un-nouvel-espoir-pour-la-gauche"
+  },
+  {
+   "id": "zemmour-ret-1",
+   "s": 311,
+   "cle": true,
+   "t": "Porter l'âge de départ à 64 puis 65 ans, puis l'indexer sur l'espérance de vie, et passer progressivement à la capitalisation, les personnes nées avant 1980 restant dans la répartition (LCP, 20 décembre 2026)",
+   "sous": [],
+   "page": null,
+   "src": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les"
   }
  ]
 }

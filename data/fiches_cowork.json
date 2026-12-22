@@ -57,7 +57,8 @@
    "Aujourd'hui, l'âge légal monte progressivement vers 64 ans depuis la réforme de 2023.",
    "LFI veut d'abord abroger la réforme de 2023, puis revenir pas à pas à 60 ans à taux plein après 40 annuités.",
    "L'Institut Montaigne estimait en 2024 le paquet retraites du Nouveau Front populaire (60 ans, minimum de pension au Smic, années de RSA comptées) à environ 58 Md€ par an en 2027, avec une fourchette de 49 à 67 Md€.",
-   "Dans ce chiffrage, le retour sur la réforme de 2010 (62 ans) pèse 27 Md€ et l'abrogation de celle de 2023 pèse 8,2 Md€."
+   "Dans ce chiffrage, le retour sur la réforme de 2010 (62 ans) pèse 27 Md€ et l'abrogation de celle de 2023 pèse 8,2 Md€.",
+   "Depuis le 1er septembre 2026, la hausse de l'âge prévue en 2023 est suspendue jusqu'en 2028 : l'âge légal va de 62 ans et 9 mois à 64 ans selon l'année de naissance (LFSS 2026, Service-public.fr)."
   ],
   "eco": {
    "chiffre": "≈ 58 Md€ / an",
@@ -120,6 +121,12 @@
     "texte": "L'Institut Montaigne ne voit « pas de difficulté a priori » sur la constitutionnalité d'une telle loi.",
     "media": "Institut Montaigne",
     "url": "https://www.institutmontaigne.org/legislatives-2024/nouveau-front-populaire/abroger-la-reforme-des-retraites-restaurer-la-retraite-a-60-ans-en-prenant-en-compte-le-rsa-en-portant-le-minimum-contributif-au-smic/"
+   },
+   {
+    "qui": "Jean-Luc Mélenchon",
+    "texte": "Interrogé sur une contribution des retraités, il se dit « d'accord pour payer davantage si les petites retraites ne sont pas taxées ».",
+    "media": "LCP, 20 déc. 2026",
+    "url": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les"
    }
   ],
   "tensions": [
@@ -128,7 +135,7 @@
    "Le RN promet aussi un retour vers 60-62 ans : le débat porte surtout sur l'ampleur et le financement."
   ],
   "monde": [],
-  "maj": "13 nov. 2026",
+  "maj": "22 déc. 2026",
   "genere": "cowork"
  },
  "reunir-une-assemblee-constituante-pour-passer-a-la-6e-republique-1": {
@@ -12928,7 +12935,8 @@
    "La réforme de 2023 relève l'âge légal vers 64 ans ; elle a été suspendue jusqu'à la présidentielle, avec un âge figé à 62 ans et 9 mois.",
    "La retraite à 60 ans avait été instaurée en 1981, puis l'âge a été relevé à 62 ans en 2010.",
    "En 2022, Roussel proposait aussi une pension égale à 75 % du revenu net des 10 meilleures années et un minimum de 1 200 € net.",
-   "Même avec la réforme de 2023, le COR projette un déficit des retraites d'environ 15 Md€ en 2035."
+   "Même avec la réforme de 2023, le COR projette un déficit des retraites d'environ 15 Md€ en 2035.",
+   "Depuis le 1er septembre 2026, la hausse de l'âge prévue en 2023 est suspendue jusqu'en 2028 : l'âge légal va de 62 ans et 9 mois à 64 ans selon l'année de naissance (LFSS 2026, Service-public.fr)."
   ],
   "eco": {
    "chiffre": "≈ 55 à 88 Md€ / an (estimations)",
@@ -19802,6 +19810,11 @@
      "texte": "Il s'est de nouveau engagé en septembre 2026 à abroger la réforme de 2023 et veut « davantage tenir compte de la pénibilité du travail ».",
      "media": "LCP",
      "url": "https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751"
+    },
+    {
+     "texte": "Il défend le retour à un âge légal de 62 ans ; les retraités les plus aisés « devront contribuer à la solidarité nationale ».",
+     "media": "LCP, 20 déc. 2026",
+     "url": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les"
     }
    ],
    "accompagnement": [
@@ -19826,7 +19839,8 @@
   "concret": [
    "La réforme de 2023 recule progressivement l'âge légal de départ de 62 à 64 ans.",
    "Le programme ne fixe pas l'âge légal qui s'appliquerait après l'abrogation : Glucksmann a évité de donner un chiffre.",
-   "En 2024, une proposition d'abrogation de LFI a été adoptée en commission à l'Assemblée avec le soutien du RN."
+   "En 2024, une proposition d'abrogation de LFI a été adoptée en commission à l'Assemblée avec le soutien du RN.",
+   "Depuis le 1er septembre 2026, la hausse de l'âge prévue en 2023 est suspendue jusqu'en 2028 : l'âge légal va de 62 ans et 9 mois à 64 ans selon l'année de naissance (LFSS 2026, Service-public.fr)."
   ],
   "eco": {
    "chiffre": "≈ 10 Md€ / an de déficit en plus en 2035",
@@ -19905,7 +19919,7 @@
    "Le financement par davantage de cotisants (seniors, immigration de travail) n'est pas chiffré."
   ],
   "monde": [],
-  "maj": "26 nov. 2026"
+  "maj": "22 déc. 2026"
  },
  "glucksmann-290-5": {
   "statut": "documente",
@@ -33607,6 +33621,11 @@
      "texte": "Hausse de 20 % des rémunérations des enseignants en cinq ans, liée à plus d'autonomie, de présence et d'évaluation.",
      "media": "Votons 2027 (synthèse du programme)",
      "url": "https://votons-2027.fr/candidats/lisnard/programme"
+    },
+    {
+     "texte": "Sur France 2, il précise que le crédit serait « plus important pour des enfants de milieux pauvres » et vise la carte scolaire « en milieu urbain ».",
+     "media": "La Gazette France, 10 déc. 2026",
+     "url": "https://www.lagazettefrance.fr/article/secu-ouverte-au-prive-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-precise-son-programme"
     }
    ],
    "accompagnement": []
@@ -33648,6 +33667,13 @@
     "texte": "Elle constate un « fort recul » de la mixité sociale dans le privé sous contrat.",
     "media": "Fondation Jean-Jaurès",
     "url": "https://www.jean-jaures.org/publication/mixite-sociale-a-lecole-quarante-ans-de-debat-empeche/"
+   },
+   {
+    "camp": "Syndicats",
+    "qui": "Sophie Vénétitay, secrétaire générale du SNES-FSU",
+    "texte": "« Une privatisation de l'école, un big bang du système éducatif » : les familles qui ont plus de moyens choisiraient les écoles les plus demandées.",
+    "media": "Basta!, 15 déc. 2026",
+    "url": "https://basta.media/David-Lisnard-cinq-mesures-pour-mettre-a-terre-fonction-publique-Secu-Ecole-droit-du-travail"
    }
   ],
   "reponses": [],
@@ -33657,7 +33683,7 @@
    "Le coût du chèque éducation n'est pas chiffré."
   ],
   "monde": [],
-  "maj": "13 nov. 2026",
+  "maj": "22 déc. 2026",
   "genere": "cowork"
  },
  "kazib-149-10": {

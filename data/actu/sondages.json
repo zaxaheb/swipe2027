@@ -2,6 +2,137 @@
  "_note": "Sondages d'intentions de vote au 1er tour. Un sondage n'est pas une prévision : chaque institut teste une hypothèse (liste de candidats) à une date donnée. « complet » = tous les scores publiés ; sinon seuls les premiers sont repris. Mettre à jour à la main, en gardant le lien vers la source.",
  "sondages": [
   {
+   "institut": "Harris Interactive",
+   "pour": "M6, RTL et L'Express",
+   "date": "2026-12-17",
+   "terrain": "15 au 17 décembre 2026",
+   "echantillon": "2 388 personnes, dont 1 341 ont exprimé une intention de vote",
+   "hypothese": "avec Édouard Philippe et Gabriel Attal",
+   "complet": true,
+   "scores": {
+    "RN": 31,
+    "LFI": 19,
+    "LISNARD": 17,
+    "GLUCKSMANN": 10,
+    "PHILIPPE": 6,
+    "ATTAL": 5,
+    "RETAILLEAU": 3,
+    "ZEMMOUR": 3,
+    "VILLEPIN": 2,
+    "ARTHAUD": 1,
+    "ROUSSEL": 1,
+    "DUPONTAIGNAN": 1,
+    "RINER": 1
+   },
+   "url": "https://sondage-presidentielle.fr/dernier-sondage"
+  },
+  {
+   "institut": "Ifop",
+   "pour": "LCI, Le Figaro et Sud Radio",
+   "date": "2026-12-16",
+   "terrain": "14 au 16 décembre 2026",
+   "echantillon": "1 605 personnes inscrites",
+   "complet": false,
+   "scores": {
+    "RN": 31.5,
+    "LFI": 19,
+    "LISNARD": 17,
+    "GLUCKSMANN": 11.5,
+    "PHILIPPE": 6,
+    "ATTAL": 3,
+    "RETAILLEAU": 2.5
+   },
+   "url": "https://votons-2027.fr/sondages"
+  },
+  {
+   "institut": "OpinionWay",
+   "pour": "CNews",
+   "date": "2026-12-15",
+   "terrain": "14 au 15 décembre 2026",
+   "echantillon": "1 001 personnes inscrites",
+   "complet": false,
+   "scores": {
+    "RN": 32,
+    "LFI": 19,
+    "LISNARD": 18,
+    "GLUCKSMANN": 12,
+    "PHILIPPE": 7,
+    "RETAILLEAU": 3
+   },
+   "url": "https://votons-2027.fr/sondages"
+  },
+  {
+   "institut": "YouGov",
+   "pour": "Le HuffPost",
+   "date": "2026-12-15",
+   "terrain": "9 au 15 décembre 2026",
+   "echantillon": "1 045 personnes inscrites",
+   "complet": false,
+   "scores": {
+    "RN": 32,
+    "LFI": 13,
+    "LISNARD": 14,
+    "GLUCKSMANN": 12,
+    "PHILIPPE": 6,
+    "ATTAL": 3,
+    "RETAILLEAU": 4
+   },
+   "url": "https://votons-2027.fr/sondages"
+  },
+  {
+   "institut": "Elabe",
+   "pour": "BFMTV et La Tribune Dimanche",
+   "date": "2026-12-11",
+   "terrain": "10 au 11 décembre 2026",
+   "echantillon": "1 420 personnes inscrites",
+   "complet": false,
+   "scores": {
+    "RN": 30,
+    "LFI": 17,
+    "LISNARD": 14.5,
+    "GLUCKSMANN": 11.5,
+    "PHILIPPE": 6.5,
+    "ATTAL": 3,
+    "RETAILLEAU": 2.5
+   },
+   "url": "https://votons-2027.fr/sondages"
+  },
+  {
+   "institut": "Ifop",
+   "pour": "LCI et Sud Radio",
+   "date": "2026-12-09",
+   "terrain": "7 au 9 décembre 2026",
+   "echantillon": "1 884 personnes inscrites",
+   "complet": false,
+   "scores": {
+    "RN": 31,
+    "LFI": 18,
+    "LISNARD": 17,
+    "GLUCKSMANN": 10,
+    "PHILIPPE": 7,
+    "ATTAL": 3
+   },
+   "url": "https://votons-2027.fr/sondages"
+  },
+  {
+   "institut": "OpinionWay",
+   "pour": "Les Echos et Radio Classique",
+   "date": "2026-12-09",
+   "terrain": "8 au 9 décembre 2026",
+   "echantillon": "944 personnes inscrites",
+   "complet": false,
+   "scores": {
+    "RN": 34,
+    "LFI": 18,
+    "LISNARD": 16,
+    "GLUCKSMANN": 12,
+    "PHILIPPE": 7,
+    "ATTAL": 2,
+    "RETAILLEAU": 3
+   },
+   "url": "https://votons-2027.fr/sondages"
+  },
+  {
    "institut": "Ipsos bva",
    "pour": "le Cevipof, la Fondation Jean-Jaurès, l'Institut Montaigne et Le Monde",
    "date": "2026-12-06",

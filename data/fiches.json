@@ -183,12 +183,13 @@
   }
  },
  "garantir-une-retraite-digne-1": {
-  "maj": "13 nov. 2026",
+  "maj": "22 déc. 2026",
   "concret": [
    "Aujourd'hui, l'âge légal monte progressivement vers 64 ans depuis la réforme de 2023.",
    "LFI veut d'abord abroger la réforme de 2023, puis revenir pas à pas à 60 ans à taux plein après 40 annuités.",
    "L'Institut Montaigne estimait en 2024 le paquet retraites du Nouveau Front populaire (60 ans, minimum de pension au Smic, années de RSA comptées) à environ 58 Md€ par an en 2027, avec une fourchette de 49 à 67 Md€.",
-   "Dans ce chiffrage, le retour sur la réforme de 2010 (62 ans) pèse 27 Md€ et l'abrogation de celle de 2023 pèse 8,2 Md€."
+   "Dans ce chiffrage, le retour sur la réforme de 2010 (62 ans) pèse 27 Md€ et l'abrogation de celle de 2023 pèse 8,2 Md€.",
+   "Depuis le 1er septembre 2026, la hausse de l'âge prévue en 2023 est suspendue jusqu'en 2028 : l'âge légal va de 62 ans et 9 mois à 64 ans selon l'année de naissance (LFSS 2026, Service-public.fr)."
   ],
   "similaires": [
    {
@@ -235,6 +236,12 @@
     "texte": "L'Institut Montaigne ne voit « pas de difficulté a priori » sur la constitutionnalité d'une telle loi.",
     "media": "Institut Montaigne",
     "url": "https://www.institutmontaigne.org/legislatives-2024/nouveau-front-populaire/abroger-la-reforme-des-retraites-restaurer-la-retraite-a-60-ans-en-prenant-en-compte-le-rsa-en-portant-le-minimum-contributif-au-smic/"
+   },
+   {
+    "qui": "Jean-Luc Mélenchon",
+    "texte": "Interrogé sur une contribution des retraités, il se dit « d'accord pour payer davantage si les petites retraites ne sont pas taxées ».",
+    "media": "LCP, 20 déc. 2026",
+    "url": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les"
    }
   ],
   "tensions": [
@@ -628,11 +635,12 @@
   }
  },
  "rn-9-4": {
-  "maj": "13 nov. 2026",
+  "maj": "22 déc. 2026",
   "concret": [
    "Ceux qui ont commencé à travailler avant 20 ans pourraient partir à 60 ans après 40 annuités.",
    "Marine Le Pen a confirmé le 27 août 2026 un départ à 62 ans, « voire à 60 ans pour certaines carrières ».",
-   "Le RN refuse tout allongement de l'âge de départ et veut réindexer les retraites sur l'inflation."
+   "Le RN refuse tout allongement de l'âge de départ et veut réindexer les retraites sur l'inflation.",
+   "Depuis le 1er septembre 2026, la hausse de l'âge prévue en 2023 est suspendue jusqu'en 2028 : l'âge légal va de 62 ans et 9 mois à 64 ans selon l'année de naissance (LFSS 2026, Service-public.fr)."
   ],
   "similaires": [
    {
@@ -693,6 +701,15 @@
     {
      "media": "Planète Grandes Écoles",
      "url": "https://www.planetegrandesecoles.com/budget-marine-le-pen-2027-mesures-contre-budget-rn"
+    }
+   ]
+  },
+  "logique": {
+   "arguments": [
+    {
+     "texte": "Sa réforme présentée le 17 novembre 2026 : départ entre 60 et 62 ans selon l'âge du premier emploi stable, 160 à 168 trimestres, et un pilier de capitalisation obligatoire pour les moins de 52 ans.",
+     "media": "Euronews, 17 nov. 2026",
+     "url": "https://fr.euronews.com/2026/11/17/dose-de-capitalisation-depart-de-60-a-62-ans-marine-le-pen-devoile-sa-reforme-des-retraite"
     }
    ]
   }

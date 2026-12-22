@@ -928,6 +928,11 @@
      "media": "LCP",
      "texte": "Philippe est hostile à la suppression de l'âge légal défendue par Jordan Bardella : il ne croit pas à un système où chacun doit équilibrer seul le système collectif.",
      "url": "https://lcp.fr/actualites/presidentielle-2027-qui-propose-quoi-sur-les-retraites-437864"
+    },
+    {
+     "texte": "Il maintient l'âge de 65 ans et 45 années de cotisation en moins de dix ans, sans hausse des cotisations.",
+     "media": "LCP, 20 déc. 2026",
+     "url": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les"
     }
    ],
    "accompagnement": [
@@ -957,7 +962,8 @@
    "L'âge légal passerait progressivement à 65 ans en moins de 10 ans, contre 64 ans dans la réforme de 2023 (suspendue en 2025).",
    "La durée de cotisation passerait à 45 annuités, contre 43 dans la réforme de 2023.",
    "Un Français sur trois pourrait partir avant 65 ans, entre 60 et 64 ans ; l'âge reste à 55 ans (handicap), 60 ans (incapacité permanente) et 62 ans (invalidité).",
-   "Un volet de capitalisation s'y ajoute : un fonds collectif obligatoire alimenté par les excédents de l'Agirc-Arrco, et le plan d'épargne-retraite généralisé."
+   "Un volet de capitalisation s'y ajoute : un fonds collectif obligatoire alimenté par les excédents de l'Agirc-Arrco, et le plan d'épargne-retraite généralisé.",
+   "Depuis le 1er septembre 2026, la hausse de l'âge prévue en 2023 est suspendue jusqu'en 2028 : l'âge légal va de 62 ans et 9 mois à 64 ans selon l'année de naissance (LFSS 2026, Service-public.fr)."
   ],
   "eco": {
    "chiffre": "≈ 30 Md€ / an de gain en année pleine (chiffrage de l'équipe Philippe)",
@@ -1057,7 +1063,7 @@
   "monde": [],
   "genere": true,
   "statut": "documente",
-  "maj": "13 nov. 2026",
+  "maj": "22 déc. 2026",
   "v": "2026-11-13.3"
  },
  "zemmour-35-1": {

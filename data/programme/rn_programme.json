@@ -1142,6 +1142,24 @@
    "sous": [],
    "page": null,
    "src": "https://www.parlons-politique.fr/elections/marine-le-pen-impose-sa-ligne-au-rn-avant-2027-entre-interdiction-du-voile-et-promesse-de-retraite-a-60-ans_26214/"
+  },
+  {
+   "id": "rn-x7-4",
+   "s": 29,
+   "cle": true,
+   "t": "Abroger la réforme de 2023 au 1er janvier 2028 et fixer l'âge de départ entre 60 et 62 ans selon l'âge du premier emploi stable, avec 160 à 168 trimestres (réforme présentée le 17 novembre 2026)",
+   "sous": [],
+   "page": null,
+   "src": "https://fr.euronews.com/2026/11/17/dose-de-capitalisation-depart-de-60-a-62-ans-marine-le-pen-devoile-sa-reforme-des-retraite"
+  },
+  {
+   "id": "rn-x7-5",
+   "s": 29,
+   "cle": false,
+   "t": "Créer un pilier de capitalisation obligatoire pour les actifs de moins de 52 ans au 1er janvier 2028, géré par la Caisse des dépôts et financé par environ 12 milliards d'euros par an de cotisations patronales redirigées (logement, formation)",
+   "sous": [],
+   "page": null,
+   "src": "https://fr.euronews.com/2026/11/17/dose-de-capitalisation-depart-de-60-a-62-ans-marine-le-pen-devoile-sa-reforme-des-retraite"
   }
  ]
 }
